@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-11-28 15:08 UTC  
+> **Last Updated:** 2026-11-28 22:20 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**shinyhunters hacking group** • **twitter whistleblower complaint** • **threat actor leveraged** • **things iot products** • **server operating system** • **look perfectly fine** • **live offering 50** • **fake recruitment campaign** • **crash potentially leading** • **untrusted data vulnera** • **restore data locked** • **potential data breach** • **corrupt application memory** • **second critical vulnerability** • **exceptional conditions vulnerability** • **execute arbitrary code** • **arbitrary code execution** • **alter source code** • **extortion group krebsonsecurity** • **attackers already exploiting**
+**desktopok windows utilities** • **attackers already exploiting** • **shinyhunters hacking group** • **twitter whistleblower complaint** • **threat actor leveraged** • **things iot products** • **look perfectly fine** • **live offering 50** • **fake recruitment campaign** • **crash potentially leading** • **corrupt application memory** • **exceptional conditions vulnerability** • **untrusted data vulnera** • **restore data locked** • **execute arbitrary code** • **arbitrary code execution** • **alter source code** • **extortion group krebsonsecurity** • **potential data breach** • **suspicious login alerts**
 
 ---
 
@@ -27,14 +27,14 @@
 
 ### BleepingComputer
 
+- [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
+- [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
 - [pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
 - [New Boston Scientific data breach exposes personal, medical info](https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/)
 - [Unpatched Cacti zero-day with public PoC gives remote code execution](https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/)
 - [US Air Force cloud platform reportedly hacked in latest federal breach](https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/)
 - [Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs](https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/)
 - [Malwarebytes Antivirus: Get 50% off during Black Friday 2026](https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/)
-- [Microsoft removes WSUS server role in Windows Server 2028](https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/)
-- [Drupal warns of new site takeover flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/)
 
 ### Krebs on Security
 
@@ -55,8 +55,8 @@
 - [Attackers Target .NET Developers With Poisoned Job Assessments](https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments)
 - [It's a Bot World. We're Just Living in It](https://www.darkreading.com/cyber-risk/bot-world-just-living)
 - [Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'](https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide)
+- [AI Is Exposing Problems Security Has Lived With for Years](https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years)
 - [Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing](https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing)
-- [Satellites Have a Ground-Level Cybersecurity Problem](https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem)
 
 ### Security Week
 

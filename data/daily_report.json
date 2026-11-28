@@ -1,69 +1,69 @@
 {
-  "last_updated": "2026-11-28 15:08",
+  "last_updated": "2026-11-28 22:20",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
+    "desktopok windows utilities",
+    "attackers already exploiting",
     "shinyhunters hacking group",
     "twitter whistleblower complaint",
     "threat actor leveraged",
     "things iot products",
-    "server operating system",
     "look perfectly fine",
     "live offering 50",
     "fake recruitment campaign",
     "crash potentially leading",
+    "corrupt application memory",
+    "exceptional conditions vulnerability",
     "untrusted data vulnera",
     "restore data locked",
-    "potential data breach",
-    "corrupt application memory",
-    "second critical vulnerability",
-    "exceptional conditions vulnerability",
     "execute arbitrary code",
     "arbitrary code execution",
     "alter source code",
     "extortion group krebsonsecurity",
-    "attackers already exploiting"
+    "potential data breach",
+    "suspicious login alerts"
   ],
   "trending": [
     {
+      "keyword": "desktopok windows utilities",
+      "mentions": 1
+    },
+    {
+      "keyword": "attackers already exploiting",
+      "mentions": 5
+    },
+    {
       "keyword": "shinyhunters hacking group",
-      "mentions": 23
+      "mentions": 24
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2944
+      "mentions": 2945
     },
     {
       "keyword": "threat actor leveraged",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "things iot products",
-      "mentions": 44
-    },
-    {
-      "keyword": "server operating system",
-      "mentions": 4
+      "mentions": 45
     },
     {
       "keyword": "look perfectly fine",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "live offering 50",
-      "mentions": 3
-    },
-    {
-      "keyword": "fake recruitment campaign",
-      "mentions": 9
-    },
-    {
-      "keyword": "crash potentially leading",
       "mentions": 4
     },
     {
-      "keyword": "untrusted data vulnera",
-      "mentions": 3
+      "keyword": "fake recruitment campaign",
+      "mentions": 10
+    },
+    {
+      "keyword": "crash potentially leading",
+      "mentions": 5
     }
   ],
   "articles": [
@@ -152,6 +152,26 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "published": "Sat, 28 Nov 2026 12:45:59 -0500",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "published": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
       "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
@@ -212,28 +232,6 @@
       "published": "Fri, 27 Nov 2026 09:22:06 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "published": "Fri, 27 Nov 2026 06:18:36 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "published": "Fri, 27 Nov 2026 05:10:15 -0500",
-      "value_score": 36,
-      "value_signals": [
-        "Breach/leak",
-        "High severity",
-        "Exploit wording"
-      ]
     },
     {
       "source": "Krebs on Security",
@@ -382,19 +380,21 @@
     },
     {
       "source": "Dark Reading",
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+      "published": "Wed, 25 Nov 2026 14:06:06 GMT",
+      "value_score": 18,
+      "value_signals": [
+        "Patch/update"
+      ]
+    },
+    {
+      "source": "Dark Reading",
       "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
       "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
       "published": "Wed, 25 Nov 2026 14:00:00 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Satellites Have a Ground-Level Cybersecurity Problem",
-      "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
-      "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
-      "published": "Tue, 24 Nov 2026 22:05:34 GMT",
       "value_score": 10,
       "value_signals": []
     },

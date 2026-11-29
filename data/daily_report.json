@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 14:54",
+  "last_updated": "2026-11-29 22:25",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -13,13 +13,13 @@
     "crash potentially leading",
     "corrupt application memory",
     "exceptional conditions vulnerability",
+    "untrusted data vulnera",
+    "restore data locked",
+    "potential data breach",
     "execute arbitrary code",
     "arbitrary code execution",
     "alter source code",
-    "untrusted data vulnera",
-    "restore data locked",
     "extortion group krebsonsecurity",
-    "potential data breach",
     "suspicious login alerts",
     "suspected extortion campaign",
     "sprawling phishing campaign"
@@ -27,43 +27,43 @@
   "trending": [
     {
       "keyword": "desktopok windows utilities",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "shinyhunters hacking group",
-      "mentions": 26
+      "mentions": 27
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2947
+      "mentions": 2948
     },
     {
       "keyword": "threat actor leveraged",
-      "mentions": 7
+      "mentions": 8
     },
     {
       "keyword": "things iot products",
-      "mentions": 47
+      "mentions": 48
     },
     {
       "keyword": "look perfectly fine",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "fake recruitment campaign",
-      "mentions": 12
+      "mentions": 13
     },
     {
       "keyword": "crash potentially leading",
-      "mentions": 7
+      "mentions": 8
     },
     {
       "keyword": "corrupt application memory",
-      "mentions": 7
+      "mentions": 8
     },
     {
       "keyword": "exceptional conditions vulnerability",
-      "mentions": 6
+      "mentions": 7
     }
   ],
   "articles": [
@@ -152,6 +152,17 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+      "published": "Sun, 29 Nov 2026 10:16:42 -0500",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
       "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
@@ -223,15 +234,6 @@
       "value_signals": [
         "Breach/leak"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "published": "Fri, 27 Nov 2026 10:00:10 -0500",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Krebs on Security",

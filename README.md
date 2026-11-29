@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-11-29 05:09 UTC |
+| 🕐 Last Updated | 2026-11-29 14:54 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`desktopok windows utilities` • `attackers already exploiting` • `shinyhunters hacking group` • `twitter whistleblower complaint` • `threat actor leveraged` • `things iot products` • `look perfectly fine` • `live offering 50` • `fake recruitment campaign` • `crash potentially leading`
+`desktopok windows utilities` • `shinyhunters hacking group` • `twitter whistleblower complaint` • `threat actor leveraged` • `things iot products` • `look perfectly fine` • `fake recruitment campaign` • `crash potentially leading` • `corrupt application memory` • `exceptional conditions vulnerability`
 
 ## 📄 Reports
 

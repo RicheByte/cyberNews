@@ -1,68 +1,68 @@
 {
-  "last_updated": "2026-11-29 05:09",
+  "last_updated": "2026-11-29 14:54",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "desktopok windows utilities",
-    "attackers already exploiting",
     "shinyhunters hacking group",
     "twitter whistleblower complaint",
     "threat actor leveraged",
     "things iot products",
     "look perfectly fine",
-    "live offering 50",
     "fake recruitment campaign",
     "crash potentially leading",
     "corrupt application memory",
     "exceptional conditions vulnerability",
-    "untrusted data vulnera",
-    "restore data locked",
     "execute arbitrary code",
     "arbitrary code execution",
     "alter source code",
+    "untrusted data vulnera",
+    "restore data locked",
     "extortion group krebsonsecurity",
     "potential data breach",
-    "suspicious login alerts"
+    "suspicious login alerts",
+    "suspected extortion campaign",
+    "sprawling phishing campaign"
   ],
   "trending": [
     {
       "keyword": "desktopok windows utilities",
-      "mentions": 2
-    },
-    {
-      "keyword": "attackers already exploiting",
-      "mentions": 6
+      "mentions": 3
     },
     {
       "keyword": "shinyhunters hacking group",
-      "mentions": 25
+      "mentions": 26
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2946
+      "mentions": 2947
     },
     {
       "keyword": "threat actor leveraged",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "things iot products",
-      "mentions": 46
+      "mentions": 47
     },
     {
       "keyword": "look perfectly fine",
-      "mentions": 8
-    },
-    {
-      "keyword": "live offering 50",
-      "mentions": 5
+      "mentions": 9
     },
     {
       "keyword": "fake recruitment campaign",
-      "mentions": 11
+      "mentions": 12
     },
     {
       "keyword": "crash potentially leading",
+      "mentions": 7
+    },
+    {
+      "keyword": "corrupt application memory",
+      "mentions": 7
+    },
+    {
+      "keyword": "exceptional conditions vulnerability",
       "mentions": 6
     }
   ],
@@ -152,6 +152,15 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "published": "Sun, 29 Nov 2026 09:20:29 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
       "title": "College Board confirms data breach after unauthorized password changes",
       "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
@@ -221,15 +230,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
       "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
       "published": "Fri, 27 Nov 2026 10:00:10 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
-      "published": "Fri, 27 Nov 2026 09:22:06 -0500",
       "value_score": 10,
       "value_signals": []
     },
@@ -400,6 +400,17 @@
     },
     {
       "source": "Security Week",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+      "published": "Sun, 29 Nov 2026 08:30:58 +0000",
+      "value_score": 26,
+      "value_signals": [
+        "High severity ×2"
+      ]
+    },
+    {
+      "source": "Security Week",
       "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
       "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
       "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWeek .",
@@ -470,18 +481,6 @@
       "published": "Thu, 26 Nov 2026 11:35:25 +0000",
       "value_score": 16,
       "value_signals": [
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-      "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-      "summary": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek .",
-      "published": "Thu, 26 Nov 2026 09:12:26 +0000",
-      "value_score": 32,
-      "value_signals": [
-        "Patch/update ×3",
         "Exploit wording"
       ]
     },

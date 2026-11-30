@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2949,
+      "count": 2950,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1211,7 +1211,7 @@
       ]
     },
     "execute arbitrary code": {
-      "count": 191,
+      "count": 192,
       "dates": [
         "2025-12-18",
         "2025-12-19",
@@ -2222,7 +2222,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 726,
+      "count": 727,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -3678,7 +3678,7 @@
       ]
     },
     "arbitrary code execution": {
-      "count": 381,
+      "count": 382,
       "dates": [
         "2026-01-09",
         "2026-01-10",
@@ -35382,7 +35382,7 @@
       ]
     },
     "seize full control": {
-      "count": 23,
+      "count": 24,
       "dates": [
         "2026-10-24",
         "2026-10-25",
@@ -35394,7 +35394,8 @@
         "2026-11-09",
         "2026-11-10",
         "2026-11-11",
-        "2026-11-12"
+        "2026-11-12",
+        "2026-11-30"
       ]
     },
     "customer's downloads folder": {
@@ -36575,7 +36576,7 @@
       ]
     },
     "things iot products": {
-      "count": 49,
+      "count": 50,
       "dates": [
         "2026-11-06",
         "2026-11-07",
@@ -37112,9 +37113,10 @@
       ]
     },
     "threat research team": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-11-12"
+        "2026-11-12",
+        "2026-11-30"
       ]
     },
     "ai agent might": {
@@ -38388,7 +38390,7 @@
       ]
     },
     "fake recruitment campaign": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-11-25",
         "2026-11-26",
@@ -38553,7 +38555,7 @@
       ]
     },
     "crash potentially leading": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-11-27",
         "2026-11-28",
@@ -38597,7 +38599,7 @@
       ]
     },
     "corrupt application memory": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-11-27",
         "2026-11-28",
@@ -38612,7 +38614,7 @@
       ]
     },
     "alter source code": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-11-27",
         "2026-11-28",
@@ -38629,7 +38631,7 @@
       ]
     },
     "untrusted data vulnera": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-11-27",
         "2026-11-28",
@@ -38668,20 +38670,57 @@
         "2026-11-29",
         "2026-11-30"
       ]
+    },
+    "cve 2026 125812": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "50 000 credentials": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "today s encryption": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "publisher behind runescape": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "customers personal information": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "4 3 8": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "trusted developer account": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "united kingdom's department": {
+      "count": 1,
+      "dates": [
+        "2026-11-30"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-10-30 20:18",
-      "articles": 56,
-      "top_keywords": [
-        "execute arbitrary code",
-        "recommended immediate actions",
-        "remote code execution",
-        "persistent ssh backdoor",
-        "5 000 developers"
-      ]
-    },
     {
       "timestamp": "2026-10-31 01:21",
       "articles": 56,
@@ -39769,6 +39808,17 @@
         "twitter whistleblower complaint",
         "threat actor leveraged",
         "things iot products"
+      ]
+    },
+    {
+      "timestamp": "2026-11-30 18:06",
+      "articles": 56,
+      "top_keywords": [
+        "cve 2026 125812",
+        "50 000 credentials",
+        "arbitrary code execution",
+        "twitter whistleblower complaint",
+        "today s encryption"
       ]
     }
   ]

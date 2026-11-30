@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-11-30 05:47 UTC |
+| 🕐 Last Updated | 2026-11-30 18:06 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`desktopok windows utilities` • `shinyhunters hacking group` • `twitter whistleblower complaint` • `threat actor leveraged` • `things iot products` • `look perfectly fine` • `fake recruitment campaign` • `crash potentially leading` • `corrupt application memory` • `exceptional conditions vulnerability`
+`cve 2026 125812` • `50 000 credentials` • `arbitrary code execution` • `twitter whistleblower complaint` • `today s encryption` • `sprawling phishing campaign` • `seize full control` • `publisher behind runescape` • `fake recruitment campaign` • `customers personal information`
 
 ## 📄 Reports
 

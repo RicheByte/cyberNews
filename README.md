@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-11-30 18:06 UTC |
+| 🕐 Last Updated | 2026-12-01 09:11 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`cve 2026 125812` • `50 000 credentials` • `arbitrary code execution` • `twitter whistleblower complaint` • `today s encryption` • `sprawling phishing campaign` • `seize full control` • `publisher behind runescape` • `fake recruitment campaign` • `customers personal information`
+`ai assisted attack` • `latest ai model` • `intelligence gathering effort` • `victim's financial standing` • `twitter whistleblower complaint` • `third party service` • `sprawling phishing campaign` • `safety concerns anthropic` • `rated 9 8` • `premium caching plugin`
 
 ## 📄 Reports
 

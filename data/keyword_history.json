@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-01",
     "2026-11-02",
     "2026-11-03",
     "2026-11-04",
@@ -29,7 +28,8 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2950,
+      "count": 2951,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -725,7 +725,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ]
     },
     "supposed wayward package": {
@@ -2222,7 +2223,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 727,
+      "count": 728,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2390,7 +2391,8 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ]
     },
     "model agnostic abstractions": {
@@ -2641,7 +2643,7 @@
       ]
     },
     "rated 9 8": {
-      "count": 49,
+      "count": 50,
       "dates": [
         "2025-12-31",
         "2026-01-01",
@@ -2651,7 +2653,8 @@
         "2026-01-24",
         "2026-06-15",
         "2026-07-28",
-        "2026-07-29"
+        "2026-07-29",
+        "2026-12-01"
       ]
     },
     "raspberry pi devices": {
@@ -2703,7 +2706,7 @@
       ]
     },
     "cvss scoring system": {
-      "count": 125,
+      "count": 126,
       "dates": [
         "2026-01-01",
         "2026-01-02",
@@ -2733,7 +2736,8 @@
         "2026-08-28",
         "2026-10-06",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-01"
       ]
     },
     "cybercrime looks like": {
@@ -4329,7 +4333,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 27,
+      "count": 28,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -4340,7 +4344,8 @@
         "2026-11-08",
         "2026-11-09",
         "2026-11-10",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-01"
       ]
     },
     "dire critical rating": {
@@ -6970,9 +6975,10 @@
       ]
     },
     "ai assisted attack": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-02-03"
+        "2026-02-03",
+        "2026-12-01"
       ]
     },
     "take full control": {
@@ -37011,9 +37017,10 @@
       ]
     },
     "mobile devices equipped": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-11-11"
+        "2026-11-11",
+        "2026-12-01"
       ]
     },
     "massive drop comes": {
@@ -38555,12 +38562,13 @@
       ]
     },
     "crash potentially leading": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ]
     },
     "second critical vulnerability": {
@@ -38599,12 +38607,13 @@
       ]
     },
     "corrupt application memory": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ]
     },
     "emergency hotpatch update": {
@@ -38718,20 +38727,75 @@
       "dates": [
         "2026-11-30"
       ]
+    },
+    "latest ai model": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "intelligence gathering effort": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "victim's financial standing": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "third party service": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "safety concerns anthropic": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "premium caching plugin": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "offensive cyber activities": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "clicking anything researchers": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "devices connection items": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "hackers exfiltrate data": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
+    },
+    "building security programs": {
+      "count": 1,
+      "dates": [
+        "2026-12-01"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-10-31 01:21",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "execute arbitrary code",
-        "remote code execution",
-        "persistent ssh backdoor",
-        "5 000 developers"
-      ]
-    },
     {
       "timestamp": "2026-10-31 07:53",
       "articles": 56,
@@ -39819,6 +39883,17 @@
         "arbitrary code execution",
         "twitter whistleblower complaint",
         "today s encryption"
+      ]
+    },
+    {
+      "timestamp": "2026-12-01 09:11",
+      "articles": 56,
+      "top_keywords": [
+        "ai assisted attack",
+        "latest ai model",
+        "intelligence gathering effort",
+        "victim's financial standing",
+        "twitter whistleblower complaint"
       ]
     }
   ]

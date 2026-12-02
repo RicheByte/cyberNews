@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-01 09:11 UTC |
+| 🕐 Last Updated | 2026-12-02 07:28 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`ai assisted attack` • `latest ai model` • `intelligence gathering effort` • `victim's financial standing` • `twitter whistleblower complaint` • `third party service` • `sprawling phishing campaign` • `safety concerns anthropic` • `rated 9 8` • `premium caching plugin`
+`artificial intelligence tools` • `chief technology officer` • `latest ai model` • `safety concerns anthropic` • `windows program built` • `twitter whistleblower complaint` • `operating system loads` • `offensive cyber activities` • `mobile operating system` • `azerbaijani civil society`
 
 ## 📄 Reports
 

@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-02",
     "2026-11-03",
     "2026-11-04",
     "2026-11-05",
@@ -29,7 +28,8 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2951,
+      "count": 2952,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -726,7 +726,8 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ]
     },
     "supposed wayward package": {
@@ -2439,14 +2440,15 @@
       ]
     },
     "latest version following": {
-      "count": 20,
+      "count": 21,
       "dates": [
         "2025-12-29",
         "2025-12-30",
         "2026-07-28",
         "2026-07-29",
         "2026-10-14",
-        "2026-10-15"
+        "2026-10-15",
+        "2026-12-02"
       ]
     },
     "cve 2020 12812": {
@@ -38147,10 +38149,11 @@
       ]
     },
     "chief technology officer": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-11-23",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-12-02"
       ]
     },
     "november 12 2026": {
@@ -38649,12 +38652,13 @@
       ]
     },
     "exceptional conditions vulnerability": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-02"
       ]
     },
     "desktopok windows utilities": {
@@ -38729,9 +38733,10 @@
       ]
     },
     "latest ai model": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ]
     },
     "intelligence gathering effort": {
@@ -38753,9 +38758,10 @@
       ]
     },
     "safety concerns anthropic": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ]
     },
     "premium caching plugin": {
@@ -38765,9 +38771,10 @@
       ]
     },
     "offensive cyber activities": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ]
     },
     "clicking anything researchers": {
@@ -38783,9 +38790,10 @@
       ]
     },
     "hackers exfiltrate data": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ]
     },
     "building security programs": {
@@ -38793,20 +38801,81 @@
       "dates": [
         "2026-12-01"
       ]
+    },
+    "artificial intelligence tools": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "windows program built": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "operating system loads": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "mobile operating system": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "azerbaijani civil society": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "anthropic ai found": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "frontier ai model": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "anthropic independently found": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "meets safety standards": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "taming ai agents": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "cyber strike ai": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
+    },
+    "ai image upscaler": {
+      "count": 1,
+      "dates": [
+        "2026-12-02"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-10-31 07:53",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "execute arbitrary code",
-        "remote code execution",
-        "authentication bypass vulnerability",
-        "alpine linux tracked"
-      ]
-    },
     {
       "timestamp": "2026-10-31 14:13",
       "articles": 56,
@@ -39894,6 +39963,17 @@
         "intelligence gathering effort",
         "victim's financial standing",
         "twitter whistleblower complaint"
+      ]
+    },
+    {
+      "timestamp": "2026-12-02 07:28",
+      "articles": 56,
+      "top_keywords": [
+        "artificial intelligence tools",
+        "chief technology officer",
+        "latest ai model",
+        "safety concerns anthropic",
+        "windows program built"
       ]
     }
   ]

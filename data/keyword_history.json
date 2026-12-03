@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-03",
     "2026-11-04",
     "2026-11-05",
     "2026-11-06",
@@ -29,7 +28,8 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2952,
+      "count": 2953,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -727,7 +727,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "supposed wayward package": {
@@ -1431,7 +1432,7 @@
       ]
     },
     "national security risk": {
-      "count": 559,
+      "count": 560,
       "dates": [
         "2025-12-19",
         "2026-01-15",
@@ -1551,7 +1552,8 @@
         "2026-11-22",
         "2026-11-23",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-03"
       ]
     },
     "open source millions": {
@@ -31004,11 +31006,12 @@
       ]
     },
     "steal cloud credentials": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-09-14",
         "2026-09-15",
-        "2026-11-13"
+        "2026-11-13",
+        "2026-12-03"
       ]
     },
     "silently dropping writes": {
@@ -33646,10 +33649,11 @@
       ]
     },
     "frontier ai companies": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-10-08",
-        "2026-10-09"
+        "2026-10-09",
+        "2026-12-03"
       ]
     },
     "nearly 20 million": {
@@ -34343,10 +34347,11 @@
       ]
     },
     "attacker run code": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-10-15",
-        "2026-10-16"
+        "2026-10-16",
+        "2026-12-03"
       ]
     },
     "fake ai campaigns": {
@@ -35433,9 +35438,10 @@
       ]
     },
     "early november 2026": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-10-26"
+        "2026-10-26",
+        "2026-12-03"
       ]
     },
     "drained 400 000": {
@@ -38771,10 +38777,11 @@
       ]
     },
     "offensive cyber activities": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "clicking anything researchers": {
@@ -38863,9 +38870,10 @@
       ]
     },
     "cyber strike ai": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "ai image upscaler": {
@@ -38873,20 +38881,81 @@
       "dates": [
         "2026-12-02"
       ]
+    },
+    "rival security launches": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "mint security emerges": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "ai service credentials": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "cve 2026 137330": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "advanced ai models": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "employees personal information": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "100 ai agents": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "token security examines": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "shipped security updates": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "financial services firms": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "november 2026 cisa": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
+    },
+    "broader ai responsibilities": {
+      "count": 1,
+      "dates": [
+        "2026-12-03"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-10-31 14:13",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "remote code execution",
-        "5 000 developers",
-        "38 threat actors",
-        "2 million drained"
-      ]
-    },
     {
       "timestamp": "2026-10-31 19:40",
       "articles": 56,
@@ -39974,6 +40043,17 @@
         "latest ai model",
         "safety concerns anthropic",
         "windows program built"
+      ]
+    },
+    {
+      "timestamp": "2026-12-03 09:43",
+      "articles": 56,
+      "top_keywords": [
+        "rival security launches",
+        "mint security emerges",
+        "ai service credentials",
+        "steal cloud credentials",
+        "cve 2026 137330"
       ]
     }
   ]

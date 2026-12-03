@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-02 07:28 UTC |
+| 🕐 Last Updated | 2026-12-03 09:43 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`artificial intelligence tools` • `chief technology officer` • `latest ai model` • `safety concerns anthropic` • `windows program built` • `twitter whistleblower complaint` • `operating system loads` • `offensive cyber activities` • `mobile operating system` • `azerbaijani civil society`
+`rival security launches` • `mint security emerges` • `ai service credentials` • `steal cloud credentials` • `cve 2026 137330` • `national security risk` • `offensive cyber activities` • `advanced ai models` • `twitter whistleblower complaint` • `employees personal information`
 
 ## 📄 Reports
 

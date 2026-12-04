@@ -1,72 +1,131 @@
 {
-  "last_updated": "2026-12-04 07:03",
+  "last_updated": "2026-12-04 16:35",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "twitter whistleblower complaint",
-    "service delivery environment",
+    "webhost manager whm",
     "offensive cyber activities",
-    "crafted ipv6 packets",
-    "chinese espionage orders",
-    "financial services firms",
-    "industrial controllers without",
-    "voice phishing attacks",
+    "twitter whistleblower complaint",
     "sprawling phishing campaign",
-    "victim's python dependencies",
+    "crafted ipv6 packets",
+    "cyber strike ai",
+    "zimbra collaboration suite",
     "unconfirmed reports plunged",
     "things iot products",
-    "theory britain will",
-    "spans four waves",
+    "suspected automated abuse",
+    "steal customer information",
+    "self hosted email",
+    "seize full control",
     "rated 9 1",
-    "prompt injection vulnerability",
-    "post quantum cryptography",
     "poses significant risks",
-    "place doesn't mean",
-    "november 2026 cisa"
+    "pose significant risks",
+    "october 8 2026",
+    "november 2026 cisa",
+    "nine vulnerabilities detailed",
+    "mobile devices equipped"
   ],
   "trending": [
     {
-      "keyword": "twitter whistleblower complaint",
-      "mentions": 2954
-    },
-    {
-      "keyword": "service delivery environment",
-      "mentions": 1
+      "keyword": "webhost manager whm",
+      "mentions": 6
     },
     {
       "keyword": "offensive cyber activities",
-      "mentions": 4
+      "mentions": 5
     },
     {
-      "keyword": "crafted ipv6 packets",
-      "mentions": 1
-    },
-    {
-      "keyword": "chinese espionage orders",
-      "mentions": 1
-    },
-    {
-      "keyword": "financial services firms",
-      "mentions": 2
-    },
-    {
-      "keyword": "industrial controllers without",
-      "mentions": 1
-    },
-    {
-      "keyword": "voice phishing attacks",
-      "mentions": 1
+      "keyword": "twitter whistleblower complaint",
+      "mentions": 2955
     },
     {
       "keyword": "sprawling phishing campaign",
-      "mentions": 729
+      "mentions": 730
     },
     {
-      "keyword": "victim's python dependencies",
+      "keyword": "crafted ipv6 packets",
+      "mentions": 2
+    },
+    {
+      "keyword": "cyber strike ai",
+      "mentions": 3
+    },
+    {
+      "keyword": "zimbra collaboration suite",
+      "mentions": 3
+    },
+    {
+      "keyword": "unconfirmed reports plunged",
+      "mentions": 2
+    },
+    {
+      "keyword": "things iot products",
+      "mentions": 52
+    },
+    {
+      "keyword": "suspected automated abuse",
       "mentions": 1
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "published": "Fri, 04 Dec 2026 17:32:04 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "published": "Fri, 04 Dec 2026 17:06:14 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "published": "Fri, 04 Dec 2026 16:31:47 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "published": "Fri, 04 Dec 2026 15:26:39 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+      "published": "Fri, 04 Dec 2026 12:56:58 +0530",
+      "value_score": 18,
+      "value_signals": [
+        "Patch/update"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+      "published": "Fri, 04 Dec 2026 12:38:57 +0530",
+      "value_score": 62,
+      "value_signals": [
+        "Ransomware ×2",
+        "High severity ×2"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
@@ -93,64 +152,76 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-      "published": "Thu, 03 Dec 2026 23:15:35 +0530",
+      "source": "BleepingComputer",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "published": "Fri, 04 Dec 2026 09:15:23 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "published": "Fri, 04 Dec 2026 08:05:24 -0500",
       "value_score": 16,
       "value_signals": [
         "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
-      "published": "Thu, 03 Dec 2026 23:13:10 +0530",
-      "value_score": 34,
+      "source": "BleepingComputer",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "published": "Fri, 04 Dec 2026 05:50:25 -0500",
+      "value_score": 57,
       "value_signals": [
-        "Patch/update",
-        "High severity ×2"
+        "Active exploitation",
+        "High severity ×2",
+        "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-      "published": "Thu, 03 Dec 2026 22:54:41 +0530",
+      "source": "BleepingComputer",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "published": "Fri, 04 Dec 2026 04:44:22 -0500",
       "value_score": 10,
       "value_signals": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-      "published": "Thu, 03 Dec 2026 22:34:49 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "published": "Thu, 03 Dec 2026 19:43:09 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizations using phishing-resistant MFA can",
-      "published": "Thu, 03 Dec 2026 18:04:55 +0530",
-      "value_score": 32,
+      "source": "BleepingComputer",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "published": "Fri, 04 Dec 2026 03:38:40 -0500",
+      "value_score": 22,
       "value_signals": [
-        "Phishing ×3",
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+      "value_score": 66,
+      "value_signals": [
+        "Active exploitation ×2",
         "Exploit wording"
       ]
     },
@@ -164,76 +235,6 @@
       "value_signals": [
         "Breach/leak ×3"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "published": "Thu, 03 Dec 2026 17:14:03 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "published": "Thu, 03 Dec 2026 16:39:06 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "published": "Thu, 03 Dec 2026 16:04:26 -0500",
-      "value_score": 46,
-      "value_signals": [
-        "RCE",
-        "High severity ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "published": "Thu, 03 Dec 2026 14:21:39 -0500",
-      "value_score": 26,
-      "value_signals": [
-        "High severity ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "published": "Thu, 03 Dec 2026 10:01:11 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "published": "Thu, 03 Dec 2026 09:14:17 -0500",
-      "value_score": 26,
-      "value_signals": [
-        "Phishing ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "published": "Thu, 03 Dec 2026 08:30:00 -0500",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Krebs on Security",
@@ -328,6 +329,24 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "published": "Fri, 04 Dec 2026 15:00:00 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+      "published": "Fri, 04 Dec 2026 14:14:58 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
       "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
       "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
@@ -345,6 +364,15 @@
       "value_signals": [
         "High severity"
       ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "published": "Thu, 03 Dec 2026 21:47:22 GMT",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "Dark Reading",
@@ -374,115 +402,88 @@
       "value_signals": []
     },
     {
-      "source": "Dark Reading",
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-      "published": "Wed, 02 Dec 2026 21:57:23 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-      "published": "Wed, 02 Dec 2026 20:53:15 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-      "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-      "published": "Wed, 02 Dec 2026 14:46:10 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
       "source": "Security Week",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 16:51:28 +0000",
-      "value_score": 28,
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 15:13:53 +0000",
+      "value_score": 16,
       "value_signals": [
-        "Ransomware"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 16:04:12 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 13:51:00 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-      "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-      "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 12:23:15 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-      "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 12:13:50 +0000",
-      "value_score": 74,
-      "value_signals": [
-        "RCE ×2",
-        "PoC available",
-        "Patch/update",
         "Exploit wording"
       ]
     },
     {
       "source": "Security Week",
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 12:01:49 +0000",
-      "value_score": 46,
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 13:18:36 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 11:50:11 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 11:34:01 +0000",
+      "value_score": 34,
       "value_signals": [
-        "Ransomware ×2"
+        "Breach/leak ×2"
       ]
     },
     {
       "source": "Security Week",
-      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-      "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 10:54:19 +0000",
-      "value_score": 26,
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 10:51:24 +0000",
+      "value_score": 34,
       "value_signals": [
-        "High severity ×2"
+        "CVE mentioned",
+        "Exploit wording"
       ]
     },
     {
       "source": "Security Week",
-      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-      "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
-      "published": "Thu, 03 Dec 2026 10:32:11 +0000",
-      "value_score": 26,
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 10:42:06 +0000",
+      "value_score": 54,
       "value_signals": [
-        "Patch/update ×2"
+        "Ransomware ×2",
+        "High severity"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 08:54:17 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+      "published": "Fri, 04 Dec 2026 08:02:45 +0000",
+      "value_score": 66,
+      "value_signals": [
+        "Zero-day ×2",
+        "Exploit wording"
       ]
     },
     {

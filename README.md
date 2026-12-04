@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-04 07:03 UTC |
+| 🕐 Last Updated | 2026-12-04 16:35 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`twitter whistleblower complaint` • `service delivery environment` • `offensive cyber activities` • `crafted ipv6 packets` • `chinese espionage orders` • `financial services firms` • `industrial controllers without` • `voice phishing attacks` • `sprawling phishing campaign` • `victim's python dependencies`
+`webhost manager whm` • `offensive cyber activities` • `twitter whistleblower complaint` • `sprawling phishing campaign` • `crafted ipv6 packets` • `cyber strike ai` • `zimbra collaboration suite` • `unconfirmed reports plunged` • `things iot products` • `suspected automated abuse`
 
 ## 📄 Reports
 

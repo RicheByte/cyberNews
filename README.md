@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-03 09:43 UTC |
+| 🕐 Last Updated | 2026-12-04 07:03 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`rival security launches` • `mint security emerges` • `ai service credentials` • `steal cloud credentials` • `cve 2026 137330` • `national security risk` • `offensive cyber activities` • `advanced ai models` • `twitter whistleblower complaint` • `employees personal information`
+`twitter whistleblower complaint` • `service delivery environment` • `offensive cyber activities` • `crafted ipv6 packets` • `chinese espionage orders` • `financial services firms` • `industrial controllers without` • `voice phishing attacks` • `sprawling phishing campaign` • `victim's python dependencies`
 
 ## 📄 Reports
 

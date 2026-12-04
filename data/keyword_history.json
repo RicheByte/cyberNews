@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-04",
     "2026-11-05",
     "2026-11-06",
     "2026-11-07",
@@ -29,7 +28,8 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2953,
+      "count": 2954,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -728,7 +728,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     "supposed wayward package": {
@@ -2226,7 +2227,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 728,
+      "count": 729,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2395,7 +2396,8 @@
         "2026-11-24",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-04"
       ]
     },
     "model agnostic abstractions": {
@@ -4317,7 +4319,7 @@
       ]
     },
     "poses significant risks": {
-      "count": 65,
+      "count": 66,
       "dates": [
         "2026-01-14",
         "2026-03-13",
@@ -4333,7 +4335,8 @@
         "2026-11-09",
         "2026-11-10",
         "2026-11-11",
-        "2026-11-12"
+        "2026-11-12",
+        "2026-12-04"
       ]
     },
     "pose significant risks": {
@@ -21539,10 +21542,11 @@
       ]
     },
     "post quantum cryptography": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-06-23",
-        "2026-06-24"
+        "2026-06-24",
+        "2026-12-04"
       ]
     },
     "popular skill marketplace": {
@@ -28835,9 +28839,10 @@
       ]
     },
     "rated 9 1": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-08-25"
+        "2026-08-25",
+        "2026-12-04"
       ]
     },
     "china including nvidia": {
@@ -36590,7 +36595,7 @@
       ]
     },
     "things iot products": {
-      "count": 50,
+      "count": 51,
       "dates": [
         "2026-11-06",
         "2026-11-07",
@@ -36611,7 +36616,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-04"
       ]
     },
     "step change improvement": {
@@ -38777,11 +38783,12 @@
       ]
     },
     "offensive cyber activities": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     "clicking anything researchers": {
@@ -38937,15 +38944,17 @@
       ]
     },
     "financial services firms": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     "november 2026 cisa": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     "broader ai responsibilities": {
@@ -38953,20 +38962,75 @@
       "dates": [
         "2026-12-03"
       ]
+    },
+    "service delivery environment": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "crafted ipv6 packets": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "chinese espionage orders": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "industrial controllers without": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "voice phishing attacks": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "victim's python dependencies": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "unconfirmed reports plunged": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "theory britain will": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "spans four waves": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "prompt injection vulnerability": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
+    },
+    "place doesn't mean": {
+      "count": 1,
+      "dates": [
+        "2026-12-04"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-10-31 19:40",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "remote code execution",
-        "5 000 developers",
-        "38 threat actors",
-        "remotely execute commands"
-      ]
-    },
     {
       "timestamp": "2026-10-31 22:58",
       "articles": 56,
@@ -40054,6 +40118,17 @@
         "ai service credentials",
         "steal cloud credentials",
         "cve 2026 137330"
+      ]
+    },
+    {
+      "timestamp": "2026-12-04 07:03",
+      "articles": 56,
+      "top_keywords": [
+        "twitter whistleblower complaint",
+        "service delivery environment",
+        "offensive cyber activities",
+        "crafted ipv6 packets",
+        "chinese espionage orders"
       ]
     }
   ]

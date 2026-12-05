@@ -1,72 +1,83 @@
 {
-  "last_updated": "2026-12-04 16:35",
+  "last_updated": "2026-12-05 00:31",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "webhost manager whm",
     "offensive cyber activities",
     "twitter whistleblower complaint",
     "sprawling phishing campaign",
-    "crafted ipv6 packets",
+    "nine vulnerabilities detailed",
+    "acronis backup plugin",
+    "targeting jetbrains teamcity",
+    "hijack build agents",
+    "chinese speaking hackers",
     "cyber strike ai",
     "zimbra collaboration suite",
-    "unconfirmed reports plunged",
     "things iot products",
     "suspected automated abuse",
-    "steal customer information",
     "self hosted email",
     "seize full control",
-    "rated 9 1",
+    "restore data locked",
     "poses significant risks",
     "pose significant risks",
     "october 8 2026",
     "november 2026 cisa",
-    "nine vulnerabilities detailed",
-    "mobile devices equipped"
+    "inject shell commands"
   ],
   "trending": [
     {
-      "keyword": "webhost manager whm",
+      "keyword": "offensive cyber activities",
       "mentions": 6
     },
     {
-      "keyword": "offensive cyber activities",
-      "mentions": 5
-    },
-    {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2955
+      "mentions": 2956
     },
     {
       "keyword": "sprawling phishing campaign",
-      "mentions": 730
+      "mentions": 731
     },
     {
-      "keyword": "crafted ipv6 packets",
+      "keyword": "nine vulnerabilities detailed",
       "mentions": 2
+    },
+    {
+      "keyword": "acronis backup plugin",
+      "mentions": 1
+    },
+    {
+      "keyword": "targeting jetbrains teamcity",
+      "mentions": 1
+    },
+    {
+      "keyword": "hijack build agents",
+      "mentions": 1
+    },
+    {
+      "keyword": "chinese speaking hackers",
+      "mentions": 1
     },
     {
       "keyword": "cyber strike ai",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "zimbra collaboration suite",
-      "mentions": 3
-    },
-    {
-      "keyword": "unconfirmed reports plunged",
-      "mentions": 2
-    },
-    {
-      "keyword": "things iot products",
-      "mentions": 52
-    },
-    {
-      "keyword": "suspected automated abuse",
-      "mentions": 1
+      "mentions": 4
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "published": "Fri, 04 Dec 2026 21:46:11 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "Backdoor ×2"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -140,16 +151,37 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-      "published": "Thu, 03 Dec 2026 23:53:43 +0530",
-      "value_score": 44,
+      "source": "BleepingComputer",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Backdoor"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "published": "Fri, 04 Dec 2026 14:18:19 -0500",
+      "value_score": 50,
       "value_signals": [
         "CVE mentioned",
-        "High severity ×2"
+        "High severity ×2",
+        "Exploit wording"
       ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "published": "Fri, 04 Dec 2026 13:09:49 -0500",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "BleepingComputer",
@@ -201,40 +233,6 @@
       "published": "Fri, 04 Dec 2026 04:44:22 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "published": "Fri, 04 Dec 2026 03:38:40 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "published": "Fri, 04 Dec 2026 02:37:14 -0500",
-      "value_score": 66,
-      "value_signals": [
-        "Active exploitation ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "published": "Thu, 03 Dec 2026 20:08:48 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×3"
-      ]
     },
     {
       "source": "Krebs on Security",
@@ -329,6 +327,26 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "published": "Fri, 04 Dec 2026 20:39:25 GMT",
+      "value_score": 18,
+      "value_signals": [
+        "High severity"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "published": "Fri, 04 Dec 2026 16:25:19 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Who's Responsible for the AI Agents Running in Your Network?",
       "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
       "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
@@ -380,24 +398,6 @@
       "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
       "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
       "published": "Thu, 03 Dec 2026 21:23:04 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "What We Missed: 1Password Breached Via GitHub Account",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-      "published": "Thu, 03 Dec 2026 20:50:06 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-      "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-      "published": "Thu, 03 Dec 2026 09:00:00 GMT",
       "value_score": 10,
       "value_signals": []
     },
@@ -571,6 +571,22 @@
     },
     {
       "source": "CISA Alerts",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber acto",
+      "published": "Fri, 04 Dec 26 12:00:00 +0000",
+      "value_score": 100,
+      "value_signals": [
+        "Source boost: CISA Alerts",
+        "CVE mentioned ×3",
+        "CISA/KEV ×5",
+        "High severity",
+        "Multiple CVEs",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "CISA Alerts",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
       "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Exe",
@@ -664,21 +680,6 @@
       "value_signals": [
         "Source boost: CISA Alerts",
         "CISA/KEV ×2"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability CVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpri",
-      "published": "Fri, 27 Nov 26 12:00:00 +0000",
-      "value_score": 100,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned ×3",
-        "CISA/KEV ×5",
-        "Multiple CVEs",
-        "Exploit wording"
       ]
     }
   ],

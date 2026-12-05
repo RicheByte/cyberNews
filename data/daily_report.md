@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-04 16:35 UTC  
+> **Last Updated:** 2026-12-05 00:31 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**webhost manager whm** • **offensive cyber activities** • **twitter whistleblower complaint** • **sprawling phishing campaign** • **crafted ipv6 packets** • **cyber strike ai** • **zimbra collaboration suite** • **unconfirmed reports plunged** • **things iot products** • **suspected automated abuse** • **steal customer information** • **self hosted email** • **seize full control** • **rated 9 1** • **poses significant risks** • **pose significant risks** • **october 8 2026** • **november 2026 cisa** • **nine vulnerabilities detailed** • **mobile devices equipped**
+**offensive cyber activities** • **twitter whistleblower complaint** • **sprawling phishing campaign** • **nine vulnerabilities detailed** • **acronis backup plugin** • **targeting jetbrains teamcity** • **hijack build agents** • **chinese speaking hackers** • **cyber strike ai** • **zimbra collaboration suite** • **things iot products** • **suspected automated abuse** • **self hosted email** • **seize full control** • **restore data locked** • **poses significant risks** • **pose significant risks** • **october 8 2026** • **november 2026 cisa** • **inject shell commands**
 
 ---
 
@@ -16,6 +16,7 @@
 
 ### The Hacker News
 
+- [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 - [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 - [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
 - [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
@@ -23,18 +24,17 @@
 - [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
 - [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
 - [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
-- [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
 
 ### BleepingComputer
 
+- [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
+- [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
+- [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
 - [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
 - [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
 - [OpenEMR healthcare software bugs exploited for credential theft](https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/)
 - [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
 - [Meta faces massive EU fine over Facebook, Instagram scam ads](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/)
-- [Woolworths discloses data breach affecting up to 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
-- [Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
-- [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
 
 ### Krebs on Security
 
@@ -49,14 +49,14 @@
 
 ### Dark Reading
 
+- [Millions of PLCs At Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)
+- [November's Outages Are a Resilience Wake-up Call](https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call)
 - [Who's Responsible for the AI Agents Running in Your Network?](https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network)
 - [Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor](https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor)
 - [Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes](https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought)
 - [Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)
 - [AWS Announces New Continuum Capabilities to Boost AI Security](https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent)
 - [UK to Ban Ransom Payments &amp; Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
-- [What We Missed: 1Password Breached Via GitHub Account](https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account)
-- [Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'](https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms)
 
 ### Security Week
 
@@ -82,6 +82,7 @@
 
 ### CISA Alerts
 
+- [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 - [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog)
 - [Defense Critical Infrastructure Community Coordination Guide](https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide)
 - [Nextgen Healthcare Mirth Connect](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01)
@@ -89,7 +90,6 @@
 - [WAGO OS Linux](https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01)
 - [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 - [Defending Against Malicious Use of Agentic Offensive Frameworks](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
-- [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
 ---
 

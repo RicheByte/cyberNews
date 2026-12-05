@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-04 16:35 UTC |
+| 🕐 Last Updated | 2026-12-05 00:31 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`webhost manager whm` • `offensive cyber activities` • `twitter whistleblower complaint` • `sprawling phishing campaign` • `crafted ipv6 packets` • `cyber strike ai` • `zimbra collaboration suite` • `unconfirmed reports plunged` • `things iot products` • `suspected automated abuse`
+`offensive cyber activities` • `twitter whistleblower complaint` • `sprawling phishing campaign` • `nine vulnerabilities detailed` • `acronis backup plugin` • `targeting jetbrains teamcity` • `hijack build agents` • `chinese speaking hackers` • `cyber strike ai` • `zimbra collaboration suite`
 
 ## 📄 Reports
 

@@ -1,72 +1,125 @@
 {
-  "last_updated": "2026-12-05 10:03",
+  "last_updated": "2026-12-05 19:46",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "sprawling phishing campaign",
-    "offensive cyber activities",
-    "twitter whistleblower complaint",
-    "nine vulnerabilities detailed",
-    "targeting jetbrains teamcity",
+    "fbi warns hackers",
+    "critical infrastructure hackers",
     "hijack build agents",
-    "chinese speaking hackers",
-    "cyber strike ai",
-    "zimbra collaboration suite",
-    "wago os linux",
-    "things iot products",
-    "theory britain will",
+    "twitter whistleblower complaint",
     "targeted iphone users",
-    "suspected automated abuse",
-    "statistics cisa warns",
-    "self hosted email",
+    "sprawling phishing campaign",
     "seize full control",
-    "restore data locked",
+    "offensive cyber activities",
+    "inject shell commands",
+    "frontier model speculation",
+    "chief technology officer",
+    "targeting jetbrains teamcity",
+    "statistics cisa warns",
     "poses significant risks",
-    "pose significant risks"
+    "pose significant risks",
+    "november 2026 cisa",
+    "anthropic separately found",
+    "3 critical pingidm",
+    "wago os linux",
+    "things iot products"
   ],
   "trending": [
     {
-      "keyword": "sprawling phishing campaign",
-      "mentions": 732
+      "keyword": "fbi warns hackers",
+      "mentions": 1
     },
     {
-      "keyword": "offensive cyber activities",
-      "mentions": 7
-    },
-    {
-      "keyword": "twitter whistleblower complaint",
-      "mentions": 2957
-    },
-    {
-      "keyword": "nine vulnerabilities detailed",
-      "mentions": 3
-    },
-    {
-      "keyword": "targeting jetbrains teamcity",
-      "mentions": 2
+      "keyword": "critical infrastructure hackers",
+      "mentions": 1
     },
     {
       "keyword": "hijack build agents",
+      "mentions": 3
+    },
+    {
+      "keyword": "twitter whistleblower complaint",
+      "mentions": 2958
+    },
+    {
+      "keyword": "targeted iphone users",
       "mentions": 2
     },
     {
-      "keyword": "chinese speaking hackers",
+      "keyword": "sprawling phishing campaign",
+      "mentions": 733
+    },
+    {
+      "keyword": "seize full control",
+      "mentions": 28
+    },
+    {
+      "keyword": "offensive cyber activities",
+      "mentions": 8
+    },
+    {
+      "keyword": "inject shell commands",
       "mentions": 2
     },
     {
-      "keyword": "cyber strike ai",
-      "mentions": 5
-    },
-    {
-      "keyword": "zimbra collaboration suite",
-      "mentions": 5
-    },
-    {
-      "keyword": "wago os linux",
+      "keyword": "frontier model speculation",
       "mentions": 1
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "value_score": 26,
+      "value_signals": [
+        "High severity ×2"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "published": "Sat, 05 Dec 2026 16:47:01 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "published": "Sat, 05 Dec 2026 16:46:48 +0530",
+      "value_score": 16,
+      "value_signals": [
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+      "value_score": 59,
+      "value_signals": [
+        "CVE mentioned",
+        "Active exploitation",
+        "Exploit wording"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -103,51 +156,33 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
-      "published": "Fri, 04 Dec 2026 17:32:04 +0530",
+      "source": "BleepingComputer",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
       "value_score": 10,
       "value_signals": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
-      "published": "Fri, 04 Dec 2026 17:06:14 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-      "published": "Fri, 04 Dec 2026 16:31:47 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "published": "Fri, 04 Dec 2026 15:26:39 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
-      "published": "Fri, 04 Dec 2026 12:56:58 +0530",
-      "value_score": 18,
+      "source": "BleepingComputer",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+      "value_score": 34,
       "value_signals": [
-        "Patch/update"
+        "Breach/leak ×2"
       ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "summary": "[...]",
+      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "BleepingComputer",
@@ -197,39 +232,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
       "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
       "published": "Fri, 04 Dec 2026 09:15:23 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "published": "Fri, 04 Dec 2026 08:05:24 -0500",
-      "value_score": 16,
-      "value_signals": [
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "published": "Fri, 04 Dec 2026 05:50:25 -0500",
-      "value_score": 57,
-      "value_signals": [
-        "Active exploitation",
-        "High severity ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "published": "Fri, 04 Dec 2026 04:44:22 -0500",
       "value_score": 10,
       "value_signals": []
     },
@@ -337,6 +339,24 @@
     },
     {
       "source": "Dark Reading",
+      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+      "published": "Fri, 04 Dec 2026 18:59:17 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+      "published": "Fri, 04 Dec 2026 18:15:04 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "November's Outages Are a Resilience Wake-up Call",
       "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
       "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
@@ -383,20 +403,11 @@
       ]
     },
     {
-      "source": "Dark Reading",
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-      "published": "Thu, 03 Dec 2026 21:47:22 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-      "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-      "published": "Thu, 03 Dec 2026 21:23:04 GMT",
+      "source": "Security Week",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+      "published": "Sat, 05 Dec 2026 18:48:22 +0000",
       "value_score": 10,
       "value_signals": []
     },
@@ -472,18 +483,6 @@
       "published": "Fri, 04 Dec 2026 08:54:17 +0000",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-      "published": "Fri, 04 Dec 2026 08:02:45 +0000",
-      "value_score": 66,
-      "value_signals": [
-        "Zero-day ×2",
-        "Exploit wording"
-      ]
     },
     {
       "source": "Threatpost",

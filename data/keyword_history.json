@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2957,
+      "count": 2958,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -2228,7 +2228,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 732,
+      "count": 733,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -4321,7 +4321,7 @@
       ]
     },
     "poses significant risks": {
-      "count": 69,
+      "count": 70,
       "dates": [
         "2026-01-14",
         "2026-03-13",
@@ -4343,7 +4343,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 31,
+      "count": 32,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -35408,7 +35408,7 @@
       ]
     },
     "seize full control": {
-      "count": 27,
+      "count": 28,
       "dates": [
         "2026-10-24",
         "2026-10-25",
@@ -36605,7 +36605,7 @@
       ]
     },
     "things iot products": {
-      "count": 54,
+      "count": 55,
       "dates": [
         "2026-11-06",
         "2026-11-07",
@@ -38173,11 +38173,12 @@
       ]
     },
     "chief technology officer": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-11-23",
         "2026-11-24",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-05"
       ]
     },
     "november 12 2026": {
@@ -38796,7 +38797,7 @@
       ]
     },
     "offensive cyber activities": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-01",
         "2026-12-02",
@@ -38967,7 +38968,7 @@
       ]
     },
     "november 2026 cisa": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-03",
         "2026-12-04",
@@ -39088,13 +39089,13 @@
       ]
     },
     "targeting jetbrains teamcity": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-05"
       ]
     },
     "hijack build agents": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-05"
       ]
@@ -39106,24 +39107,54 @@
       ]
     },
     "inject shell commands": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-05"
       ]
     },
     "wago os linux": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-05"
       ]
     },
     "targeted iphone users": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-05"
       ]
     },
     "statistics cisa warns": {
+      "count": 2,
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    "fbi warns hackers": {
+      "count": 1,
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    "critical infrastructure hackers": {
+      "count": 1,
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    "frontier model speculation": {
+      "count": 1,
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    "anthropic separately found": {
+      "count": 1,
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    "3 critical pingidm": {
       "count": 1,
       "dates": [
         "2026-12-05"
@@ -39131,17 +39162,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-01 17:30",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "remotely execute commands",
-        "remote code execution",
-        "38 threat actors",
-        "national security risk"
-      ]
-    },
     {
       "timestamp": "2026-11-01 21:36",
       "articles": 56,
@@ -40229,6 +40249,17 @@
         "twitter whistleblower complaint",
         "nine vulnerabilities detailed",
         "targeting jetbrains teamcity"
+      ]
+    },
+    {
+      "timestamp": "2026-12-05 19:46",
+      "articles": 56,
+      "top_keywords": [
+        "fbi warns hackers",
+        "critical infrastructure hackers",
+        "hijack build agents",
+        "twitter whistleblower complaint",
+        "targeted iphone users"
       ]
     }
   ]

@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-05 10:03 UTC |
+| 🕐 Last Updated | 2026-12-05 19:46 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`sprawling phishing campaign` • `offensive cyber activities` • `twitter whistleblower complaint` • `nine vulnerabilities detailed` • `targeting jetbrains teamcity` • `hijack build agents` • `chinese speaking hackers` • `cyber strike ai` • `zimbra collaboration suite` • `wago os linux`
+`fbi warns hackers` • `critical infrastructure hackers` • `hijack build agents` • `twitter whistleblower complaint` • `targeted iphone users` • `sprawling phishing campaign` • `seize full control` • `offensive cyber activities` • `inject shell commands` • `frontier model speculation`
 
 ## 📄 Reports
 

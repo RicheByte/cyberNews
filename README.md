@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-05 00:31 UTC |
+| 🕐 Last Updated | 2026-12-05 10:03 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`offensive cyber activities` • `twitter whistleblower complaint` • `sprawling phishing campaign` • `nine vulnerabilities detailed` • `acronis backup plugin` • `targeting jetbrains teamcity` • `hijack build agents` • `chinese speaking hackers` • `cyber strike ai` • `zimbra collaboration suite`
+`sprawling phishing campaign` • `offensive cyber activities` • `twitter whistleblower complaint` • `nine vulnerabilities detailed` • `targeting jetbrains teamcity` • `hijack build agents` • `chinese speaking hackers` • `cyber strike ai` • `zimbra collaboration suite` • `wago os linux`
 
 ## 📄 Reports
 

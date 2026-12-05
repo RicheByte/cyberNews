@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2956,
+      "count": 2957,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -2228,7 +2228,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 731,
+      "count": 732,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -4321,7 +4321,7 @@
       ]
     },
     "poses significant risks": {
-      "count": 68,
+      "count": 69,
       "dates": [
         "2026-01-14",
         "2026-03-13",
@@ -4343,7 +4343,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 30,
+      "count": 31,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -23423,7 +23423,7 @@
       ]
     },
     "zimbra collaboration suite": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-07-10",
         "2026-12-04",
@@ -35408,7 +35408,7 @@
       ]
     },
     "seize full control": {
-      "count": 26,
+      "count": 27,
       "dates": [
         "2026-10-24",
         "2026-10-25",
@@ -36605,7 +36605,7 @@
       ]
     },
     "things iot products": {
-      "count": 53,
+      "count": 54,
       "dates": [
         "2026-11-06",
         "2026-11-07",
@@ -38202,7 +38202,7 @@
       ]
     },
     "restore data locked": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-11-23",
         "2026-11-26",
@@ -38796,7 +38796,7 @@
       ]
     },
     "offensive cyber activities": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-01",
         "2026-12-02",
@@ -38891,7 +38891,7 @@
       ]
     },
     "cyber strike ai": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-02",
         "2026-12-03",
@@ -39023,9 +39023,10 @@
       ]
     },
     "theory britain will": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ]
     },
     "spans four waves": {
@@ -39047,7 +39048,7 @@
       ]
     },
     "suspected automated abuse": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-04",
         "2026-12-05"
@@ -39060,7 +39061,7 @@
       ]
     },
     "self hosted email": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-04",
         "2026-12-05"
@@ -39074,7 +39075,7 @@
       ]
     },
     "nine vulnerabilities detailed": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-04",
         "2026-12-05"
@@ -39087,19 +39088,19 @@
       ]
     },
     "targeting jetbrains teamcity": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-05"
       ]
     },
     "hijack build agents": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-05"
       ]
     },
     "chinese speaking hackers": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-05"
       ]
@@ -39109,20 +39110,27 @@
       "dates": [
         "2026-12-05"
       ]
+    },
+    "wago os linux": {
+      "count": 1,
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    "targeted iphone users": {
+      "count": 1,
+      "dates": [
+        "2026-12-05"
+      ]
+    },
+    "statistics cisa warns": {
+      "count": 1,
+      "dates": [
+        "2026-12-05"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-01 10:58",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "5 000 developers",
-        "remotely execute commands",
-        "remote code execution",
-        "38 threat actors"
-      ]
-    },
     {
       "timestamp": "2026-11-01 17:30",
       "articles": 56,
@@ -40210,6 +40218,17 @@
         "sprawling phishing campaign",
         "nine vulnerabilities detailed",
         "acronis backup plugin"
+      ]
+    },
+    {
+      "timestamp": "2026-12-05 10:03",
+      "articles": 56,
+      "top_keywords": [
+        "sprawling phishing campaign",
+        "offensive cyber activities",
+        "twitter whistleblower complaint",
+        "nine vulnerabilities detailed",
+        "targeting jetbrains teamcity"
       ]
     }
   ]

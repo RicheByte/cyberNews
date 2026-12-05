@@ -1,72 +1,96 @@
 {
-  "last_updated": "2026-12-05 00:31",
+  "last_updated": "2026-12-05 10:03",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
+    "sprawling phishing campaign",
     "offensive cyber activities",
     "twitter whistleblower complaint",
-    "sprawling phishing campaign",
     "nine vulnerabilities detailed",
-    "acronis backup plugin",
     "targeting jetbrains teamcity",
     "hijack build agents",
     "chinese speaking hackers",
     "cyber strike ai",
     "zimbra collaboration suite",
+    "wago os linux",
     "things iot products",
+    "theory britain will",
+    "targeted iphone users",
     "suspected automated abuse",
+    "statistics cisa warns",
     "self hosted email",
     "seize full control",
     "restore data locked",
     "poses significant risks",
-    "pose significant risks",
-    "october 8 2026",
-    "november 2026 cisa",
-    "inject shell commands"
+    "pose significant risks"
   ],
   "trending": [
     {
+      "keyword": "sprawling phishing campaign",
+      "mentions": 732
+    },
+    {
       "keyword": "offensive cyber activities",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2956
-    },
-    {
-      "keyword": "sprawling phishing campaign",
-      "mentions": 731
+      "mentions": 2957
     },
     {
       "keyword": "nine vulnerabilities detailed",
-      "mentions": 2
-    },
-    {
-      "keyword": "acronis backup plugin",
-      "mentions": 1
+      "mentions": 3
     },
     {
       "keyword": "targeting jetbrains teamcity",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "hijack build agents",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "chinese speaking hackers",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "cyber strike ai",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "zimbra collaboration suite",
-      "mentions": 4
+      "mentions": 5
+    },
+    {
+      "keyword": "wago os linux",
+      "mentions": 1
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
+      "value_score": 90,
+      "value_signals": [
+        "CVE mentioned",
+        "Patch/update",
+        "CISA/KEV ×4",
+        "High severity",
+        "Exploit wording"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -123,31 +147,6 @@
       "value_score": 18,
       "value_signals": [
         "Patch/update"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
-      "published": "Fri, 04 Dec 2026 12:38:57 +0530",
-      "value_score": 62,
-      "value_signals": [
-        "Ransomware ×2",
-        "High severity ×2"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
-      "published": "Fri, 04 Dec 2026 09:49:14 +0530",
-      "value_score": 74,
-      "value_signals": [
-        "CVE mentioned",
-        "CISA/KEV ×3",
-        "Exploit wording"
       ]
     },
     {

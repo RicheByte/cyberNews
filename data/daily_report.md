@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-05 00:31 UTC  
+> **Last Updated:** 2026-12-05 10:03 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**offensive cyber activities** • **twitter whistleblower complaint** • **sprawling phishing campaign** • **nine vulnerabilities detailed** • **acronis backup plugin** • **targeting jetbrains teamcity** • **hijack build agents** • **chinese speaking hackers** • **cyber strike ai** • **zimbra collaboration suite** • **things iot products** • **suspected automated abuse** • **self hosted email** • **seize full control** • **restore data locked** • **poses significant risks** • **pose significant risks** • **october 8 2026** • **november 2026 cisa** • **inject shell commands**
+**sprawling phishing campaign** • **offensive cyber activities** • **twitter whistleblower complaint** • **nine vulnerabilities detailed** • **targeting jetbrains teamcity** • **hijack build agents** • **chinese speaking hackers** • **cyber strike ai** • **zimbra collaboration suite** • **wago os linux** • **things iot products** • **theory britain will** • **targeted iphone users** • **suspected automated abuse** • **statistics cisa warns** • **self hosted email** • **seize full control** • **restore data locked** • **poses significant risks** • **pose significant risks**
 
 ---
 
@@ -16,14 +16,14 @@
 
 ### The Hacker News
 
+- [Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html)
+- [CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html)
 - [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 - [GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)
 - [Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)
 - [ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)
 - [Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns](https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html)
 - [New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)
-- [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
-- [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
 
 ### BleepingComputer
 

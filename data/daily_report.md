@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-06 09:46 UTC  
+> **Last Updated:** 2026-12-06 18:27 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**fbi warns hackers** • **critical infrastructure hackers** • **hijack build agents** • **anthropic separately found** • **twitter whistleblower complaint** • **seize full control** • **offensive cyber activities** • **inject shell commands** • **frontier model speculation** • **chief technology officer** • **statistics cisa warns** • **poses significant risks** • **pose significant risks** • **november 2026 cisa** • **3 critical pingidm** • **wago os linux** • **things iot products** • **targeting jetbrains teamcity** • **targeted iphone users** • **sprawling phishing campaign**
+**hijack build agents** • **critical infrastructure hackers** • **anthropic separately found** • **twitter whistleblower complaint** • **seize full control** • **offensive cyber activities** • **inject shell commands** • **frontier model speculation** • **chief technology officer** • **statistics cisa warns** • **poses significant risks** • **pose significant risks** • **november 2026 cisa** • **3 critical pingidm** • **fbi warns hackers** • **wago os linux** • **things iot products** • **targeting jetbrains teamcity** • **targeted iphone users** • **sprawling phishing campaign**
 
 ---
 
@@ -27,14 +27,14 @@
 
 ### BleepingComputer
 
+- [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
+- [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
 - [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
 - [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
 - [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
 - [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
 - [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 - [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
-- [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
-- [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
 
 ### Krebs on Security
 

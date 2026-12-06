@@ -1,69 +1,69 @@
 {
-  "last_updated": "2026-12-05 19:46",
+  "last_updated": "2026-12-06 01:24",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "fbi warns hackers",
     "critical infrastructure hackers",
     "hijack build agents",
+    "anthropic separately found",
     "twitter whistleblower complaint",
-    "targeted iphone users",
-    "sprawling phishing campaign",
     "seize full control",
     "offensive cyber activities",
     "inject shell commands",
     "frontier model speculation",
     "chief technology officer",
-    "targeting jetbrains teamcity",
     "statistics cisa warns",
     "poses significant risks",
     "pose significant risks",
     "november 2026 cisa",
-    "anthropic separately found",
     "3 critical pingidm",
     "wago os linux",
-    "things iot products"
+    "things iot products",
+    "targeting jetbrains teamcity",
+    "targeted iphone users",
+    "sprawling phishing campaign"
   ],
   "trending": [
     {
       "keyword": "fbi warns hackers",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "critical infrastructure hackers",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "hijack build agents",
-      "mentions": 3
+      "mentions": 4
+    },
+    {
+      "keyword": "anthropic separately found",
+      "mentions": 2
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2958
-    },
-    {
-      "keyword": "targeted iphone users",
-      "mentions": 2
-    },
-    {
-      "keyword": "sprawling phishing campaign",
-      "mentions": 733
+      "mentions": 2959
     },
     {
       "keyword": "seize full control",
-      "mentions": 28
+      "mentions": 29
     },
     {
       "keyword": "offensive cyber activities",
-      "mentions": 8
+      "mentions": 9
     },
     {
       "keyword": "inject shell commands",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "frontier model speculation",
-      "mentions": 1
+      "mentions": 2
+    },
+    {
+      "keyword": "chief technology officer",
+      "mentions": 5
     }
   ],
   "articles": [
@@ -157,6 +157,18 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "value_score": 28,
+      "value_signals": [
+        "Breach/leak",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
       "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
@@ -223,15 +235,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
       "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
       "published": "Fri, 04 Dec 2026 10:00:10 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "published": "Fri, 04 Dec 2026 09:15:23 -0500",
       "value_score": 10,
       "value_signals": []
     },

@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-05 19:46 UTC |
+| 🕐 Last Updated | 2026-12-06 01:24 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`fbi warns hackers` • `critical infrastructure hackers` • `hijack build agents` • `twitter whistleblower complaint` • `targeted iphone users` • `sprawling phishing campaign` • `seize full control` • `offensive cyber activities` • `inject shell commands` • `frontier model speculation`
+`fbi warns hackers` • `critical infrastructure hackers` • `hijack build agents` • `anthropic separately found` • `twitter whistleblower complaint` • `seize full control` • `offensive cyber activities` • `inject shell commands` • `frontier model speculation` • `chief technology officer`
 
 ## 📄 Reports
 

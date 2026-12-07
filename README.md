@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-06 18:27 UTC |
+| 🕐 Last Updated | 2026-12-07 01:40 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`hijack build agents` • `critical infrastructure hackers` • `anthropic separately found` • `twitter whistleblower complaint` • `seize full control` • `offensive cyber activities` • `inject shell commands` • `frontier model speculation` • `chief technology officer` • `statistics cisa warns`
+`anthropic separately found` • `twitter whistleblower complaint` • `seize full control` • `offensive cyber activities` • `inject shell commands` • `frontier model speculation` • `chief technology officer` • `backdoor called eagerbee` • `statistics cisa warns` • `poses significant risks`
 
 ## 📄 Reports
 

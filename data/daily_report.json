@@ -1,10 +1,8 @@
 {
-  "last_updated": "2026-12-06 18:27",
+  "last_updated": "2026-12-07 01:40",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "hijack build agents",
-    "critical infrastructure hackers",
     "anthropic separately found",
     "twitter whistleblower complaint",
     "seize full control",
@@ -12,58 +10,60 @@
     "inject shell commands",
     "frontier model speculation",
     "chief technology officer",
+    "backdoor called eagerbee",
     "statistics cisa warns",
     "poses significant risks",
     "pose significant risks",
+    "data breach involving",
+    "critical infrastructure hackers",
     "november 2026 cisa",
     "3 critical pingidm",
-    "fbi warns hackers",
+    "cyber strike ai",
+    "ai finds cracks",
     "wago os linux",
-    "things iot products",
-    "targeting jetbrains teamcity",
-    "targeted iphone users",
-    "sprawling phishing campaign"
+    "third party vendor",
+    "things iot products"
   ],
   "trending": [
     {
-      "keyword": "hijack build agents",
-      "mentions": 6
-    },
-    {
-      "keyword": "critical infrastructure hackers",
-      "mentions": 4
-    },
-    {
       "keyword": "anthropic separately found",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2961
+      "mentions": 2962
     },
     {
       "keyword": "seize full control",
-      "mentions": 31
+      "mentions": 32
     },
     {
       "keyword": "offensive cyber activities",
-      "mentions": 11
+      "mentions": 12
     },
     {
       "keyword": "inject shell commands",
-      "mentions": 5
+      "mentions": 6
     },
     {
       "keyword": "frontier model speculation",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "chief technology officer",
-      "mentions": 7
+      "mentions": 8
+    },
+    {
+      "keyword": "backdoor called eagerbee",
+      "mentions": 1
     },
     {
       "keyword": "statistics cisa warns",
-      "mentions": 5
+      "mentions": 6
+    },
+    {
+      "keyword": "poses significant risks",
+      "mentions": 74
     }
   ],
   "articles": [
@@ -157,6 +157,39 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "published": "Sun, 06 Dec 2026 16:27:55 -0500",
+      "value_score": 16,
+      "value_signals": [
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "published": "Sun, 06 Dec 2026 16:01:30 -0500",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "published": "Sun, 06 Dec 2026 13:36:49 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
@@ -205,39 +238,6 @@
       "value_score": 34,
       "value_signals": [
         "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "summary": "[...]",
-      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Backdoor"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "published": "Fri, 04 Dec 2026 14:18:19 -0500",
-      "value_score": 50,
-      "value_signals": [
-        "CVE mentioned",
-        "High severity ×2",
-        "Exploit wording"
       ]
     },
     {

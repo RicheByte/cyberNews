@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-06 18:27 UTC  
+> **Last Updated:** 2026-12-07 01:40 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**hijack build agents** • **critical infrastructure hackers** • **anthropic separately found** • **twitter whistleblower complaint** • **seize full control** • **offensive cyber activities** • **inject shell commands** • **frontier model speculation** • **chief technology officer** • **statistics cisa warns** • **poses significant risks** • **pose significant risks** • **november 2026 cisa** • **3 critical pingidm** • **fbi warns hackers** • **wago os linux** • **things iot products** • **targeting jetbrains teamcity** • **targeted iphone users** • **sprawling phishing campaign**
+**anthropic separately found** • **twitter whistleblower complaint** • **seize full control** • **offensive cyber activities** • **inject shell commands** • **frontier model speculation** • **chief technology officer** • **backdoor called eagerbee** • **statistics cisa warns** • **poses significant risks** • **pose significant risks** • **data breach involving** • **critical infrastructure hackers** • **november 2026 cisa** • **3 critical pingidm** • **cyber strike ai** • **ai finds cracks** • **wago os linux** • **third party vendor** • **things iot products**
 
 ---
 
@@ -27,14 +27,14 @@
 
 ### BleepingComputer
 
+- [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/)
+- [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
+- [Principal Financial Group hit by cyberattack, takes systems offline](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
 - [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
 - [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
 - [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
 - [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/)
 - [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
-- [CTM360: Fake Google Play and App Store pages push casino scams](https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/)
-- [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
-- [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/)
 
 ### Krebs on Security
 

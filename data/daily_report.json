@@ -1,72 +1,113 @@
 {
-  "last_updated": "2026-12-07 01:40",
+  "last_updated": "2026-12-07 10:53",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
+    "p 256 anthropic",
+    "drop p 256",
     "anthropic separately found",
     "twitter whistleblower complaint",
     "seize full control",
     "offensive cyber activities",
-    "inject shell commands",
+    "fundamentals still stay",
     "frontier model speculation",
+    "cve 2026 139934",
     "chief technology officer",
-    "backdoor called eagerbee",
-    "statistics cisa warns",
     "poses significant risks",
     "pose significant risks",
-    "data breach involving",
     "critical infrastructure hackers",
-    "november 2026 cisa",
-    "3 critical pingidm",
     "cyber strike ai",
     "ai finds cracks",
     "wago os linux",
+    "threat actors exploited",
     "third party vendor",
-    "things iot products"
+    "things iot products",
+    "sprawling phishing campaign"
   ],
   "trending": [
     {
-      "keyword": "anthropic separately found",
-      "mentions": 5
-    },
-    {
-      "keyword": "twitter whistleblower complaint",
-      "mentions": 2962
-    },
-    {
-      "keyword": "seize full control",
-      "mentions": 32
-    },
-    {
-      "keyword": "offensive cyber activities",
-      "mentions": 12
-    },
-    {
-      "keyword": "inject shell commands",
-      "mentions": 6
-    },
-    {
-      "keyword": "frontier model speculation",
-      "mentions": 5
-    },
-    {
-      "keyword": "chief technology officer",
-      "mentions": 8
-    },
-    {
-      "keyword": "backdoor called eagerbee",
+      "keyword": "p 256 anthropic",
       "mentions": 1
     },
     {
-      "keyword": "statistics cisa warns",
+      "keyword": "drop p 256",
+      "mentions": 1
+    },
+    {
+      "keyword": "anthropic separately found",
       "mentions": 6
     },
     {
-      "keyword": "poses significant risks",
-      "mentions": 74
+      "keyword": "twitter whistleblower complaint",
+      "mentions": 2963
+    },
+    {
+      "keyword": "seize full control",
+      "mentions": 33
+    },
+    {
+      "keyword": "offensive cyber activities",
+      "mentions": 13
+    },
+    {
+      "keyword": "fundamentals still stay",
+      "mentions": 1
+    },
+    {
+      "keyword": "frontier model speculation",
+      "mentions": 6
+    },
+    {
+      "keyword": "cve 2026 139934",
+      "mentions": 1
+    },
+    {
+      "keyword": "chief technology officer",
+      "mentions": 9
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+      "value_score": 30,
+      "value_signals": [
+        "Backdoor",
+        "Phishing"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "published": "Mon, 07 Dec 2026 11:46:21 +0530",
+      "value_score": 93,
+      "value_signals": [
+        "CVE mentioned ×2",
+        "Zero-day",
+        "Patch/update",
+        "Multiple CVEs",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+      "value_score": 58,
+      "value_signals": [
+        "CVE mentioned",
+        "Patch/update",
+        "High severity ×2",
+        "Exploit wording"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -121,38 +162,30 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
-      "value_score": 90,
+      "source": "BleepingComputer",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+      "value_score": 99,
       "value_signals": [
         "CVE mentioned",
-        "Patch/update",
-        "CISA/KEV ×4",
-        "High severity",
+        "Active exploitation",
+        "CISA/KEV ×2",
         "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-      "published": "Fri, 04 Dec 2026 21:46:11 +0530",
-      "value_score": 34,
+      "source": "BleepingComputer",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+      "value_score": 74,
       "value_signals": [
-        "Backdoor ×2"
+        "Zero-day ×2",
+        "High severity",
+        "Exploit wording"
       ]
     },
     {
@@ -218,26 +251,6 @@
       "value_signals": [
         "Breach/leak",
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
       ]
     },
     {
@@ -409,6 +422,39 @@
     },
     {
       "source": "Security Week",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "published": "Mon, 07 Dec 2026 10:49:47 +0000",
+      "value_score": 32,
+      "value_signals": [
+        "High severity ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
+      "published": "Mon, 07 Dec 2026 09:35:00 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+      "published": "Mon, 07 Dec 2026 07:48:45 +0000",
+      "value_score": 66,
+      "value_signals": [
+        "Zero-day ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
       "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
@@ -455,39 +501,6 @@
       "value_signals": [
         "Breach/leak ×2"
       ]
-    },
-    {
-      "source": "Security Week",
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "published": "Fri, 04 Dec 2026 10:51:24 +0000",
-      "value_score": 34,
-      "value_signals": [
-        "CVE mentioned",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-      "published": "Fri, 04 Dec 2026 10:42:06 +0000",
-      "value_score": 54,
-      "value_signals": [
-        "Ransomware ×2",
-        "High severity"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-      "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-      "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
-      "published": "Fri, 04 Dec 2026 08:54:17 +0000",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Threatpost",

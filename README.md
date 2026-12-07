@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-07 01:40 UTC |
+| 🕐 Last Updated | 2026-12-07 10:53 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`anthropic separately found` • `twitter whistleblower complaint` • `seize full control` • `offensive cyber activities` • `inject shell commands` • `frontier model speculation` • `chief technology officer` • `backdoor called eagerbee` • `statistics cisa warns` • `poses significant risks`
+`p 256 anthropic` • `drop p 256` • `anthropic separately found` • `twitter whistleblower complaint` • `seize full control` • `offensive cyber activities` • `fundamentals still stay` • `frontier model speculation` • `cve 2026 139934` • `chief technology officer`
 
 ## 📄 Reports
 

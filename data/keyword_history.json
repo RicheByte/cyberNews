@@ -375,7 +375,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2962,
+      "count": 2963,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -2230,7 +2230,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 736,
+      "count": 737,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2402,7 +2402,8 @@
         "2026-12-01",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ]
     },
     "model agnostic abstractions": {
@@ -4324,7 +4325,7 @@
       ]
     },
     "poses significant risks": {
-      "count": 74,
+      "count": 75,
       "dates": [
         "2026-01-14",
         "2026-03-13",
@@ -4348,7 +4349,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 36,
+      "count": 37,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -10763,7 +10764,7 @@
       ]
     },
     "third party vendor": {
-      "count": 33,
+      "count": 34,
       "dates": [
         "2026-03-10",
         "2026-03-11",
@@ -22176,10 +22177,11 @@
       ]
     },
     "threat actors exploited": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-06-29",
-        "2026-06-30"
+        "2026-06-30",
+        "2026-12-07"
       ]
     },
     "shinyhunters peoplesoft breach": {
@@ -35416,7 +35418,7 @@
       ]
     },
     "seize full control": {
-      "count": 32,
+      "count": 33,
       "dates": [
         "2026-10-24",
         "2026-10-25",
@@ -36615,7 +36617,7 @@
       ]
     },
     "things iot products": {
-      "count": 59,
+      "count": 60,
       "dates": [
         "2026-11-06",
         "2026-11-07",
@@ -38185,7 +38187,7 @@
       ]
     },
     "chief technology officer": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-11-23",
         "2026-11-24",
@@ -38811,7 +38813,7 @@
       ]
     },
     "offensive cyber activities": {
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-12-01",
         "2026-12-02",
@@ -38908,7 +38910,7 @@
       ]
     },
     "cyber strike ai": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-02",
         "2026-12-03",
@@ -39136,7 +39138,7 @@
       ]
     },
     "wago os linux": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-05",
         "2026-12-06",
@@ -39166,7 +39168,7 @@
       ]
     },
     "critical infrastructure hackers": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-05",
         "2026-12-06",
@@ -39174,7 +39176,7 @@
       ]
     },
     "frontier model speculation": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-05",
         "2026-12-06",
@@ -39182,7 +39184,7 @@
       ]
     },
     "anthropic separately found": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-05",
         "2026-12-06",
@@ -39210,6 +39212,30 @@
       ]
     },
     "ai finds cracks": {
+      "count": 2,
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    "p 256 anthropic": {
+      "count": 1,
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    "drop p 256": {
+      "count": 1,
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    "fundamentals still stay": {
+      "count": 1,
+      "dates": [
+        "2026-12-07"
+      ]
+    },
+    "cve 2026 139934": {
       "count": 1,
       "dates": [
         "2026-12-07"
@@ -39217,17 +39243,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-03 01:59",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "1 0 0",
-        "1 12 8",
-        "valid saml assertion",
-        "twitter whistleblower complaint"
-      ]
-    },
     {
       "timestamp": "2026-11-03 09:15",
       "articles": 56,
@@ -40315,6 +40330,17 @@
         "seize full control",
         "offensive cyber activities",
         "inject shell commands"
+      ]
+    },
+    {
+      "timestamp": "2026-12-07 10:53",
+      "articles": 56,
+      "top_keywords": [
+        "p 256 anthropic",
+        "drop p 256",
+        "anthropic separately found",
+        "twitter whistleblower complaint",
+        "seize full control"
       ]
     }
   ]

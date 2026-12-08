@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-08 01:07 UTC  
+> **Last Updated:** 2026-12-08 12:43 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**mixpanel resets credentials** • **cve 2026 139934** • **p 256 anthropic** • **drop p 256** • **twitter whistleblower complaint** • **nvidia gpu drivers** • **fragile networks remain** • **former governing party** • **fake windows apps** • **expose corporate credentials** • **x post referring** • **israeli company behind** • **unknown threat actor** • **malicious cyber actors** • **machine speed attacks** • **remote unauthorized attacker** • **week's security news** • **wago os linux** • **things iot products** • **sprawling phishing campaign**
+**5 million customers** • **twitter whistleblower complaint** • **repositories researchers found** • **pause automated terraform** • **nvidia gpu drivers** • **fragile networks remain** • **fake windows apps** • **987 000 employee** • **335 000 current** • **supplies major automakers** • **next major iteration** • **issues will surface** • **week's security news** • **web app exposes** • **wago os linux** • **sprawling phishing campaign** • **seize full control** • **poses significant risks** • **pose significant risks** • **mobile devices equipped**
 
 ---
 
@@ -16,25 +16,25 @@
 
 ### The Hacker News
 
+- [5 AI Attacks of 2026: What to Test on Your Website Now](https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html)
+- [Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw](https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html)
+- [Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec](https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html)
+- [HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html)
+- [WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved](https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html)
+- [CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts](https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html)
 - [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
 - [⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html)
-- [The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It](https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html)
-- [TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution](https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html)
-- [Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware](https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html)
-- [Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor](https://thehackernews.com/2026/12/patchwork-hackers-target-123.html)
-- [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html)
-- [Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned](https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html)
 
 ### BleepingComputer
 
+- [CISA orders feds to mitigate exploited Exchange flaw by Thursday](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/)
+- [Australia Post discloses data breach affecting 5 million customers](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
+- [Woolworths shuts down website, online shopping after new breach](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/)
+- [Fortra revokes all Cobalt Strike license keys after cyberattack](https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/)
+- [AARP takes systems offline over AI-related security concerns](https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/)
 - [Hackers flood GitHub with fake Windows apps to spread infostealers](https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/)
 - [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)
 - [LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/)
-- [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
-- [Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/)
-- [DoorDash hack allegedly exposed 274 million email addresses](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
-- [TeamViewer urges customers to patch max severity RCE chain](https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/)
-- [NRG Energy discloses data breach exposing customer information](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
 
 ### Krebs on Security
 
@@ -60,14 +60,14 @@
 
 ### Security Week
 
+- [Cybersecurity M&A Roundup: 31 Deals Announced in November 2026](https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/)
+- [South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack](https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/)
+- [Researcher Earns $75,000 for Google.com Vulnerability](https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/)
+- [Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft](https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/)
+- [274 Million Emails Potentially Impacted by DoorDash Data Breach](https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/)
 - [Method Security Hits $1.4 Billion Valuation With $140 Million Series B](https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/)
 - [DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards](https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/)
 - [US Power Giant NRG Reveals Customer Data Theft](https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/)
-- [Mixpanel Resets Credentials in Response to Cyberattack](https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/)
-- [CISA Adds Exploited Azure API Management Vulnerability to KEV](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/)
-- [Critical PingIDM Vulnerabilities Exploited in Attacks](https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/)
-- [OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256](https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/)
-- [Microsoft Warns of Exploited Exchange Zero-Day](https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/)
 
 ### Threatpost
 

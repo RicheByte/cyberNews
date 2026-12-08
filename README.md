@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-08 01:07 UTC |
+| 🕐 Last Updated | 2026-12-08 12:43 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`mixpanel resets credentials` • `cve 2026 139934` • `p 256 anthropic` • `drop p 256` • `twitter whistleblower complaint` • `nvidia gpu drivers` • `fragile networks remain` • `former governing party` • `fake windows apps` • `expose corporate credentials`
+`5 million customers` • `twitter whistleblower complaint` • `repositories researchers found` • `pause automated terraform` • `nvidia gpu drivers` • `fragile networks remain` • `fake windows apps` • `987 000 employee` • `335 000 current` • `supplies major automakers`
 
 ## 📄 Reports
 

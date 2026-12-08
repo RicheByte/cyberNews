@@ -376,7 +376,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2964,
+      "count": 2965,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -2232,7 +2232,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 738,
+      "count": 739,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -4328,7 +4328,7 @@
       ]
     },
     "poses significant risks": {
-      "count": 75,
+      "count": 76,
       "dates": [
         "2026-01-14",
         "2026-03-13",
@@ -4348,11 +4348,12 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "pose significant risks": {
-      "count": 37,
+      "count": 38,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -4368,7 +4369,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "dire critical rating": {
@@ -35422,7 +35424,7 @@
       ]
     },
     "seize full control": {
-      "count": 33,
+      "count": 34,
       "dates": [
         "2026-10-24",
         "2026-10-25",
@@ -35439,7 +35441,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "customer's downloads folder": {
@@ -37061,11 +37064,12 @@
       ]
     },
     "mobile devices equipped": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-11-11",
         "2026-12-01",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-08"
       ]
     },
     "massive drop comes": {
@@ -39143,7 +39147,7 @@
       ]
     },
     "wago os linux": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-05",
         "2026-12-06",
@@ -39257,13 +39261,13 @@
       ]
     },
     "nvidia gpu drivers": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-08"
       ]
     },
     "fragile networks remain": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-08"
       ]
@@ -39275,7 +39279,7 @@
       ]
     },
     "fake windows apps": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-08"
       ]
@@ -39311,6 +39315,60 @@
       ]
     },
     "week's security news": {
+      "count": 2,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "5 million customers": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "repositories researchers found": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "pause automated terraform": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "987 000 employee": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "335 000 current": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "supplies major automakers": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "next major iteration": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "issues will surface": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "web app exposes": {
       "count": 1,
       "dates": [
         "2026-12-08"
@@ -39318,17 +39376,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-03 17:28",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "cpguard security tool",
-        "unnamed company suspected",
-        "cloud charges google",
-        "ai agents take"
-      ]
-    },
     {
       "timestamp": "2026-11-03 22:47",
       "articles": 56,
@@ -40416,6 +40463,17 @@
         "p 256 anthropic",
         "drop p 256",
         "twitter whistleblower complaint"
+      ]
+    },
+    {
+      "timestamp": "2026-12-08 12:43",
+      "articles": 56,
+      "top_keywords": [
+        "5 million customers",
+        "twitter whistleblower complaint",
+        "repositories researchers found",
+        "pause automated terraform",
+        "nvidia gpu drivers"
       ]
     }
   ]

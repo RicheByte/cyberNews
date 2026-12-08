@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-07 10:53 UTC |
+| 🕐 Last Updated | 2026-12-08 01:07 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`p 256 anthropic` • `drop p 256` • `anthropic separately found` • `twitter whistleblower complaint` • `seize full control` • `offensive cyber activities` • `fundamentals still stay` • `frontier model speculation` • `cve 2026 139934` • `chief technology officer`
+`mixpanel resets credentials` • `cve 2026 139934` • `p 256 anthropic` • `drop p 256` • `twitter whistleblower complaint` • `nvidia gpu drivers` • `fragile networks remain` • `former governing party` • `fake windows apps` • `expose corporate credentials`
 
 ## 📄 Reports
 

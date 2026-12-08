@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-08",
     "2026-11-09",
     "2026-11-10",
     "2026-11-11",
@@ -29,7 +28,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 570,
+      "count": 571,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -178,7 +178,8 @@
         "2026-10-30",
         "2026-11-01",
         "2026-11-02",
-        "2026-11-04"
+        "2026-11-04",
+        "2026-12-08"
       ]
     },
     "user named csnemess": {
@@ -375,7 +376,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2963,
+      "count": 2964,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -732,7 +733,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "supposed wayward package": {
@@ -2230,7 +2232,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 737,
+      "count": 738,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2403,7 +2405,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "model agnostic abstractions": {
@@ -19026,7 +19029,7 @@
       ]
     },
     "unknown threat actor": {
-      "count": 48,
+      "count": 49,
       "dates": [
         "2026-05-29",
         "2026-05-30",
@@ -19043,7 +19046,8 @@
         "2026-11-13",
         "2026-11-14",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-08"
       ]
     },
     "protect user data": {
@@ -36617,7 +36621,7 @@
       ]
     },
     "things iot products": {
-      "count": 60,
+      "count": 61,
       "dates": [
         "2026-11-06",
         "2026-11-07",
@@ -36642,7 +36646,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "step change improvement": {
@@ -39138,11 +39143,12 @@
       ]
     },
     "wago os linux": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "targeted iphone users": {
@@ -39218,15 +39224,17 @@
       ]
     },
     "p 256 anthropic": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "drop p 256": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     "fundamentals still stay": {
@@ -39236,24 +39244,80 @@
       ]
     },
     "cve 2026 139934": {
+      "count": 2,
+      "dates": [
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    },
+    "mixpanel resets credentials": {
       "count": 1,
       "dates": [
-        "2026-12-07"
+        "2026-12-08"
+      ]
+    },
+    "nvidia gpu drivers": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "fragile networks remain": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "former governing party": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "fake windows apps": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "expose corporate credentials": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "x post referring": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "israeli company behind": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "machine speed attacks": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "remote unauthorized attacker": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
+      ]
+    },
+    "week's security news": {
+      "count": 1,
+      "dates": [
+        "2026-12-08"
       ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-03 09:15",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "run arbitrary code",
-        "building ai agents",
-        "1 12 8",
-        "1 0 0"
-      ]
-    },
     {
       "timestamp": "2026-11-03 17:28",
       "articles": 56,
@@ -40341,6 +40405,17 @@
         "anthropic separately found",
         "twitter whistleblower complaint",
         "seize full control"
+      ]
+    },
+    {
+      "timestamp": "2026-12-08 01:07",
+      "articles": 56,
+      "top_keywords": [
+        "mixpanel resets credentials",
+        "cve 2026 139934",
+        "p 256 anthropic",
+        "drop p 256",
+        "twitter whistleblower complaint"
       ]
     }
   ]

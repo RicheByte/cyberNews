@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-08 12:43 UTC |
+| 🕐 Last Updated | 2026-12-09 00:29 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`5 million customers` • `twitter whistleblower complaint` • `repositories researchers found` • `pause automated terraform` • `nvidia gpu drivers` • `fragile networks remain` • `fake windows apps` • `987 000 employee` • `335 000 current` • `supplies major automakers`
+`repositories researchers found` • `texas workforce commission` • `cve 2026 114938` • `security updates addressing` • `kora security emerges` • `restore data locked` • `helped steal data` • `manipulate ai systems` • `claude ai models` • `twitter whistleblower complaint`
 
 ## 📄 Reports
 

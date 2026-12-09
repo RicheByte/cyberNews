@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-09",
     "2026-11-10",
     "2026-11-11",
     "2026-11-12",
@@ -29,7 +28,8 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -376,7 +376,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2965,
+      "count": 2966,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -734,7 +734,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     },
     "supposed wayward package": {
@@ -34116,10 +34117,11 @@
       ]
     },
     "security updates addressing": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-10-13",
-        "2026-10-14"
+        "2026-10-14",
+        "2026-12-09"
       ]
     },
     "much deeper penetration": {
@@ -35424,7 +35426,7 @@
       ]
     },
     "seize full control": {
-      "count": 34,
+      "count": 35,
       "dates": [
         "2026-10-24",
         "2026-10-25",
@@ -35442,7 +35444,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     },
     "customer's downloads folder": {
@@ -38228,7 +38231,7 @@
       ]
     },
     "restore data locked": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-11-23",
         "2026-11-26",
@@ -38236,7 +38239,8 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-09"
       ]
     },
     "jensen huang's resignation": {
@@ -39327,9 +39331,10 @@
       ]
     },
     "repositories researchers found": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     },
     "pause automated terraform": {
@@ -39369,24 +39374,98 @@
       ]
     },
     "web app exposes": {
+      "count": 2,
+      "dates": [
+        "2026-12-08",
+        "2026-12-09"
+      ]
+    },
+    "texas workforce commission": {
       "count": 1,
       "dates": [
-        "2026-12-08"
+        "2026-12-09"
+      ]
+    },
+    "cve 2026 114938": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "kora security emerges": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "helped steal data": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "manipulate ai systems": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "claude ai models": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "cve 2026 143532": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "security operations teams": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "modify data within": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "kernel's cve list": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "token verification vulnerability": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "microsoft closes 2026": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "unemployment benefits portal": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "told every customer": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
       ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-03 22:47",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "cpguard security tool",
-        "cloud charges google",
-        "unnamed company suspected",
-        "ai agents take"
-      ]
-    },
     {
       "timestamp": "2026-11-04 04:30",
       "articles": 56,
@@ -40474,6 +40553,17 @@
         "repositories researchers found",
         "pause automated terraform",
         "nvidia gpu drivers"
+      ]
+    },
+    {
+      "timestamp": "2026-12-09 00:29",
+      "articles": 56,
+      "top_keywords": [
+        "repositories researchers found",
+        "texas workforce commission",
+        "cve 2026 114938",
+        "security updates addressing",
+        "kora security emerges"
       ]
     }
   ]

@@ -376,7 +376,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2966,
+      "count": 2967,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1439,7 +1439,7 @@
       ]
     },
     "national security risk": {
-      "count": 560,
+      "count": 561,
       "dates": [
         "2025-12-19",
         "2026-01-15",
@@ -1560,7 +1560,8 @@
         "2026-11-23",
         "2026-11-25",
         "2026-11-26",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-09"
       ]
     },
     "open source millions": {
@@ -3031,7 +3032,7 @@
       ]
     },
     "130 companies tangled": {
-      "count": 464,
+      "count": 465,
       "dates": [
         "2026-01-05",
         "2026-01-09",
@@ -3104,7 +3105,8 @@
         "2026-11-10",
         "2026-11-19",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-09"
       ]
     },
     "corporate data stolen": {
@@ -5798,10 +5800,11 @@
       ]
     },
     "recent data breach": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-01-24",
-        "2026-01-25"
+        "2026-01-25",
+        "2026-12-09"
       ]
     },
     "tracking security flaws": {
@@ -8788,12 +8791,13 @@
       ]
     },
     "execute code remotely": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-02-19",
         "2026-10-17",
         "2026-10-18",
-        "2026-10-19"
+        "2026-10-19",
+        "2026-12-09"
       ]
     },
     "missing something crucial": {
@@ -39307,9 +39311,10 @@
       ]
     },
     "machine speed attacks": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ]
     },
     "remote unauthorized attacker": {
@@ -39387,7 +39392,7 @@
       ]
     },
     "cve 2026 114938": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-09"
       ]
@@ -39411,7 +39416,7 @@
       ]
     },
     "claude ai models": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-09"
       ]
@@ -39423,13 +39428,13 @@
       ]
     },
     "security operations teams": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-09"
       ]
     },
     "modify data within": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-09"
       ]
@@ -39463,20 +39468,69 @@
       "dates": [
         "2026-12-09"
       ]
+    },
+    "december security updates": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "run untrusted containers": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "sql server 78": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "run malicious javascript": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "reinsurance giant took": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "infiltrate corporate networks": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "fake github activity": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "escape container sandbox": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "ai penetration testing": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
+    },
+    "cve 2026 142748": {
+      "count": 1,
+      "dates": [
+        "2026-12-09"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-04 04:30",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "cpguard security tool",
-        "cloud charges google",
-        "unnamed company suspected",
-        "ai agents take"
-      ]
-    },
     {
       "timestamp": "2026-11-04 13:39",
       "articles": 56,
@@ -40564,6 +40618,17 @@
         "cve 2026 114938",
         "security updates addressing",
         "kora security emerges"
+      ]
+    },
+    {
+      "timestamp": "2026-12-09 14:06",
+      "articles": 56,
+      "top_keywords": [
+        "december security updates",
+        "run untrusted containers",
+        "cve 2026 114938",
+        "sql server 78",
+        "modify data within"
       ]
     }
   ]

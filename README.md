@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-09 00:29 UTC |
+| 🕐 Last Updated | 2026-12-09 14:06 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`repositories researchers found` • `texas workforce commission` • `cve 2026 114938` • `security updates addressing` • `kora security emerges` • `restore data locked` • `helped steal data` • `manipulate ai systems` • `claude ai models` • `twitter whistleblower complaint`
+`december security updates` • `run untrusted containers` • `cve 2026 114938` • `sql server 78` • `modify data within` • `run malicious javascript` • `execute code remotely` • `twitter whistleblower complaint` • `reinsurance giant took` • `infiltrate corporate networks`
 
 ## 📄 Reports
 

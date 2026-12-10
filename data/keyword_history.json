@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-10",
     "2026-11-11",
     "2026-11-12",
     "2026-11-13",
@@ -29,7 +28,8 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -376,7 +376,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2967,
+      "count": 2968,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -735,7 +735,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "supposed wayward package": {
@@ -3032,7 +3033,7 @@
       ]
     },
     "130 companies tangled": {
-      "count": 465,
+      "count": 466,
       "dates": [
         "2026-01-05",
         "2026-01-09",
@@ -3106,7 +3107,8 @@
         "2026-11-19",
         "2026-11-24",
         "2026-11-25",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "corporate data stolen": {
@@ -8791,13 +8793,14 @@
       ]
     },
     "execute code remotely": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-02-19",
         "2026-10-17",
         "2026-10-18",
         "2026-10-19",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "missing something crucial": {
@@ -37793,12 +37796,13 @@
       ]
     },
     "november 17 2026": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-11-18",
         "2026-11-21",
         "2026-11-22",
-        "2026-11-23"
+        "2026-11-23",
+        "2026-12-10"
       ]
     },
     "manipulate network communications": {
@@ -38235,7 +38239,7 @@
       ]
     },
     "restore data locked": {
-      "count": 16,
+      "count": 17,
       "dates": [
         "2026-11-23",
         "2026-11-26",
@@ -38244,7 +38248,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-05",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "jensen huang's resignation": {
@@ -39392,9 +39397,10 @@
       ]
     },
     "cve 2026 114938": {
-      "count": 2,
+      "count": 3,
       "dates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "kora security emerges": {
@@ -39434,9 +39440,10 @@
       ]
     },
     "modify data within": {
-      "count": 2,
+      "count": 3,
       "dates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "kernel's cve list": {
@@ -39476,9 +39483,10 @@
       ]
     },
     "run untrusted containers": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "sql server 78": {
@@ -39488,9 +39496,10 @@
       ]
     },
     "run malicious javascript": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "reinsurance giant took": {
@@ -39512,9 +39521,10 @@
       ]
     },
     "escape container sandbox": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "ai penetration testing": {
@@ -39524,24 +39534,68 @@
       ]
     },
     "cve 2026 142748": {
+      "count": 2,
+      "dates": [
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    },
+    "cobalt strike licenses": {
       "count": 1,
       "dates": [
-        "2026-12-09"
+        "2026-12-10"
+      ]
+    },
+    "download server offline": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    "high severity flaws": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    "quietly run code": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    "headline driven priorities": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    "gain elevated privileges": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    "caused service disruption": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    "employee identity verification": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
+      ]
+    },
+    "2026 taught us": {
+      "count": 1,
+      "dates": [
+        "2026-12-10"
       ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-04 13:39",
-      "articles": 56,
-      "top_keywords": [
-        "recommended immediate actions",
-        "chrome 157 rolls",
-        "authentication bypass vulnerability",
-        "valid saml assertion",
-        "twitter whistleblower complaint"
-      ]
-    },
     {
       "timestamp": "2026-11-04 20:38",
       "articles": 48,
@@ -40629,6 +40683,17 @@
         "cve 2026 114938",
         "sql server 78",
         "modify data within"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10 06:01",
+      "articles": 56,
+      "top_keywords": [
+        "cobalt strike licenses",
+        "cve 2026 114938",
+        "execute code remotely",
+        "download server offline",
+        "high severity flaws"
       ]
     }
   ]

@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-09 14:06 UTC |
+| 🕐 Last Updated | 2026-12-10 06:01 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`december security updates` • `run untrusted containers` • `cve 2026 114938` • `sql server 78` • `modify data within` • `run malicious javascript` • `execute code remotely` • `twitter whistleblower complaint` • `reinsurance giant took` • `infiltrate corporate networks`
+`cobalt strike licenses` • `cve 2026 114938` • `execute code remotely` • `download server offline` • `high severity flaws` • `modify data within` • `run untrusted containers` • `quietly run code` • `cve 2026 142748` • `twitter whistleblower complaint`
 
 ## 📄 Reports
 

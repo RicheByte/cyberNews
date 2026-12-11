@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-11 00:59 UTC |
+| 🕐 Last Updated | 2026-12-11 17:30 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`improper validation vulnerability` • `2 000 organizations` • `2 200 hosts` • `critical security flaw` • `replace hard drives` • `download server offline` • `twitter whistleblower complaint` • `main linux branches` • `fbi informed congress` • `diabetes patients especially`
+`replace hard drives` • `twitter whistleblower complaint` • `production system closing` • `least 5 times` • `joint press release` • `diabetes patients especially` • `cobalt strike licenses` • `authentication bypass citrix` • `critical security flaw` • `nemesiis attacks hit`
 
 ## 📄 Reports
 

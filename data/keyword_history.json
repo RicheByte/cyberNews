@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-11",
     "2026-11-12",
     "2026-11-13",
     "2026-11-14",
@@ -29,7 +28,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -376,7 +376,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2968,
+      "count": 2969,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -736,7 +736,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ]
     },
     "supposed wayward package": {
@@ -1389,7 +1390,7 @@
       ]
     },
     "critical security flaw": {
-      "count": 202,
+      "count": 203,
       "dates": [
         "2025-12-19",
         "2025-12-20",
@@ -1427,7 +1428,8 @@
         "2026-09-24",
         "2026-09-26",
         "2026-09-27",
-        "2026-09-28"
+        "2026-09-28",
+        "2026-12-11"
       ]
     },
     "denmark's critical infrastructure": {
@@ -4748,9 +4750,10 @@
       ]
     },
     "high severity vulnerability": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-01-15"
+        "2026-01-15",
+        "2026-12-11"
       ]
     },
     "amd processors researchers": {
@@ -15468,9 +15471,10 @@
       ]
     },
     "band security updates": {
-      "count": 3,
+      "count": 4,
       "dates": [
-        "2026-04-23"
+        "2026-04-23",
+        "2026-12-11"
       ]
     },
     "targeting windows systems": {
@@ -39541,15 +39545,17 @@
       ]
     },
     "cobalt strike licenses": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ]
     },
     "download server offline": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ]
     },
     "high severity flaws": {
@@ -39593,20 +39599,93 @@
       "dates": [
         "2026-12-10"
       ]
+    },
+    "improper validation vulnerability": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "2 000 organizations": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "2 200 hosts": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "replace hard drives": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "main linux branches": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "fbi informed congress": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "diabetes patients especially": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "broad reach across": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "derail ai agents": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "ai assisted component": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "unauthenticated access execution": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "security firm trail": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "notifying affected individuals": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
+    },
+    "heightened security concerns": {
+      "count": 1,
+      "dates": [
+        "2026-12-11"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-04 20:38",
-      "articles": 48,
-      "top_keywords": [
-        "chrome 157 rolls",
-        "fake login pages",
-        "webmail sessions dreamhost",
-        "twitter whistleblower complaint",
-        "surveillance campaign designed"
-      ]
-    },
     {
       "timestamp": "2026-11-05 01:56",
       "articles": 48,
@@ -40694,6 +40773,17 @@
         "execute code remotely",
         "download server offline",
         "high severity flaws"
+      ]
+    },
+    {
+      "timestamp": "2026-12-11 00:59",
+      "articles": 56,
+      "top_keywords": [
+        "improper validation vulnerability",
+        "2 000 organizations",
+        "2 200 hosts",
+        "critical security flaw",
+        "replace hard drives"
       ]
     }
   ]

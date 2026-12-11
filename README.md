@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-10 06:01 UTC |
+| 🕐 Last Updated | 2026-12-11 00:59 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`cobalt strike licenses` • `cve 2026 114938` • `execute code remotely` • `download server offline` • `high severity flaws` • `modify data within` • `run untrusted containers` • `quietly run code` • `cve 2026 142748` • `twitter whistleblower complaint`
+`improper validation vulnerability` • `2 000 organizations` • `2 200 hosts` • `critical security flaw` • `replace hard drives` • `download server offline` • `twitter whistleblower complaint` • `main linux branches` • `fbi informed congress` • `diabetes patients especially`
 
 ## 📄 Reports
 

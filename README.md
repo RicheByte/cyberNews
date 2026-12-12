@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-11 17:30 UTC |
+| 🕐 Last Updated | 2026-12-12 09:03 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`replace hard drives` • `twitter whistleblower complaint` • `production system closing` • `least 5 times` • `joint press release` • `diabetes patients especially` • `cobalt strike licenses` • `authentication bypass citrix` • `critical security flaw` • `nemesiis attacks hit`
+`public software repositories` • `twitter whistleblower complaint` • `replace hard drives` • `production system closing` • `least 5 times` • `joint press release` • `group's second takedown` • `fruityloops 2 7` • `diabetes patients especially` • `authentication bypass citrix`
 
 ## 📄 Reports
 

@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 572,
+      "count": 573,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -377,7 +377,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2972,
+      "count": 2973,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1910,10 +1910,11 @@
       ]
     },
     "inductive automation ignition": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2025-12-23",
-        "2025-12-24"
+        "2025-12-24",
+        "2026-12-13"
       ]
     },
     "exploits surrounding ics": {
@@ -2240,7 +2241,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 741,
+      "count": 742,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -30857,12 +30858,13 @@
       ]
     },
     "cyber espionage group": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-09-11",
         "2026-09-12",
         "2026-09-13",
-        "2026-09-14"
+        "2026-09-14",
+        "2026-12-13"
       ]
     },
     "self hosted servers": {
@@ -39627,7 +39629,7 @@
       ]
     },
     "replace hard drives": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-11",
         "2026-12-12",
@@ -39647,7 +39649,7 @@
       ]
     },
     "diabetes patients especially": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-11",
         "2026-12-12",
@@ -39673,7 +39675,7 @@
       ]
     },
     "unauthenticated access execution": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-11",
         "2026-12-12",
@@ -39693,7 +39695,7 @@
       ]
     },
     "heightened security concerns": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-11",
         "2026-12-12",
@@ -39762,7 +39764,7 @@
       ]
     },
     "shopping cart showed": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-11",
         "2026-12-12",
@@ -39801,14 +39803,14 @@
       ]
     },
     "github tightens security": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-12",
         "2026-12-13"
       ]
     },
     "malicious project file": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-12",
         "2026-12-13"
@@ -39821,42 +39823,48 @@
       ]
     },
     "control c2 framework": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-13"
       ]
     },
     "improper validation bug": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-13"
       ]
     },
     "yet unpatched bug": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-13"
       ]
     },
     "popular python library": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-13"
       ]
     },
     "next 21 minutes": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-13"
       ]
     },
     "mqtt engine module": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-13"
       ]
     },
     "international police take": {
+      "count": 2,
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    "stormbamboo formerly stormcloud": {
       "count": 1,
       "dates": [
         "2026-12-13"
@@ -39864,17 +39872,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-05 23:09",
-      "articles": 56,
-      "top_keywords": [
-        "system whether attackers",
-        "1 2 million",
-        "sprawling phishing campaign",
-        "twitter whistleblower complaint",
-        "harmful content starting"
-      ]
-    },
     {
       "timestamp": "2026-11-06 04:45",
       "articles": 56,
@@ -40962,6 +40959,17 @@
         "diabetes patients especially",
         "control c2 framework",
         "improper validation bug"
+      ]
+    },
+    {
+      "timestamp": "2026-12-13 15:23",
+      "articles": 56,
+      "top_keywords": [
+        "sprawling phishing campaign",
+        "cyber espionage group",
+        "twitter whistleblower complaint",
+        "replace hard drives",
+        "diabetes patients especially"
       ]
     }
   ]

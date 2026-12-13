@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-13 01:44 UTC |
+| 🕐 Last Updated | 2026-12-13 15:23 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`twitter whistleblower complaint` • `replace hard drives` • `diabetes patients especially` • `control c2 framework` • `improper validation bug` • `software supply chains` • `public software repositories` • `unauthenticated access execution` • `malicious project file` • `frequent attack vector`
+`sprawling phishing campaign` • `cyber espionage group` • `twitter whistleblower complaint` • `replace hard drives` • `diabetes patients especially` • `control c2 framework` • `improper validation bug` • `unauthenticated access execution` • `malicious project file` • `heightened security concerns`
 
 ## 📄 Reports
 

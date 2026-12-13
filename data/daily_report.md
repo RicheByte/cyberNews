@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-13 01:44 UTC  
+> **Last Updated:** 2026-12-13 15:23 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**twitter whistleblower complaint** • **replace hard drives** • **diabetes patients especially** • **control c2 framework** • **improper validation bug** • **software supply chains** • **public software repositories** • **unauthenticated access execution** • **malicious project file** • **frequent attack vector** • **heightened security concerns** • **github tightens security** • **yet unpatched bug** • **sprawling phishing campaign** • **shopping cart showed** • **popular python library** • **next 21 minutes** • **mqtt engine module** • **malicious cyber actors** • **international police take**
+**sprawling phishing campaign** • **cyber espionage group** • **twitter whistleblower complaint** • **replace hard drives** • **diabetes patients especially** • **control c2 framework** • **improper validation bug** • **unauthenticated access execution** • **malicious project file** • **heightened security concerns** • **github tightens security** • **yet unpatched bug** • **stormbamboo formerly stormcloud** • **shopping cart showed** • **popular python library** • **next 21 minutes** • **mqtt engine module** • **malicious cyber actors** • **international police take** • **inductive automation ignition**
 
 ---
 
@@ -16,6 +16,7 @@
 
 ### The Hacker News
 
+- [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
 - [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
 - [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
 - [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
@@ -23,7 +24,6 @@
 - [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
 - [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
 - [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html)
-- [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
 
 ### BleepingComputer
 

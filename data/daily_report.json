@@ -1,72 +1,83 @@
 {
-  "last_updated": "2026-12-13 01:44",
+  "last_updated": "2026-12-13 15:23",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
+    "sprawling phishing campaign",
+    "cyber espionage group",
     "twitter whistleblower complaint",
     "replace hard drives",
     "diabetes patients especially",
     "control c2 framework",
     "improper validation bug",
-    "software supply chains",
-    "public software repositories",
     "unauthenticated access execution",
     "malicious project file",
-    "frequent attack vector",
     "heightened security concerns",
     "github tightens security",
     "yet unpatched bug",
-    "sprawling phishing campaign",
+    "stormbamboo formerly stormcloud",
     "shopping cart showed",
     "popular python library",
     "next 21 minutes",
     "mqtt engine module",
     "malicious cyber actors",
-    "international police take"
+    "international police take",
+    "inductive automation ignition"
   ],
   "trending": [
     {
+      "keyword": "sprawling phishing campaign",
+      "mentions": 742
+    },
+    {
+      "keyword": "cyber espionage group",
+      "mentions": 16
+    },
+    {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2972
+      "mentions": 2973
     },
     {
       "keyword": "replace hard drives",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "diabetes patients especially",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "control c2 framework",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "improper validation bug",
-      "mentions": 1
-    },
-    {
-      "keyword": "software supply chains",
-      "mentions": 3
-    },
-    {
-      "keyword": "public software repositories",
       "mentions": 2
     },
     {
       "keyword": "unauthenticated access execution",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "malicious project file",
-      "mentions": 2
+      "mentions": 3
     },
     {
-      "keyword": "frequent attack vector",
-      "mentions": 60
+      "keyword": "heightened security concerns",
+      "mentions": 5
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+      "value_score": 26,
+      "value_signals": [
+        "Phishing ×2"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -144,17 +155,6 @@
       "published": "Fri, 11 Dec 2026 18:10:00 +0530",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-      "published": "Fri, 11 Dec 2026 17:30:03 +0530",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
     },
     {
       "source": "BleepingComputer",

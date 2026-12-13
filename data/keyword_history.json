@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-13",
     "2026-11-14",
     "2026-11-15",
     "2026-11-16",
@@ -29,7 +28,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 571,
+      "count": 572,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -179,7 +179,8 @@
         "2026-11-01",
         "2026-11-02",
         "2026-11-04",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-13"
       ]
     },
     "user named csnemess": {
@@ -376,7 +377,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2971,
+      "count": 2972,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -738,7 +739,8 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "supposed wayward package": {
@@ -2238,7 +2240,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 740,
+      "count": 741,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2413,7 +2415,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "model agnostic abstractions": {
@@ -12645,7 +12648,7 @@
       ]
     },
     "frequent attack vector": {
-      "count": 59,
+      "count": 60,
       "dates": [
         "2026-03-26",
         "2026-03-29",
@@ -12664,7 +12667,8 @@
         "2026-06-16",
         "2026-11-03",
         "2026-11-13",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "things get shaky": {
@@ -39623,10 +39627,11 @@
       ]
     },
     "replace hard drives": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "main linux branches": {
@@ -39642,10 +39647,11 @@
       ]
     },
     "diabetes patients especially": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "broad reach across": {
@@ -39667,10 +39673,11 @@
       ]
     },
     "unauthenticated access execution": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "security firm trail": {
@@ -39686,10 +39693,11 @@
       ]
     },
     "heightened security concerns": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "production system closing": {
@@ -39727,10 +39735,11 @@
       ]
     },
     "software supply chains": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "threat actor's compromise": {
@@ -39753,10 +39762,11 @@
       ]
     },
     "shopping cart showed": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "next obfuscated phase": {
@@ -39772,9 +39782,10 @@
       ]
     },
     "public software repositories": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "group's second takedown": {
@@ -39790,15 +39801,17 @@
       ]
     },
     "github tightens security": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "malicious project file": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ]
     },
     "task pages known": {
@@ -39806,20 +39819,51 @@
       "dates": [
         "2026-12-12"
       ]
+    },
+    "control c2 framework": {
+      "count": 1,
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    "improper validation bug": {
+      "count": 1,
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    "yet unpatched bug": {
+      "count": 1,
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    "popular python library": {
+      "count": 1,
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    "next 21 minutes": {
+      "count": 1,
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    "mqtt engine module": {
+      "count": 1,
+      "dates": [
+        "2026-12-13"
+      ]
+    },
+    "international police take": {
+      "count": 1,
+      "dates": [
+        "2026-12-13"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-05 17:48",
-      "articles": 48,
-      "top_keywords": [
-        "system whether attackers",
-        "web server behind",
-        "sprawling phishing campaign",
-        "1 2 million",
-        "twitter whistleblower complaint"
-      ]
-    },
     {
       "timestamp": "2026-11-05 23:09",
       "articles": 56,
@@ -40907,6 +40951,17 @@
         "replace hard drives",
         "production system closing",
         "least 5 times"
+      ]
+    },
+    {
+      "timestamp": "2026-12-13 01:44",
+      "articles": 56,
+      "top_keywords": [
+        "twitter whistleblower complaint",
+        "replace hard drives",
+        "diabetes patients especially",
+        "control c2 framework",
+        "improper validation bug"
       ]
     }
   ]

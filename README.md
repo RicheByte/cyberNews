@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-12 09:03 UTC |
+| 🕐 Last Updated | 2026-12-13 01:44 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`public software repositories` • `twitter whistleblower complaint` • `replace hard drives` • `production system closing` • `least 5 times` • `joint press release` • `group's second takedown` • `fruityloops 2 7` • `diabetes patients especially` • `authentication bypass citrix`
+`twitter whistleblower complaint` • `replace hard drives` • `diabetes patients especially` • `control c2 framework` • `improper validation bug` • `software supply chains` • `public software repositories` • `unauthenticated access execution` • `malicious project file` • `frequent attack vector`
 
 ## 📄 Reports
 

@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-13 15:23 UTC  
+> **Last Updated:** 2026-12-14 06:00 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**sprawling phishing campaign** • **cyber espionage group** • **twitter whistleblower complaint** • **replace hard drives** • **diabetes patients especially** • **control c2 framework** • **improper validation bug** • **unauthenticated access execution** • **malicious project file** • **heightened security concerns** • **github tightens security** • **yet unpatched bug** • **stormbamboo formerly stormcloud** • **shopping cart showed** • **popular python library** • **next 21 minutes** • **mqtt engine module** • **malicious cyber actors** • **international police take** • **inductive automation ignition**
+**sprawling phishing campaign** • **cyber espionage group** • **twitter whistleblower complaint** • **replace hard drives** • **diabetes patients especially** • **control c2 framework** • **improper validation bug** • **yet unpatched bug** • **unauthenticated access execution** • **stormbamboo formerly stormcloud** • **shopping cart showed** • **popular python library** • **next 21 minutes** • **mqtt engine module** • **malicious cyber actors** • **international police take** • **inductive automation ignition** • **heightened security concerns** • **github tightens security** • **full outage today**
 
 ---
 
@@ -27,6 +27,7 @@
 
 ### BleepingComputer
 
+- [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/)
 - [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
 - [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
 - [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/)
@@ -34,7 +35,6 @@
 - [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
 - [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
 - [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
-- [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
 
 ### Krebs on Security
 

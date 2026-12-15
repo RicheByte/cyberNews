@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-14 06:00 UTC |
+| 🕐 Last Updated | 2026-12-15 04:21 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`sprawling phishing campaign` • `cyber espionage group` • `twitter whistleblower complaint` • `replace hard drives` • `diabetes patients especially` • `control c2 framework` • `improper validation bug` • `yet unpatched bug` • `unauthenticated access execution` • `stormbamboo formerly stormcloud`
+`cve publication tracked` • `unauthenticated access execution` • `twitter whistleblower complaint` • `spread malicious code` • `replace hard drives` • `mqtt engine module` • `malicious cyber actors` • `contain employees personal` • `buy defenders time` • `allows ai assistants`
 
 ## 📄 Reports
 

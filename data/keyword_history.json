@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-15",
     "2026-11-16",
     "2026-11-17",
     "2026-11-18",
@@ -29,7 +28,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 574,
+      "count": 575,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -181,7 +181,8 @@
         "2026-11-04",
         "2026-12-08",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "user named csnemess": {
@@ -378,7 +379,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2974,
+      "count": 2975,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -742,7 +743,8 @@
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "supposed wayward package": {
@@ -1447,7 +1449,7 @@
       ]
     },
     "national security risk": {
-      "count": 561,
+      "count": 562,
       "dates": [
         "2025-12-19",
         "2026-01-15",
@@ -1569,7 +1571,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-12-03",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-15"
       ]
     },
     "open source millions": {
@@ -31666,14 +31669,15 @@
       ]
     },
     "ai driven attacks": {
-      "count": 17,
+      "count": 18,
       "dates": [
         "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
         "2026-10-13",
-        "2026-10-14"
+        "2026-10-14",
+        "2026-12-15"
       ]
     },
     "mfa won't save": {
@@ -39634,12 +39638,13 @@
       ]
     },
     "replace hard drives": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "main linux branches": {
@@ -39682,12 +39687,13 @@
       ]
     },
     "unauthenticated access execution": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "security firm trail": {
@@ -39703,12 +39709,13 @@
       ]
     },
     "heightened security concerns": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "production system closing": {
@@ -39813,11 +39820,12 @@
       ]
     },
     "github tightens security": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "malicious project file": {
@@ -39869,10 +39877,11 @@
       ]
     },
     "mqtt engine module": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ]
     },
     "international police take": {
@@ -39894,20 +39903,75 @@
       "dates": [
         "2026-12-14"
       ]
+    },
+    "cve publication tracked": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "spread malicious code": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "contain employees personal": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "buy defenders time": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "allows ai assistants": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "abused microsoft 365": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "security control building": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "security advice boils": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "core security control": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "sliver c2 implant": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
+    },
+    "shai hulud returns": {
+      "count": 1,
+      "dates": [
+        "2026-12-15"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-06 13:37",
-      "articles": 56,
-      "top_keywords": [
-        "openai model wrote",
-        "post quantum questions",
-        "alpine linux attackers",
-        "openssh rushes patches",
-        "harden refrigeration controllers"
-      ]
-    },
     {
       "timestamp": "2026-11-06 20:11",
       "articles": 56,
@@ -40995,6 +41059,17 @@
         "twitter whistleblower complaint",
         "replace hard drives",
         "diabetes patients especially"
+      ]
+    },
+    {
+      "timestamp": "2026-12-15 04:21",
+      "articles": 56,
+      "top_keywords": [
+        "cve publication tracked",
+        "unauthenticated access execution",
+        "twitter whistleblower complaint",
+        "spread malicious code",
+        "replace hard drives"
       ]
     }
   ]

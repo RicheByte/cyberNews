@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-15 04:21 UTC  
+> **Last Updated:** 2026-12-16 01:49 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**cve publication tracked** • **unauthenticated access execution** • **twitter whistleblower complaint** • **spread malicious code** • **replace hard drives** • **mqtt engine module** • **malicious cyber actors** • **contain employees personal** • **buy defenders time** • **allows ai assistants** • **ai driven attacks** • **abused microsoft 365** • **security control building** • **security advice boils** • **national security risk** • **heightened security concerns** • **github tightens security** • **core security control** • **sliver c2 implant** • **shai hulud returns**
+**webinar today testing** • **execute arbitrary code** • **verifying ai agents** • **tracked phishing detections** • **halts online shopping** • **agentic offensive framework** • **push infostealer hundreds** • **add ons available** • **improved siri ai** • **post vulnerability exploited** • **twitter whistleblower complaint** • **normal system operations** • **integrated web server** • **cause memory corruption** • **bypass authentication controls** • **token security explains** • **q4 2026 eviltokens** • **national security risk** • **malicious cyber actors** • **cve 2026 98432**
 
 ---
 
@@ -16,25 +16,25 @@
 
 ### The Hacker News
 
-- [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
-- [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
-- [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
-- [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
-- [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
-- [Your CI/CD Pipeline Has Production Access. Who Controls It?](https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html)
-- [Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
-- [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
+- [Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)
+- [Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html)
+- [Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses](https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html)
+- [2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027](https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html)
+- [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
+- [Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands](https://thehackernews.com/2026/12/citizen-developer-security-why-every.html)
+- [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+- [19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes](https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html)
 
 ### BleepingComputer
 
-- [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
-- [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
-- [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
-- [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
-- [Backup is now a security control: Building the 2027 MSP stack](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
-- [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/)
-- [Microsoft: Windows Server 2016 reaches end of support next month](https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/)
-- [Microsoft says December security updates may fail on some PCs](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/)
+- [Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
+- [AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/)
+- [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/)
+- [Trend Micro discloses data breach after NemesIIS attacks](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
+- [Cloud security: Credentials can be rotated, but trust can't](https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/)
+- [Woolworths reports $180 million sales loss after cyberattacks](https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/)
+- [Microsoft warns of freezes, performance issues on PCs without TPM](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/)
+- [Hackers automate NemesIIS exploitation with self-spreading malware](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
 
 ### Krebs on Security
 
@@ -49,25 +49,25 @@
 
 ### Dark Reading
 
+- [Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
+- [Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)
+- ['SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365](https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365)
+- [Self-Spreading NemesIIS Worm Targeting Vulnerable Servers](https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers)
+- [LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny](https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses)
 - [US Government Agencies Hit by AI-Driven NemesIIS Attacks](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)
 - [StormBamboo Uses Nepali Disaster to Phish Tibetans](https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans)
 - [Shai-Hulud Returns, This Time Targeting AI Agents](https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents)
-- [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
-- [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
-- [GitHub Tightens Security for Development Workflows, but Threats Persist](https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist)
-- [Researchers Trick Offensive AI Agents Into Playing Video Games](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)
-- [Who Knew DNA Could Secure Data Storage?](https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage)
 
 ### Security Week
 
-- [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
-- [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/)
-- [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)
-- [Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks](https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/)
-- [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
-- [Deloitte Notifies US Employees of Payroll Data Breach](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
-- [US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
-- [British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/)
+- [Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/)
+- [Aurascape Raises $55 Million in Series B Funding](https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/)
+- [Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores](https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/)
+- [EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks](https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/)
+- [Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations](https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/)
+- [Vulnerability Exploited in Chrome Among 347 Fixed by Apple](https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/)
+- [Webinar Today: Testing and Verifying AI Agents](https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/)
+- [US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days](https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/)
 
 ### Threatpost
 
@@ -82,14 +82,14 @@
 
 ### CISA Alerts
 
-- [G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities](https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises)
-- [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
-- [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
-- [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
-- [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
-- [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
-- [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
-- [Sungrow Logger1000A](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
+- [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
+- [Siemens COMOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
+- [Siemens WIBU CodeMeter Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
+- [Schneider Electric PowerLogic Engineering Suite](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05)
+- [Siemens SENTRON 7KT PAC1261 Data Manager](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11)
+- [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
+- [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13)
+- [Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04)
 
 ---
 

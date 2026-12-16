@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-15 04:21 UTC |
+| 🕐 Last Updated | 2026-12-16 01:49 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`cve publication tracked` • `unauthenticated access execution` • `twitter whistleblower complaint` • `spread malicious code` • `replace hard drives` • `mqtt engine module` • `malicious cyber actors` • `contain employees personal` • `buy defenders time` • `allows ai assistants`
+`webinar today testing` • `execute arbitrary code` • `verifying ai agents` • `tracked phishing detections` • `halts online shopping` • `agentic offensive framework` • `push infostealer hundreds` • `add ons available` • `improved siri ai` • `post vulnerability exploited`
 
 ## 📄 Reports
 

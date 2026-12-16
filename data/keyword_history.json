@@ -1,6 +1,5 @@
 {
   "dates": [
-    "2026-11-16",
     "2026-11-17",
     "2026-11-18",
     "2026-11-19",
@@ -29,7 +28,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "keywords": {
     "five cybersecurity predictions": {
@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 575,
+      "count": 576,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -182,7 +182,8 @@
         "2026-12-08",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ]
     },
     "user named csnemess": {
@@ -379,7 +380,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2975,
+      "count": 2976,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -744,7 +745,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ]
     },
     "supposed wayward package": {
@@ -1230,7 +1232,7 @@
       ]
     },
     "execute arbitrary code": {
-      "count": 192,
+      "count": 193,
       "dates": [
         "2025-12-18",
         "2025-12-19",
@@ -1277,7 +1279,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-16"
       ]
     },
     "france arrests latvian": {
@@ -1449,7 +1452,7 @@
       ]
     },
     "national security risk": {
-      "count": 562,
+      "count": 563,
       "dates": [
         "2025-12-19",
         "2026-01-15",
@@ -1572,7 +1575,8 @@
         "2026-11-26",
         "2026-12-03",
         "2026-12-09",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ]
     },
     "open source millions": {
@@ -2986,7 +2990,7 @@
       ]
     },
     "token security explains": {
-      "count": 45,
+      "count": 46,
       "dates": [
         "2026-01-05",
         "2026-01-06",
@@ -3003,7 +3007,8 @@
         "2026-09-30",
         "2026-10-01",
         "2026-10-28",
-        "2026-10-29"
+        "2026-10-29",
+        "2026-12-16"
       ]
     },
     "advanced ai technologies": {
@@ -10702,9 +10707,10 @@
       ]
     },
     "bypass authentication controls": {
-      "count": 2,
+      "count": 3,
       "dates": [
-        "2026-03-10"
+        "2026-03-10",
+        "2026-12-16"
       ]
     },
     "called ai agents": {
@@ -37689,11 +37695,12 @@
       ]
     },
     "cause memory corruption": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-11-17",
         "2026-11-18",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-16"
       ]
     },
     "various siemens products": {
@@ -39969,20 +39976,87 @@
       "dates": [
         "2026-12-15"
       ]
+    },
+    "webinar today testing": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "verifying ai agents": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "tracked phishing detections": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "halts online shopping": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "agentic offensive framework": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "push infostealer hundreds": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "add ons available": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "improved siri ai": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "post vulnerability exploited": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "normal system operations": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "integrated web server": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "q4 2026 eviltokens": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "cve 2026 98432": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-06 20:11",
-      "articles": 56,
-      "top_keywords": [
-        "harden refrigeration controllers",
-        "twitter whistleblower complaint",
-        "sshole authentication bypass",
-        "sprawling phishing campaign",
-        "qnap app center"
-      ]
-    },
     {
       "timestamp": "2026-11-07 01:31",
       "articles": 56,
@@ -41070,6 +41144,17 @@
         "twitter whistleblower complaint",
         "spread malicious code",
         "replace hard drives"
+      ]
+    },
+    {
+      "timestamp": "2026-12-16 01:49",
+      "articles": 56,
+      "top_keywords": [
+        "webinar today testing",
+        "execute arbitrary code",
+        "verifying ai agents",
+        "tracked phishing detections",
+        "halts online shopping"
       ]
     }
   ]

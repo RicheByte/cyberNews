@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-16 13:05 UTC |
+| 🕐 Last Updated | 2026-12-16 21:59 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`execute arbitrary code` • `execute arbitrary commands` • `cve 2026 98432` • `allstate blaming ai` • `normal system operations` • `virginia announce actions` • `twitter whistleblower complaint` • `push infostealer hundreds` • `cause memory corruption` • `ai attack tools`
+`execute arbitrary code` • `cve 2026 98432` • `cve 2026 145930` • `twitter whistleblower complaint` • `pose significant risks` • `nist updates framework` • `legitimate rmm tool` • `cause memory corruption` • `botnet like infrastructure` • `missing authentication bug`
 
 ## 📄 Reports
 

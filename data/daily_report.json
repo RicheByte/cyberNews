@@ -1,72 +1,141 @@
 {
-  "last_updated": "2026-12-16 13:05",
+  "last_updated": "2026-12-16 21:59",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "execute arbitrary code",
-    "execute arbitrary commands",
     "cve 2026 98432",
-    "allstate blaming ai",
-    "normal system operations",
-    "virginia announce actions",
+    "cve 2026 145930",
     "twitter whistleblower complaint",
-    "push infostealer hundreds",
-    "cause memory corruption",
-    "ai attack tools",
-    "ai agent security",
-    "unauthenticated remote attacker",
-    "sprawling phishing campaign",
-    "south korea resulting",
-    "sliver c2 implant",
-    "shai hulud returns",
     "pose significant risks",
-    "malicious cyber actors",
-    "law enforcement investigations",
-    "kryptos logic's ties"
+    "nist updates framework",
+    "legitimate rmm tool",
+    "cause memory corruption",
+    "botnet like infrastructure",
+    "missing authentication bug",
+    "secure firewall asa",
+    "execute arbitrary commands",
+    "national security risk",
+    "information security bsi",
+    "ai agent security",
+    "vpn web server",
+    "vmware vcenter server",
+    "virginia announce actions",
+    "sprawling phishing campaign",
+    "south korea resulting"
   ],
   "trending": [
     {
       "keyword": "execute arbitrary code",
-      "mentions": 194
-    },
-    {
-      "keyword": "execute arbitrary commands",
-      "mentions": 34
+      "mentions": 195
     },
     {
       "keyword": "cve 2026 98432",
-      "mentions": 2
+      "mentions": 3
     },
     {
-      "keyword": "allstate blaming ai",
-      "mentions": 1
-    },
-    {
-      "keyword": "normal system operations",
-      "mentions": 2
-    },
-    {
-      "keyword": "virginia announce actions",
+      "keyword": "cve 2026 145930",
       "mentions": 1
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2977
+      "mentions": 2978
     },
     {
-      "keyword": "push infostealer hundreds",
-      "mentions": 2
+      "keyword": "pose significant risks",
+      "mentions": 40
+    },
+    {
+      "keyword": "nist updates framework",
+      "mentions": 1
+    },
+    {
+      "keyword": "legitimate rmm tool",
+      "mentions": 1
     },
     {
       "keyword": "cause memory corruption",
-      "mentions": 6
+      "mentions": 7
     },
     {
-      "keyword": "ai attack tools",
+      "keyword": "botnet like infrastructure",
+      "mentions": 1
+    },
+    {
+      "keyword": "missing authentication bug",
       "mentions": 1
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "published": "Thu, 17 Dec 2026 00:56:51 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "CVE mentioned",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+      "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+      "value_score": 100,
+      "value_signals": [
+        "CVE mentioned",
+        "Active exploitation ×2",
+        "RCE",
+        "High severity",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "Backdoor ×2"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "Backdoor ×3"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
+      "published": "Wed, 16 Dec 2026 18:24:08 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
     {
       "source": "The Hacker News",
       "title": "Rebuild the planet",
@@ -91,140 +160,71 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
-      "published": "Wed, 16 Dec 2026 15:54:02 +0530",
-      "value_score": 34,
+      "source": "BleepingComputer",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "published": "Wed, 16 Dec 2026 16:37:40 -0500",
+      "value_score": 40,
       "value_signals": [
-        "CVE mentioned",
+        "Breach/leak ×2",
         "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-      "published": "Wed, 16 Dec 2026 12:44:09 +0530",
+      "source": "BleepingComputer",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "published": "Wed, 16 Dec 2026 15:46:03 -0500",
       "value_score": 10,
       "value_signals": []
     },
     {
-      "source": "The Hacker News",
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
-      "published": "Wed, 16 Dec 2026 11:56:32 +0530",
-      "value_score": 26,
+      "source": "BleepingComputer",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
+      "value_score": 59,
       "value_signals": [
-        "Patch/update ×2"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-      "published": "Wed, 16 Dec 2026 11:16:48 +0530",
-      "value_score": 90,
-      "value_signals": [
-        "CVE mentioned",
-        "CISA/KEV ×4",
+        "Auth bypass",
+        "Backdoor",
         "High severity ×2",
         "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
-      "published": "Tue, 15 Dec 2026 21:52:43 +0530",
-      "value_score": 18,
+      "source": "BleepingComputer",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "published": "Wed, 16 Dec 2026 14:04:36 -0500",
+      "value_score": 61,
       "value_signals": [
-        "Patch/update"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
-      "published": "Tue, 15 Dec 2026 21:40:25 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "published": "Wed, 16 Dec 2026 08:01:09 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "published": "Wed, 16 Dec 2026 05:54:04 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "published": "Wed, 16 Dec 2026 04:34:00 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "published": "Wed, 16 Dec 2026 03:29:14 -0500",
-      "value_score": 100,
-      "value_signals": [
-        "Ransomware ×2",
-        "Auth bypass ×2",
-        "CISA/KEV ×2",
+        "Active exploitation",
+        "RCE",
         "Exploit wording"
       ]
     },
     {
       "source": "BleepingComputer",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-      "published": "Wed, 16 Dec 2026 02:19:18 -0500",
-      "value_score": 34,
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "published": "Wed, 16 Dec 2026 13:15:05 -0500",
+      "value_score": 58,
       "value_signals": [
-        "Breach/leak ×2"
+        "RCE ×2",
+        "High severity"
       ]
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "published": "Tue, 15 Dec 2026 15:53:52 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "published": "Tue, 15 Dec 2026 15:00:03 -0500",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "published": "Wed, 16 Dec 2026 11:46:07 -0500",
       "value_score": 18,
       "value_signals": [
         "Patch/update"
@@ -232,13 +232,27 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "published": "Tue, 15 Dec 2026 11:18:25 -0500",
-      "value_score": 26,
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "published": "Wed, 16 Dec 2026 10:28:51 -0500",
+      "value_score": 72,
       "value_signals": [
-        "Phishing ×2"
+        "CISA/KEV ×2",
+        "High severity ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "published": "Wed, 16 Dec 2026 10:00:10 -0500",
+      "value_score": 56,
+      "value_signals": [
+        "CISA/KEV ×2",
+        "Exploit wording"
       ]
     },
     {
@@ -337,6 +351,44 @@
     },
     {
       "source": "Dark Reading",
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+      "published": "Wed, 16 Dec 2026 20:38:20 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "published": "Wed, 16 Dec 2026 15:48:55 GMT",
+      "value_score": 18,
+      "value_signals": [
+        "Phishing"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+      "published": "Wed, 16 Dec 2026 14:46:24 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+      "published": "Wed, 16 Dec 2026 01:00:00 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
       "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
       "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
@@ -346,6 +398,15 @@
         "Ransomware",
         "Exploit wording"
       ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
+      "published": "Tue, 15 Dec 2026 22:23:42 GMT",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "Dark Reading",
@@ -366,57 +427,27 @@
       "value_signals": []
     },
     {
-      "source": "Dark Reading",
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-      "published": "Tue, 15 Dec 2026 17:46:26 GMT",
-      "value_score": 24,
+      "source": "Security Week",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+      "published": "Wed, 16 Dec 2026 14:22:28 +0000",
+      "value_score": 34,
       "value_signals": [
-        "High severity",
+        "CVE mentioned",
         "Exploit wording"
       ]
     },
     {
-      "source": "Dark Reading",
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-      "published": "Tue, 15 Dec 2026 13:00:00 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-      "published": "Mon, 14 Dec 2026 22:32:08 GMT",
+      "source": "Security Week",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
+      "published": "Wed, 16 Dec 2026 13:05:45 +0000",
       "value_score": 18,
       "value_signals": [
         "High severity"
       ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-      "published": "Mon, 14 Dec 2026 20:49:59 GMT",
-      "value_score": 24,
-      "value_signals": [
-        "Phishing",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
-      "published": "Mon, 14 Dec 2026 15:33:19 GMT",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Security Week",
@@ -480,30 +511,6 @@
         "CISA/KEV ×2",
         "High severity",
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-      "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-      "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
-      "published": "Wed, 16 Dec 2026 08:18:44 +0000",
-      "value_score": 42,
-      "value_signals": [
-        "PoC available",
-        "High severity ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
-      "published": "Tue, 15 Dec 2026 17:26:33 +0000",
-      "value_score": 18,
-      "value_signals": [
-        "Phishing"
       ]
     },
     {
@@ -588,6 +595,21 @@
       "published": "Mon, 22 Aug 2022 13:59:06 +0000",
       "value_score": 10,
       "value_signals": []
+    },
+    {
+      "source": "CISA Alerts",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-",
+      "published": "Wed, 16 Dec 26 12:00:00 +0000",
+      "value_score": 100,
+      "value_signals": [
+        "Source boost: CISA Alerts",
+        "CVE mentioned ×5",
+        "CISA/KEV ×5",
+        "Multiple CVEs",
+        "Exploit wording"
+      ]
     },
     {
       "source": "CISA Alerts",
@@ -681,20 +703,6 @@
         "Source boost: CISA Alerts",
         "Patch/update",
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remedi",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "value_score": 81,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned",
-        "RCE",
-        "High severity"
       ]
     }
   ],

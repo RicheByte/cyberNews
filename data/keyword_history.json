@@ -380,7 +380,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2977,
+      "count": 2978,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1232,7 +1232,7 @@
       ]
     },
     "execute arbitrary code": {
-      "count": 194,
+      "count": 195,
       "dates": [
         "2025-12-18",
         "2025-12-19",
@@ -1452,7 +1452,7 @@
       ]
     },
     "national security risk": {
-      "count": 563,
+      "count": 564,
       "dates": [
         "2025-12-19",
         "2026-01-15",
@@ -2251,7 +2251,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 744,
+      "count": 745,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -4380,7 +4380,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 39,
+      "count": 40,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -7307,7 +7307,7 @@
       ]
     },
     "execute arbitrary commands": {
-      "count": 34,
+      "count": 35,
       "dates": [
         "2026-02-05",
         "2026-02-06",
@@ -25453,7 +25453,7 @@
       ]
     },
     "ai agent security": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-07-24",
         "2026-07-25",
@@ -27583,7 +27583,7 @@
       ]
     },
     "vmware vcenter server": {
-      "count": 61,
+      "count": 62,
       "dates": [
         "2026-08-12",
         "2026-08-13",
@@ -27591,7 +27591,8 @@
         "2026-08-15",
         "2026-08-16",
         "2026-08-17",
-        "2026-11-21"
+        "2026-11-21",
+        "2026-12-16"
       ]
     },
     "even code execution": {
@@ -37700,7 +37701,7 @@
       ]
     },
     "cause memory corruption": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-11-17",
         "2026-11-18",
@@ -40057,7 +40058,7 @@
       ]
     },
     "cve 2026 98432": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-16"
       ]
@@ -40069,7 +40070,7 @@
       ]
     },
     "virginia announce actions": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-16"
       ]
@@ -40081,7 +40082,7 @@
       ]
     },
     "south korea resulting": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-16"
       ]
@@ -40097,20 +40098,57 @@
       "dates": [
         "2026-12-16"
       ]
+    },
+    "cve 2026 145930": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "nist updates framework": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "legitimate rmm tool": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "botnet like infrastructure": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "missing authentication bug": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "secure firewall asa": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "information security bsi": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "vpn web server": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-07 08:10",
-      "articles": 56,
-      "top_keywords": [
-        "sshole authentication bypass",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center",
-        "outdated dns records"
-      ]
-    },
     {
       "timestamp": "2026-11-07 16:01",
       "articles": 56,
@@ -41198,6 +41236,17 @@
         "cve 2026 98432",
         "allstate blaming ai",
         "normal system operations"
+      ]
+    },
+    {
+      "timestamp": "2026-12-16 21:59",
+      "articles": 56,
+      "top_keywords": [
+        "execute arbitrary code",
+        "cve 2026 98432",
+        "cve 2026 145930",
+        "twitter whistleblower complaint",
+        "pose significant risks"
       ]
     }
   ]

@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 576,
+      "count": 577,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -380,7 +380,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2976,
+      "count": 2977,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1232,7 +1232,7 @@
       ]
     },
     "execute arbitrary code": {
-      "count": 193,
+      "count": 194,
       "dates": [
         "2025-12-18",
         "2025-12-19",
@@ -2251,7 +2251,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 743,
+      "count": 744,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2428,7 +2428,8 @@
         "2026-12-08",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-16"
       ]
     },
     "model agnostic abstractions": {
@@ -3290,7 +3291,7 @@
       ]
     },
     "unauthenticated remote attacker": {
-      "count": 45,
+      "count": 46,
       "dates": [
         "2026-01-07",
         "2026-01-08",
@@ -3308,7 +3309,8 @@
         "2026-10-01",
         "2026-10-29",
         "2026-11-01",
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-16"
       ]
     },
     "remote authenticated attacker": {
@@ -4378,7 +4380,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 38,
+      "count": 39,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -4395,7 +4397,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-16"
       ]
     },
     "dire critical rating": {
@@ -7304,7 +7307,7 @@
       ]
     },
     "execute arbitrary commands": {
-      "count": 33,
+      "count": 34,
       "dates": [
         "2026-02-05",
         "2026-02-06",
@@ -7319,7 +7322,8 @@
         "2026-11-10",
         "2026-11-11",
         "2026-11-26",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-16"
       ]
     },
     "arbitrary system commands": {
@@ -25449,10 +25453,11 @@
       ]
     },
     "ai agent security": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-07-24",
-        "2026-07-25"
+        "2026-07-25",
+        "2026-12-16"
       ]
     },
     "xbow's testing got": {
@@ -37695,7 +37700,7 @@
       ]
     },
     "cause memory corruption": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-11-17",
         "2026-11-18",
@@ -39966,15 +39971,17 @@
       ]
     },
     "sliver c2 implant": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ]
     },
     "shai hulud returns": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ]
     },
     "webinar today testing": {
@@ -40008,7 +40015,7 @@
       ]
     },
     "push infostealer hundreds": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-16"
       ]
@@ -40032,7 +40039,7 @@
       ]
     },
     "normal system operations": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-16"
       ]
@@ -40050,6 +40057,42 @@
       ]
     },
     "cve 2026 98432": {
+      "count": 2,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "allstate blaming ai": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "virginia announce actions": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "ai attack tools": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "south korea resulting": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "law enforcement investigations": {
+      "count": 1,
+      "dates": [
+        "2026-12-16"
+      ]
+    },
+    "kryptos logic's ties": {
       "count": 1,
       "dates": [
         "2026-12-16"
@@ -40057,17 +40100,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-07 01:31",
-      "articles": 56,
-      "top_keywords": [
-        "sshole authentication bypass",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center",
-        "outdated dns records"
-      ]
-    },
     {
       "timestamp": "2026-11-07 08:10",
       "articles": 56,
@@ -41155,6 +41187,17 @@
         "verifying ai agents",
         "tracked phishing detections",
         "halts online shopping"
+      ]
+    },
+    {
+      "timestamp": "2026-12-16 13:05",
+      "articles": 56,
+      "top_keywords": [
+        "execute arbitrary code",
+        "execute arbitrary commands",
+        "cve 2026 98432",
+        "allstate blaming ai",
+        "normal system operations"
       ]
     }
   ]

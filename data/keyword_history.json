@@ -380,7 +380,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2979,
+      "count": 2980,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1233,7 +1233,7 @@
       ]
     },
     "execute arbitrary code": {
-      "count": 196,
+      "count": 197,
       "dates": [
         "2025-12-18",
         "2025-12-19",
@@ -4383,7 +4383,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 41,
+      "count": 42,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -16587,7 +16587,7 @@
       ]
     },
     "artificial intelligence ai": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-05-05",
         "2026-09-10",
@@ -25459,7 +25459,7 @@
       ]
     },
     "ai agent security": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-07-24",
         "2026-07-25",
@@ -37708,7 +37708,7 @@
       ]
     },
     "cause memory corruption": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-11-17",
         "2026-11-18",
@@ -38282,7 +38282,7 @@
       ]
     },
     "restore data locked": {
-      "count": 18,
+      "count": 19,
       "dates": [
         "2026-11-23",
         "2026-11-26",
@@ -38293,7 +38293,8 @@
         "2026-12-05",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-17"
       ]
     },
     "jensen huang's resignation": {
@@ -40066,14 +40067,14 @@
       ]
     },
     "cve 2026 98432": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-16",
         "2026-12-17"
       ]
     },
     "allstate blaming ai": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-16",
         "2026-12-17"
@@ -40087,7 +40088,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-16",
         "2026-12-17"
@@ -40112,7 +40113,7 @@
       ]
     },
     "cve 2026 145930": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-16",
         "2026-12-17"
@@ -40146,7 +40147,7 @@
       ]
     },
     "secure firewall asa": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-16",
         "2026-12-17"
@@ -40160,13 +40161,49 @@
       ]
     },
     "vpn web server": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-16",
         "2026-12-17"
       ]
     },
     "third party component": {
+      "count": 2,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "code execution flaw": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "security release per": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "consultancies law firms": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "december 17 2026": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "three supported branches": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "erase logs attackers": {
       "count": 1,
       "dates": [
         "2026-12-17"
@@ -40174,17 +40211,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-07 21:20",
-      "articles": 56,
-      "top_keywords": [
-        "fake security tools",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center",
-        "outdated dns records"
-      ]
-    },
     {
       "timestamp": "2026-11-08 01:00",
       "articles": 56,
@@ -41272,6 +41298,17 @@
         "cve 2026 98432",
         "cve 2026 145930",
         "twitter whistleblower complaint"
+      ]
+    },
+    {
+      "timestamp": "2026-12-17 10:43",
+      "articles": 56,
+      "top_keywords": [
+        "third party component",
+        "code execution flaw",
+        "cve 2026 98432",
+        "cve 2026 145930",
+        "security release per"
       ]
     }
   ]

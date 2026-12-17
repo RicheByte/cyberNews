@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-17 17:32 UTC |
+| 🕐 Last Updated | 2026-12-17 21:43 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`iis2bleed vulnerability tracked` • `december 17 2026` • `cve 2026 145705` • `pay 1 billion` • `security release per` • `remote system takeover` • `twitter whistleblower complaint` • `database records within` • `code execution flaw` • `serves malicious javascript`
+`1 billion settlement` • `iis2bleed vulnerability tracked` • `cve 2026 145705` • `twitter whistleblower complaint` • `15 battery plants` • `serves malicious javascript` • `push malicious workflows` • `malicious cyber actors` • `webrtc data channel` • `finding vulnerable servers`
 
 ## 📄 Reports
 

@@ -1,72 +1,96 @@
 {
-  "last_updated": "2026-12-17 17:32",
+  "last_updated": "2026-12-17 21:43",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
+    "1 billion settlement",
     "iis2bleed vulnerability tracked",
-    "december 17 2026",
     "cve 2026 145705",
-    "pay 1 billion",
-    "security release per",
-    "remote system takeover",
     "twitter whistleblower complaint",
-    "database records within",
-    "code execution flaw",
+    "15 battery plants",
     "serves malicious javascript",
     "push malicious workflows",
+    "malicious cyber actors",
     "webrtc data channel",
-    "released security updates",
-    "national security risk",
-    "post microsoft flags",
-    "apache web servers",
+    "finding vulnerable servers",
+    "remote system takeover",
     "udp port 40000",
     "typical enterprise operations",
     "target later opened",
-    "sprawling phishing campaign"
+    "sprawling phishing campaign",
+    "south korea resulting",
+    "server's setup allows",
+    "released security updates",
+    "public private keys",
+    "presents numerous areas"
   ],
   "trending": [
     {
-      "keyword": "iis2bleed vulnerability tracked",
+      "keyword": "1 billion settlement",
       "mentions": 1
     },
     {
-      "keyword": "december 17 2026",
+      "keyword": "iis2bleed vulnerability tracked",
       "mentions": 2
     },
     {
       "keyword": "cve 2026 145705",
-      "mentions": 1
-    },
-    {
-      "keyword": "pay 1 billion",
-      "mentions": 1
-    },
-    {
-      "keyword": "security release per",
       "mentions": 2
-    },
-    {
-      "keyword": "remote system takeover",
-      "mentions": 1
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2981
+      "mentions": 2982
     },
     {
-      "keyword": "database records within",
+      "keyword": "15 battery plants",
       "mentions": 1
     },
     {
-      "keyword": "code execution flaw",
+      "keyword": "serves malicious javascript",
       "mentions": 2
     },
     {
-      "keyword": "serves malicious javascript",
+      "keyword": "push malicious workflows",
+      "mentions": 2
+    },
+    {
+      "keyword": "malicious cyber actors",
+      "mentions": 578
+    },
+    {
+      "keyword": "webrtc data channel",
+      "mentions": 2
+    },
+    {
+      "keyword": "finding vulnerable servers",
       "mentions": 1
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+      "value_score": 52,
+      "value_signals": [
+        "RCE",
+        "High severity ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "published": "Fri, 18 Dec 2026 00:25:47 +0530",
+      "value_score": 18,
+      "value_signals": [
+        "High severity"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -131,24 +155,36 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-      "published": "Thu, 17 Dec 2026 17:00:39 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
-      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
+      "source": "BleepingComputer",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
       "value_score": 34,
       "value_signals": [
-        "Patch/update",
-        "High severity ×3"
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "published": "Thu, 17 Dec 2026 14:24:00 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "published": "Thu, 17 Dec 2026 12:32:37 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Backdoor"
       ]
     },
     {
@@ -203,39 +239,6 @@
       "published": "Thu, 17 Dec 2026 08:24:48 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "published": "Thu, 17 Dec 2026 07:21:42 -0500",
-      "value_score": 26,
-      "value_signals": [
-        "Patch/update ×3"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "published": "Thu, 17 Dec 2026 06:19:46 -0500",
-      "value_score": 16,
-      "value_signals": [
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
-      "value_score": 16,
-      "value_signals": [
-        "Exploit wording"
-      ]
     },
     {
       "source": "Krebs on Security",
@@ -412,6 +415,17 @@
     },
     {
       "source": "Security Week",
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+      "published": "Thu, 17 Dec 2026 18:35:51 +0000",
+      "value_score": 26,
+      "value_signals": [
+        "High severity ×3"
+      ]
+    },
+    {
+      "source": "Security Week",
       "title": "Redis Development Systems Hacked, Customer Data Exposed",
       "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
       "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
@@ -485,17 +499,6 @@
       "value_signals": [
         "CVE mentioned",
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-      "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-      "published": "Wed, 16 Dec 2026 13:05:45 +0000",
-      "value_score": 18,
-      "value_signals": [
-        "High severity"
       ]
     },
     {
@@ -652,6 +655,21 @@
     },
     {
       "source": "CISA Alerts",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the feder",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
+      "value_score": 100,
+      "value_signals": [
+        "Source boost: CISA Alerts",
+        "CVE mentioned ×3",
+        "CISA/KEV ×5",
+        "Multiple CVEs",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "CISA Alerts",
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infras",
@@ -673,22 +691,6 @@
       "value_score": 41,
       "value_signals": [
         "Source boost: CISA Alerts",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "OFFIS DCMTK",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Pub",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "value_score": 100,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned ×4",
-        "Breach/leak",
-        "High severity",
-        "Multiple CVEs",
         "Exploit wording"
       ]
     }

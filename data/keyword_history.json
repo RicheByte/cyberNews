@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 577,
+      "count": 578,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -183,7 +183,8 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     },
     "user named csnemess": {
@@ -380,7 +381,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2981,
+      "count": 2982,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -2254,7 +2255,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 746,
+      "count": 747,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -4703,7 +4704,7 @@
       ]
     },
     "released security updates": {
-      "count": 152,
+      "count": 153,
       "dates": [
         "2026-01-15",
         "2026-01-21",
@@ -40097,9 +40098,10 @@
       ]
     },
     "south korea resulting": {
-      "count": 2,
+      "count": 3,
       "dates": [
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     },
     "law enforcement investigations": {
@@ -40212,13 +40214,13 @@
       ]
     },
     "iis2bleed vulnerability tracked": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
     },
     "cve 2026 145705": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
@@ -40230,7 +40232,7 @@
       ]
     },
     "remote system takeover": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
@@ -40242,19 +40244,19 @@
       ]
     },
     "serves malicious javascript": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
     },
     "push malicious workflows": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
     },
     "webrtc data channel": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
@@ -40272,18 +40274,54 @@
       ]
     },
     "udp port 40000": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
     },
     "typical enterprise operations": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
     },
     "target later opened": {
+      "count": 2,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "1 billion settlement": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "15 battery plants": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "finding vulnerable servers": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "server's setup allows": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "public private keys": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "presents numerous areas": {
       "count": 1,
       "dates": [
         "2026-12-17"
@@ -40291,17 +40329,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-08 08:28",
-      "articles": 56,
-      "top_keywords": [
-        "fake security tools",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center",
-        "outdated dns records"
-      ]
-    },
     {
       "timestamp": "2026-11-08 16:28",
       "articles": 56,
@@ -41389,6 +41416,17 @@
         "cve 2026 145705",
         "pay 1 billion",
         "security release per"
+      ]
+    },
+    {
+      "timestamp": "2026-12-17 21:43",
+      "articles": 56,
+      "top_keywords": [
+        "1 billion settlement",
+        "iis2bleed vulnerability tracked",
+        "cve 2026 145705",
+        "twitter whistleblower complaint",
+        "15 battery plants"
       ]
     }
   ]

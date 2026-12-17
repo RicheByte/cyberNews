@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-16 21:59 UTC |
+| 🕐 Last Updated | 2026-12-17 02:08 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`execute arbitrary code` • `cve 2026 98432` • `cve 2026 145930` • `twitter whistleblower complaint` • `pose significant risks` • `nist updates framework` • `legitimate rmm tool` • `cause memory corruption` • `botnet like infrastructure` • `missing authentication bug`
+`third party component` • `execute arbitrary code` • `cve 2026 98432` • `cve 2026 145930` • `twitter whistleblower complaint` • `pose significant risks` • `nist updates framework` • `legitimate rmm tool` • `cause memory corruption` • `ai agent security`
 
 ## 📄 Reports
 

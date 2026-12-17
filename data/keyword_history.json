@@ -380,7 +380,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2980,
+      "count": 2981,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1454,7 +1454,7 @@
       ]
     },
     "national security risk": {
-      "count": 565,
+      "count": 566,
       "dates": [
         "2025-12-19",
         "2026-01-15",
@@ -2254,7 +2254,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 745,
+      "count": 746,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2432,7 +2432,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ]
     },
     "model agnostic abstractions": {
@@ -4702,7 +4703,7 @@
       ]
     },
     "released security updates": {
-      "count": 151,
+      "count": 152,
       "dates": [
         "2026-01-15",
         "2026-01-21",
@@ -4750,7 +4751,8 @@
         "2026-10-01",
         "2026-10-02",
         "2026-10-14",
-        "2026-10-15"
+        "2026-10-15",
+        "2026-12-17"
       ]
     },
     "auditability collide daily": {
@@ -40174,13 +40176,13 @@
       ]
     },
     "code execution flaw": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
     },
     "security release per": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
@@ -40192,7 +40194,7 @@
       ]
     },
     "december 17 2026": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-17"
       ]
@@ -40208,20 +40210,87 @@
       "dates": [
         "2026-12-17"
       ]
+    },
+    "iis2bleed vulnerability tracked": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "cve 2026 145705": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "pay 1 billion": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "remote system takeover": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "database records within": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "serves malicious javascript": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "push malicious workflows": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "webrtc data channel": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "post microsoft flags": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "apache web servers": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "udp port 40000": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "typical enterprise operations": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
+    },
+    "target later opened": {
+      "count": 1,
+      "dates": [
+        "2026-12-17"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-08 01:00",
-      "articles": 56,
-      "top_keywords": [
-        "fake security tools",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center",
-        "outdated dns records"
-      ]
-    },
     {
       "timestamp": "2026-11-08 08:28",
       "articles": 56,
@@ -41308,6 +41377,17 @@
         "code execution flaw",
         "cve 2026 98432",
         "cve 2026 145930",
+        "security release per"
+      ]
+    },
+    {
+      "timestamp": "2026-12-17 17:32",
+      "articles": 56,
+      "top_keywords": [
+        "iis2bleed vulnerability tracked",
+        "december 17 2026",
+        "cve 2026 145705",
+        "pay 1 billion",
         "security release per"
       ]
     }

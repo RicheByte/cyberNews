@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-17 10:43 UTC |
+| 🕐 Last Updated | 2026-12-17 17:32 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`third party component` • `code execution flaw` • `cve 2026 98432` • `cve 2026 145930` • `security release per` • `twitter whistleblower complaint` • `pose significant risks` • `consultancies law firms` • `cause memory corruption` • `ai attack tools`
+`iis2bleed vulnerability tracked` • `december 17 2026` • `cve 2026 145705` • `pay 1 billion` • `security release per` • `remote system takeover` • `twitter whistleblower complaint` • `database records within` • `code execution flaw` • `serves malicious javascript`
 
 ## 📄 Reports
 

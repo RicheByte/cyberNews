@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-17 21:43 UTC  
+> **Last Updated:** 2026-12-18 01:10 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**1 billion settlement** • **iis2bleed vulnerability tracked** • **cve 2026 145705** • **twitter whistleblower complaint** • **15 battery plants** • **serves malicious javascript** • **push malicious workflows** • **malicious cyber actors** • **webrtc data channel** • **finding vulnerable servers** • **remote system takeover** • **udp port 40000** • **typical enterprise operations** • **target later opened** • **sprawling phishing campaign** • **south korea resulting** • **server's setup allows** • **released security updates** • **public private keys** • **presents numerous areas**
+**1 billion settlement** • **iis2bleed vulnerability tracked** • **cve 2026 145705** • **twitter whistleblower complaint** • **15 battery plants** • **serves malicious javascript** • **push malicious workflows** • **malicious cyber actors** • **webrtc data channel** • **finding vulnerable servers** • **remote system takeover** • **udp port 40000** • **typical enterprise operations** • **target later opened** • **sprawling phishing campaign** • **south korea resulting** • **server's setup allows** • **released security updates** • **presents numerous areas** • **nist updates framework**
 
 ---
 
@@ -49,14 +49,14 @@
 
 ### Dark Reading
 
+- [Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
+- [What We Missed: Chinese Code Found in Air Force's Platform One](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one)
 - [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire)
 - [Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks](https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks)
 - [RandReaper UEFI Wiper Targets Israeli Security Ecosystem](https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem)
 - ['Operation Fake Badge' Targets Israelis for Remote System Takeover](https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover)
 - [Privacy Is Hard. NIST Updates Framework to Make It Easier](https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help)
 - [LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny](https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses)
-- [Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
-- [IBM Resets PQC Timeline, Moves Trust Roots Up](https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots)
 
 ### Security Week
 

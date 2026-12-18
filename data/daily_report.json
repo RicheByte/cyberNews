@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 21:43",
+  "last_updated": "2026-12-18 01:10",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -21,49 +21,49 @@
     "south korea resulting",
     "server's setup allows",
     "released security updates",
-    "public private keys",
-    "presents numerous areas"
+    "presents numerous areas",
+    "nist updates framework"
   ],
   "trending": [
     {
       "keyword": "1 billion settlement",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "iis2bleed vulnerability tracked",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "cve 2026 145705",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2982
+      "mentions": 2983
     },
     {
       "keyword": "15 battery plants",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "serves malicious javascript",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "push malicious workflows",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "malicious cyber actors",
-      "mentions": 578
+      "mentions": 579
     },
     {
       "keyword": "webrtc data channel",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "finding vulnerable servers",
-      "mentions": 1
+      "mentions": 2
     }
   ],
   "articles": [
@@ -336,6 +336,28 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "published": "Thu, 17 Dec 2026 22:35:32 GMT",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "published": "Thu, 17 Dec 2026 21:30:07 GMT",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "Dark Reading",
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
@@ -389,27 +411,6 @@
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
       "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
       "published": "Wed, 16 Dec 2026 01:00:00 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-      "published": "Tue, 15 Dec 2026 22:27:20 GMT",
-      "value_score": 34,
-      "value_signals": [
-        "Ransomware",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-      "published": "Tue, 15 Dec 2026 22:23:42 GMT",
       "value_score": 10,
       "value_signals": []
     },
@@ -686,11 +687,13 @@
       "source": "CISA Alerts",
       "title": "Tycon Systems TPDIN-SC48-20",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication f",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937) CVSS Vendor Equipment v3 ",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "value_score": 41,
+      "value_score": 89,
       "value_signals": [
         "Source boost: CISA Alerts",
+        "CVE mentioned ×6",
+        "Multiple CVEs",
         "Exploit wording"
       ]
     }

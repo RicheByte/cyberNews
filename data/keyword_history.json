@@ -382,7 +382,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2984,
+      "count": 2985,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4389,7 +4389,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 42,
+      "count": 43,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -4408,7 +4408,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     "dire critical rating": {
@@ -4708,7 +4709,7 @@
       ]
     },
     "released security updates": {
-      "count": 154,
+      "count": 155,
       "dates": [
         "2026-01-15",
         "2026-01-21",
@@ -16595,13 +16596,14 @@
       ]
     },
     "artificial intelligence ai": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-05-05",
         "2026-09-10",
         "2026-09-11",
         "2026-11-17",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     "south america since": {
@@ -17406,11 +17408,12 @@
       ]
     },
     "released security patches": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-05-13",
         "2026-09-23",
-        "2026-09-24"
+        "2026-09-24",
+        "2026-12-18"
       ]
     },
     "unix like systems": {
@@ -24559,12 +24562,13 @@
       ]
     },
     "gain root access": {
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-07-19",
         "2026-07-20",
         "2026-10-25",
-        "2026-10-26"
+        "2026-10-26",
+        "2026-12-18"
       ]
     },
     "okta's red team": {
@@ -36308,7 +36312,7 @@
       ]
     },
     "fake job interview": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-11-03",
         "2026-11-04",
@@ -40097,7 +40101,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40250,7 +40254,7 @@
       ]
     },
     "database records within": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-17",
         "2026-12-18"
@@ -40297,7 +40301,7 @@
       ]
     },
     "typical enterprise operations": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-17",
         "2026-12-18"
@@ -40358,13 +40362,13 @@
       ]
     },
     "sandbox escape flaw": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
     },
     "stolen developer token": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
@@ -40380,20 +40384,57 @@
       "dates": [
         "2026-12-18"
       ]
+    },
+    "threat actor targeted": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "low privileged account": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "g7 working group": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "done without facing": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "apache traffic server": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "stole customer data": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "five security advisories": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "software release infrastructure": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-09 01:21",
-      "articles": 56,
-      "top_keywords": [
-        "brava security emerges",
-        "fake security tools",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center"
-      ]
-    },
     {
       "timestamp": "2026-11-09 08:57",
       "articles": 56,
@@ -41481,6 +41522,17 @@
         "finding vulnerable servers",
         "twitter whistleblower complaint",
         "fake job interview"
+      ]
+    },
+    {
+      "timestamp": "2026-12-18 14:37",
+      "articles": 56,
+      "top_keywords": [
+        "fake job interview",
+        "threat actor targeted",
+        "low privileged account",
+        "sandbox escape flaw",
+        "ai attack tools"
       ]
     }
   ]

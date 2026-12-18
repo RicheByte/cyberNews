@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-18 07:40 UTC |
+| 🕐 Last Updated | 2026-12-18 14:37 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`1 billion settlement` • `cve 2026 145705` • `finding vulnerable servers` • `twitter whistleblower complaint` • `fake job interview` • `database records within` • `advisories published today` • `15 battery plants` • `sandbox escape flaw` • `ai attack tools`
+`fake job interview` • `threat actor targeted` • `low privileged account` • `sandbox escape flaw` • `ai attack tools` • `g7 working group` • `artificial intelligence ai` • `released security patches` • `twitter whistleblower complaint` • `stolen developer token`
 
 ## 📄 Reports
 

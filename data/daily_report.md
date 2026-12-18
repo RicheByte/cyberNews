@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-18 01:10 UTC  
+> **Last Updated:** 2026-12-18 07:40 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**1 billion settlement** • **iis2bleed vulnerability tracked** • **cve 2026 145705** • **twitter whistleblower complaint** • **15 battery plants** • **serves malicious javascript** • **push malicious workflows** • **malicious cyber actors** • **webrtc data channel** • **finding vulnerable servers** • **remote system takeover** • **udp port 40000** • **typical enterprise operations** • **target later opened** • **sprawling phishing campaign** • **south korea resulting** • **server's setup allows** • **released security updates** • **presents numerous areas** • **nist updates framework**
+**1 billion settlement** • **cve 2026 145705** • **finding vulnerable servers** • **twitter whistleblower complaint** • **fake job interview** • **database records within** • **advisories published today** • **15 battery plants** • **sandbox escape flaw** • **ai attack tools** • **typical enterprise operations** • **stolen developer token** • **sprawling phishing campaign** • **south korea resulting** • **server's setup allows** • **released security fixes** • **push malicious workflows** • **national security risk** • **malicious cyber actors** • **making margin calls**
 
 ---
 
@@ -16,14 +16,14 @@
 
 ### The Hacker News
 
+- [1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
+- [Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks](https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html)
+- [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
+- [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
+- [Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
 - [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html)
 - [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html)
 - [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html)
-- [AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html)
-- [AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)
-- [Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html)
-- [Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html)
-- [When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
 
 ### BleepingComputer
 

@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 579,
+      "count": 580,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -382,7 +382,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2983,
+      "count": 2984,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1457,7 +1457,7 @@
       ]
     },
     "national security risk": {
-      "count": 566,
+      "count": 567,
       "dates": [
         "2025-12-19",
         "2026-01-15",
@@ -1582,7 +1582,8 @@
         "2026-12-09",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     "open source millions": {
@@ -2257,7 +2258,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 748,
+      "count": 749,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -36307,10 +36308,11 @@
       ]
     },
     "fake job interview": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-11-03",
-        "2026-11-04"
+        "2026-11-04",
+        "2026-12-18"
       ]
     },
     "hijacking enterprise access": {
@@ -40095,14 +40097,15 @@
       ]
     },
     "ai attack tools": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     "south korea resulting": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40227,7 +40230,7 @@
       ]
     },
     "cve 2026 145705": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-17",
         "2026-12-18"
@@ -40247,9 +40250,10 @@
       ]
     },
     "database records within": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     "serves malicious javascript": {
@@ -40260,7 +40264,7 @@
       ]
     },
     "push malicious workflows": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-17",
         "2026-12-18"
@@ -40293,7 +40297,7 @@
       ]
     },
     "typical enterprise operations": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-17",
         "2026-12-18"
@@ -40307,28 +40311,28 @@
       ]
     },
     "1 billion settlement": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-17",
         "2026-12-18"
       ]
     },
     "15 battery plants": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-17",
         "2026-12-18"
       ]
     },
     "finding vulnerable servers": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-17",
         "2026-12-18"
       ]
     },
     "server's setup allows": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-17",
         "2026-12-18"
@@ -40346,20 +40350,39 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "advisories published today": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "sandbox escape flaw": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "stolen developer token": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "released security fixes": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "making margin calls": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-08 21:34",
-      "articles": 56,
-      "top_keywords": [
-        "brava security emerges",
-        "fake security tools",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center"
-      ]
-    },
     {
       "timestamp": "2026-11-09 01:21",
       "articles": 56,
@@ -41447,6 +41470,17 @@
         "cve 2026 145705",
         "twitter whistleblower complaint",
         "15 battery plants"
+      ]
+    },
+    {
+      "timestamp": "2026-12-18 07:40",
+      "articles": 56,
+      "top_keywords": [
+        "1 billion settlement",
+        "cve 2026 145705",
+        "finding vulnerable servers",
+        "twitter whistleblower complaint",
+        "fake job interview"
       ]
     }
   ]

@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-18 01:10 UTC |
+| 🕐 Last Updated | 2026-12-18 07:40 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`1 billion settlement` • `iis2bleed vulnerability tracked` • `cve 2026 145705` • `twitter whistleblower complaint` • `15 battery plants` • `serves malicious javascript` • `push malicious workflows` • `malicious cyber actors` • `webrtc data channel` • `finding vulnerable servers`
+`1 billion settlement` • `cve 2026 145705` • `finding vulnerable servers` • `twitter whistleblower complaint` • `fake job interview` • `database records within` • `advisories published today` • `15 battery plants` • `sandbox escape flaw` • `ai attack tools`
 
 ## 📄 Reports
 

@@ -1,72 +1,97 @@
 {
-  "last_updated": "2026-12-18 14:37",
+  "last_updated": "2026-12-18 20:16",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "fake job interview",
-    "threat actor targeted",
-    "low privileged account",
-    "sandbox escape flaw",
     "ai attack tools",
+    "gain root access",
+    "threat actor targeted",
     "g7 working group",
-    "artificial intelligence ai",
-    "released security patches",
     "twitter whistleblower complaint",
     "stolen developer token",
     "pose significant risks",
+    "help customers mitigate",
     "done without facing",
     "database records within",
     "apache traffic server",
-    "gain root access",
-    "stole customer data",
-    "released security updates",
+    "gain elevated access",
     "five security advisories",
-    "software release infrastructure",
-    "typical enterprise operations"
+    "1password browser extension",
+    "stole customer data",
+    "well intentioned users",
+    "website users visit",
+    "updated hardening script",
+    "steal vast amounts"
   ],
   "trending": [
     {
       "keyword": "fake job interview",
-      "mentions": 5
-    },
-    {
-      "keyword": "threat actor targeted",
-      "mentions": 1
-    },
-    {
-      "keyword": "low privileged account",
-      "mentions": 1
-    },
-    {
-      "keyword": "sandbox escape flaw",
-      "mentions": 2
-    },
-    {
-      "keyword": "ai attack tools",
-      "mentions": 5
-    },
-    {
-      "keyword": "g7 working group",
-      "mentions": 1
-    },
-    {
-      "keyword": "artificial intelligence ai",
-      "mentions": 10
-    },
-    {
-      "keyword": "released security patches",
       "mentions": 6
     },
     {
+      "keyword": "ai attack tools",
+      "mentions": 6
+    },
+    {
+      "keyword": "gain root access",
+      "mentions": 14
+    },
+    {
+      "keyword": "threat actor targeted",
+      "mentions": 2
+    },
+    {
+      "keyword": "g7 working group",
+      "mentions": 2
+    },
+    {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2985
+      "mentions": 2986
     },
     {
       "keyword": "stolen developer token",
+      "mentions": 3
+    },
+    {
+      "keyword": "pose significant risks",
+      "mentions": 44
+    },
+    {
+      "keyword": "help customers mitigate",
+      "mentions": 1
+    },
+    {
+      "keyword": "done without facing",
       "mentions": 2
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "Backdoor ×2"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "value_score": 62,
+      "value_signals": [
+        "CVE mentioned",
+        "RCE",
+        "High severity",
+        "Exploit wording"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -130,31 +155,33 @@
       "value_signals": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
-      "value_score": 48,
+      "source": "BleepingComputer",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
+      "value_score": 34,
       "value_signals": [
-        "Privilege escalation ×2",
-        "Patch/update",
-        "Exploit wording"
+        "Breach/leak ×2"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
-      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
-      "value_score": 58,
-      "value_signals": [
-        "CVE mentioned",
-        "Patch/update",
-        "High severity ×2",
-        "Exploit wording"
-      ]
+      "source": "BleepingComputer",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "BleepingComputer",
@@ -212,40 +239,6 @@
       "value_score": 34,
       "value_signals": [
         "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "published": "Thu, 17 Dec 2026 14:24:00 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "published": "Thu, 17 Dec 2026 12:32:37 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Backdoor"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "published": "Thu, 17 Dec 2026 11:38:25 -0500",
-      "value_score": 46,
-      "value_signals": [
-        "RCE",
-        "High severity ×2"
       ]
     },
     {
@@ -344,10 +337,41 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "published": "Fri, 18 Dec 2026 18:38:26 GMT",
+      "value_score": 64,
+      "value_signals": [
+        "Patch/update",
+        "CISA/KEV ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "summary": "If your team can't report time to ownership, you need to build that metric.",
+      "published": "Fri, 18 Dec 2026 15:00:00 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
       "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
       "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
       "published": "Fri, 18 Dec 2026 14:00:00 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+      "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+      "published": "Thu, 17 Dec 2026 22:55:02 GMT",
       "value_score": 10,
       "value_signals": []
     },
@@ -394,33 +418,16 @@
       ]
     },
     {
-      "source": "Dark Reading",
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-      "published": "Wed, 16 Dec 2026 20:38:20 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-      "published": "Wed, 16 Dec 2026 15:48:55 GMT",
-      "value_score": 18,
+      "source": "Security Week",
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+      "published": "Fri, 18 Dec 2026 14:36:17 +0000",
+      "value_score": 42,
       "value_signals": [
-        "Phishing"
+        "Breach/leak ×2",
+        "High severity"
       ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-      "published": "Wed, 16 Dec 2026 14:46:24 GMT",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Security Week",
@@ -496,17 +503,6 @@
       "value_score": 25,
       "value_signals": [
         "Auth bypass"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-      "published": "Thu, 17 Dec 2026 18:35:51 +0000",
-      "value_score": 26,
-      "value_signals": [
-        "High severity ×3"
       ]
     },
     {

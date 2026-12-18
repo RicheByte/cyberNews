@@ -382,7 +382,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2985,
+      "count": 2986,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4389,7 +4389,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 43,
+      "count": 44,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -24562,7 +24562,7 @@
       ]
     },
     "gain root access": {
-      "count": 13,
+      "count": 14,
       "dates": [
         "2026-07-19",
         "2026-07-20",
@@ -36312,7 +36312,7 @@
       ]
     },
     "fake job interview": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-11-03",
         "2026-11-04",
@@ -40101,7 +40101,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40254,7 +40254,7 @@
       ]
     },
     "database records within": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-17",
         "2026-12-18"
@@ -40368,7 +40368,7 @@
       ]
     },
     "stolen developer token": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-18"
       ]
@@ -40386,7 +40386,7 @@
       ]
     },
     "threat actor targeted": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
@@ -40398,31 +40398,31 @@
       ]
     },
     "g7 working group": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
     },
     "done without facing": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
     },
     "apache traffic server": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
     },
     "stole customer data": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
     },
     "five security advisories": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-18"
       ]
@@ -40432,20 +40432,51 @@
       "dates": [
         "2026-12-18"
       ]
+    },
+    "help customers mitigate": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "gain elevated access": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "1password browser extension": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "well intentioned users": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "website users visit": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "updated hardening script": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
+    },
+    "steal vast amounts": {
+      "count": 1,
+      "dates": [
+        "2026-12-18"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-09 08:57",
-      "articles": 56,
-      "top_keywords": [
-        "brava security emerges",
-        "fake security tools",
-        "twitter whistleblower complaint",
-        "sprawling phishing campaign",
-        "qnap app center"
-      ]
-    },
     {
       "timestamp": "2026-11-09 20:20",
       "articles": 56,
@@ -41533,6 +41564,17 @@
         "low privileged account",
         "sandbox escape flaw",
         "ai attack tools"
+      ]
+    },
+    {
+      "timestamp": "2026-12-18 20:16",
+      "articles": 56,
+      "top_keywords": [
+        "fake job interview",
+        "ai attack tools",
+        "gain root access",
+        "threat actor targeted",
+        "g7 working group"
       ]
     }
   ]

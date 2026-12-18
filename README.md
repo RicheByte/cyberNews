@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-18 14:37 UTC |
+| 🕐 Last Updated | 2026-12-18 20:16 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`fake job interview` • `threat actor targeted` • `low privileged account` • `sandbox escape flaw` • `ai attack tools` • `g7 working group` • `artificial intelligence ai` • `released security patches` • `twitter whistleblower complaint` • `stolen developer token`
+`fake job interview` • `ai attack tools` • `gain root access` • `threat actor targeted` • `g7 working group` • `twitter whistleblower complaint` • `stolen developer token` • `pose significant risks` • `help customers mitigate` • `done without facing`
 
 ## 📄 Reports
 

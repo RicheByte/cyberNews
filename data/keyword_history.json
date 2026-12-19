@@ -382,7 +382,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2986,
+      "count": 2987,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -750,7 +750,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     "supposed wayward package": {
@@ -4389,7 +4390,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 45,
+      "count": 46,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -24564,7 +24565,7 @@
       ]
     },
     "gain root access": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-07-19",
         "2026-07-20",
@@ -35070,7 +35071,7 @@
       ]
     },
     "push malicious code": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-10-21",
         "2026-10-22",
@@ -40106,7 +40107,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40388,13 +40389,14 @@
       ]
     },
     "making margin calls": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ]
     },
     "threat actor targeted": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-18",
         "2026-12-19"
@@ -40407,21 +40409,21 @@
       ]
     },
     "g7 working group": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-18",
         "2026-12-19"
       ]
     },
     "done without facing": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-18",
         "2026-12-19"
       ]
     },
     "apache traffic server": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-18",
         "2026-12-19"
@@ -40434,7 +40436,7 @@
       ]
     },
     "five security advisories": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-18",
         "2026-12-19"
@@ -40447,7 +40449,7 @@
       ]
     },
     "help customers mitigate": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-18",
         "2026-12-19"
@@ -40467,21 +40469,21 @@
       ]
     },
     "well intentioned users": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-18",
         "2026-12-19"
       ]
     },
     "website users visit": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-18",
         "2026-12-19"
       ]
     },
     "updated hardening script": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-18",
         "2026-12-19"
@@ -40494,7 +40496,7 @@
       ]
     },
     "real prompt injection": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-19"
       ]
@@ -40504,20 +40506,33 @@
       "dates": [
         "2026-12-19"
       ]
+    },
+    "will help personalise": {
+      "count": 1,
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    "mivoice unrestricted upload": {
+      "count": 1,
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    "malicious loader dll": {
+      "count": 1,
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    "lg lg 15": {
+      "count": 1,
+      "dates": [
+        "2026-12-19"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-10 03:55",
-      "articles": 56,
-      "top_keywords": [
-        "twitter whistleblower complaint",
-        "several security fixes",
-        "prolific data theft",
-        "agency s ability",
-        "poses significant risks"
-      ]
-    },
     {
       "timestamp": "2026-11-10 12:03",
       "articles": 56,
@@ -41605,6 +41620,17 @@
         "gain root access",
         "g7 working group",
         "threat actor targeted"
+      ]
+    },
+    {
+      "timestamp": "2026-12-19 07:20",
+      "articles": 56,
+      "top_keywords": [
+        "ai attack tools",
+        "threat actor targeted",
+        "gain root access",
+        "g7 working group",
+        "will help personalise"
       ]
     }
   ]

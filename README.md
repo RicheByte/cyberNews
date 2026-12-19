@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-19 07:20 UTC |
+| 🕐 Last Updated | 2026-12-19 13:46 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`ai attack tools` • `threat actor targeted` • `gain root access` • `g7 working group` • `will help personalise` • `twitter whistleblower complaint` • `pose significant risks` • `help customers mitigate` • `done without facing` • `apache traffic server`
+`ai attack tools` • `g7 working group` • `will help personalise` • `twitter whistleblower complaint` • `threat actor targeted` • `pose significant risks` • `help customers mitigate` • `done without facing` • `push malicious code` • `five security advisories`
 
 ## 📄 Reports
 

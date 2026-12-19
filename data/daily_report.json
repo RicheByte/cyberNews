@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-19 07:20",
+  "last_updated": "2026-12-19 13:46",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "ai attack tools",
-    "threat actor targeted",
-    "gain root access",
     "g7 working group",
     "will help personalise",
     "twitter whistleblower complaint",
+    "threat actor targeted",
     "pose significant risks",
     "help customers mitigate",
     "done without facing",
-    "apache traffic server",
+    "push malicious code",
     "five security advisories",
+    "limited targeted attacks",
+    "gain elevated access",
     "well intentioned users",
     "website users visit",
     "updated hardening script",
     "real prompt injection",
-    "push malicious code",
     "mivoice unrestricted upload",
     "malicious loader dll",
     "making margin calls",
@@ -27,46 +27,58 @@
   "trending": [
     {
       "keyword": "ai attack tools",
-      "mentions": 8
-    },
-    {
-      "keyword": "threat actor targeted",
-      "mentions": 4
-    },
-    {
-      "keyword": "gain root access",
-      "mentions": 16
+      "mentions": 9
     },
     {
       "keyword": "g7 working group",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "will help personalise",
-      "mentions": 1
+      "mentions": 2
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2987
+      "mentions": 2988
+    },
+    {
+      "keyword": "threat actor targeted",
+      "mentions": 5
     },
     {
       "keyword": "pose significant risks",
-      "mentions": 46
+      "mentions": 47
     },
     {
       "keyword": "help customers mitigate",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "done without facing",
-      "mentions": 4
+      "mentions": 5
     },
     {
-      "keyword": "apache traffic server",
-      "mentions": 4
+      "keyword": "push malicious code",
+      "mentions": 7
+    },
+    {
+      "keyword": "five security advisories",
+      "mentions": 5
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "published": "Sat, 19 Dec 2026 12:53:54 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "Patch/update",
+        "High severity ×2"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -141,17 +153,6 @@
       "published": "Fri, 18 Dec 2026 16:55:19 +0530",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
-      "published": "Fri, 18 Dec 2026 16:43:35 +0530",
-      "value_score": 18,
-      "value_signals": [
-        "Patch/update"
-      ]
     },
     {
       "source": "BleepingComputer",
@@ -416,6 +417,27 @@
     },
     {
       "source": "Security Week",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "published": "Sat, 19 Dec 2026 12:58:06 +0000",
+      "value_score": 28,
+      "value_signals": [
+        "Privilege escalation",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "published": "Sat, 19 Dec 2026 12:24:27 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
       "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
       "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
       "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
@@ -477,29 +499,6 @@
       "value_signals": [
         "CVE mentioned",
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 09:12:30 +0000",
-      "value_score": 34,
-      "value_signals": [
-        "CVE mentioned",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 09:06:31 +0000",
-      "value_score": 25,
-      "value_signals": [
-        "Auth bypass"
       ]
     },
     {

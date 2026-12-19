@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 13:46",
+  "last_updated": "2026-12-19 18:00",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -7,63 +7,63 @@
     "g7 working group",
     "will help personalise",
     "twitter whistleblower complaint",
-    "threat actor targeted",
     "pose significant risks",
-    "help customers mitigate",
     "done without facing",
+    "threat actor targeted",
     "push malicious code",
     "five security advisories",
-    "limited targeted attacks",
+    "github bug reports",
     "gain elevated access",
-    "well intentioned users",
-    "website users visit",
     "updated hardening script",
     "real prompt injection",
     "mivoice unrestricted upload",
     "malicious loader dll",
     "making margin calls",
-    "lg lg 15"
+    "lg lg 15",
+    "largest hidden delay",
+    "konami breach impacts",
+    "inject arbitrary commands"
   ],
   "trending": [
     {
       "keyword": "ai attack tools",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "g7 working group",
-      "mentions": 5
+      "mentions": 6
     },
     {
       "keyword": "will help personalise",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2988
-    },
-    {
-      "keyword": "threat actor targeted",
-      "mentions": 5
+      "mentions": 2989
     },
     {
       "keyword": "pose significant risks",
-      "mentions": 47
-    },
-    {
-      "keyword": "help customers mitigate",
-      "mentions": 4
+      "mentions": 48
     },
     {
       "keyword": "done without facing",
-      "mentions": 5
+      "mentions": 6
+    },
+    {
+      "keyword": "threat actor targeted",
+      "mentions": 6
     },
     {
       "keyword": "push malicious code",
-      "mentions": 7
+      "mentions": 8
     },
     {
       "keyword": "five security advisories",
-      "mentions": 5
+      "mentions": 6
+    },
+    {
+      "keyword": "github bug reports",
+      "mentions": 1
     }
   ],
   "articles": [
@@ -156,6 +156,26 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "published": "Sat, 19 Dec 2026 10:26:32 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "published": "Sat, 19 Dec 2026 10:17:34 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
@@ -214,29 +234,6 @@
         "Zero-day",
         "Patch/update",
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "published": "Fri, 18 Dec 2026 05:20:40 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "published": "Fri, 18 Dec 2026 04:16:32 -0500",
-      "value_score": 41,
-      "value_signals": [
-        "Auth bypass",
-        "High severity ×2"
       ]
     },
     {

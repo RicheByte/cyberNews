@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-19 13:46 UTC  
+> **Last Updated:** 2026-12-19 18:00 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**ai attack tools** • **g7 working group** • **will help personalise** • **twitter whistleblower complaint** • **threat actor targeted** • **pose significant risks** • **help customers mitigate** • **done without facing** • **push malicious code** • **five security advisories** • **limited targeted attacks** • **gain elevated access** • **well intentioned users** • **website users visit** • **updated hardening script** • **real prompt injection** • **mivoice unrestricted upload** • **malicious loader dll** • **making margin calls** • **lg lg 15**
+**ai attack tools** • **g7 working group** • **will help personalise** • **twitter whistleblower complaint** • **pose significant risks** • **done without facing** • **threat actor targeted** • **push malicious code** • **five security advisories** • **github bug reports** • **gain elevated access** • **updated hardening script** • **real prompt injection** • **mivoice unrestricted upload** • **malicious loader dll** • **making margin calls** • **lg lg 15** • **largest hidden delay** • **konami breach impacts** • **inject arbitrary commands**
 
 ---
 
@@ -27,14 +27,14 @@
 
 ### BleepingComputer
 
+- [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+- [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
 - [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
 - [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/)
 - [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)
 - [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)
 - [Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/)
 - [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
-- [Deloitte data breach exposed info of nearly 390,000 employees](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
-- [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
 
 ### Krebs on Security
 

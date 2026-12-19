@@ -1,69 +1,69 @@
 {
-  "last_updated": "2026-12-18 20:16",
+  "last_updated": "2026-12-19 00:59",
   "sources_count": 8,
-  "articles_count": 56,
+  "articles_count": 48,
   "keywords": [
     "fake job interview",
     "ai attack tools",
     "gain root access",
-    "threat actor targeted",
     "g7 working group",
-    "twitter whistleblower complaint",
+    "threat actor targeted",
     "stolen developer token",
     "pose significant risks",
     "help customers mitigate",
+    "five security advisories",
     "done without facing",
     "database records within",
     "apache traffic server",
+    "released security patches",
     "gain elevated access",
-    "five security advisories",
-    "1password browser extension",
-    "stole customer data",
     "well intentioned users",
     "website users visit",
     "updated hardening script",
-    "steal vast amounts"
+    "real prompt injection",
+    "push unreviewed code",
+    "push malicious code"
   ],
   "trending": [
     {
       "keyword": "fake job interview",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "ai attack tools",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "gain root access",
-      "mentions": 14
-    },
-    {
-      "keyword": "threat actor targeted",
-      "mentions": 2
+      "mentions": 15
     },
     {
       "keyword": "g7 working group",
-      "mentions": 2
-    },
-    {
-      "keyword": "twitter whistleblower complaint",
-      "mentions": 2986
-    },
-    {
-      "keyword": "stolen developer token",
       "mentions": 3
     },
     {
+      "keyword": "threat actor targeted",
+      "mentions": 3
+    },
+    {
+      "keyword": "stolen developer token",
+      "mentions": 4
+    },
+    {
       "keyword": "pose significant risks",
-      "mentions": 44
+      "mentions": 45
     },
     {
       "keyword": "help customers mitigate",
-      "mentions": 1
+      "mentions": 2
+    },
+    {
+      "keyword": "five security advisories",
+      "mentions": 3
     },
     {
       "keyword": "done without facing",
-      "mentions": 2
+      "mentions": 3
     }
   ],
   "articles": [
@@ -156,6 +156,26 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "published": "Fri, 18 Dec 2026 17:41:27 -0500",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "published": "Fri, 18 Dec 2026 16:11:31 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
@@ -217,28 +237,6 @@
       "value_signals": [
         "Auth bypass",
         "High severity ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "1Password links November security breach to fake job interview",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "published": "Fri, 18 Dec 2026 03:13:51 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
       ]
     },
     {
@@ -337,6 +335,17 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "published": "Fri, 18 Dec 2026 21:36:22 GMT",
+      "value_score": 18,
+      "value_signals": [
+        "High severity"
+      ]
+    },
+    {
+      "source": "Dark Reading",
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
@@ -405,17 +414,6 @@
       "published": "Thu, 17 Dec 2026 06:00:00 GMT",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-      "published": "Wed, 16 Dec 2026 22:23:17 GMT",
-      "value_score": 16,
-      "value_signals": [
-        "Exploit wording"
-      ]
     },
     {
       "source": "Security Week",
@@ -506,87 +504,19 @@
       ]
     },
     {
-      "source": "Threatpost",
-      "title": "Student Loan Breach Exposes 2.5M Records",
-      "link": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
-      "summary": "2.5 million people were affected, in a breach that could spell more trouble down the line.",
-      "published": "Wed, 31 Aug 2022 12:57:48 +0000",
-      "value_score": 34,
+      "source": "CISA Alerts",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerab",
+      "published": "Fri, 18 Dec 26 12:00:00 +0000",
+      "value_score": 100,
       "value_signals": [
-        "Breach/leak ×2"
+        "Source boost: CISA Alerts",
+        "CVE mentioned ×5",
+        "CISA/KEV ×5",
+        "Multiple CVEs",
+        "Exploit wording"
       ]
-    },
-    {
-      "source": "Threatpost",
-      "title": "Watering Hole Attacks Push ScanBox Keylogger",
-      "link": "https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/",
-      "summary": "Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool.",
-      "published": "Tue, 30 Aug 2022 16:00:43 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Threatpost",
-      "title": "Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms",
-      "link": "https://threatpost.com/0ktapus-victimize-130-firms/180487/",
-      "summary": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system.",
-      "published": "Mon, 29 Aug 2022 14:56:19 +0000",
-      "value_score": 18,
-      "value_signals": [
-        "Phishing"
-      ]
-    },
-    {
-      "source": "Threatpost",
-      "title": "Ransomware Attacks are on the Rise",
-      "link": "https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/",
-      "summary": "Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group.",
-      "published": "Fri, 26 Aug 2022 16:44:27 +0000",
-      "value_score": 46,
-      "value_signals": [
-        "Ransomware ×2"
-      ]
-    },
-    {
-      "source": "Threatpost",
-      "title": "Cybercriminals Are Selling Access to Chinese Surveillance Cameras",
-      "link": "https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/",
-      "summary": "Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed.",
-      "published": "Thu, 25 Aug 2022 18:47:15 +0000",
-      "value_score": 26,
-      "value_signals": [
-        "Patch/update",
-        "High severity"
-      ]
-    },
-    {
-      "source": "Threatpost",
-      "title": "Twitter Whistleblower Complaint: The TL;DR Version",
-      "link": "https://threatpost.com/twitter-whistleblower-tldr-version/180472/",
-      "summary": "Twitter is blasted for security and privacy lapses by the company’s former head of security who alleges the social media giant’s actions amount to a national security risk.",
-      "published": "Wed, 24 Aug 2022 14:17:04 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Threatpost",
-      "title": "Firewall Bug Under Active Attack Triggers CISA Warning",
-      "link": "https://threatpost.com/firewall-bug-under-active-attack-cisa-warning/180467/",
-      "summary": "CISA is warning that Palo Alto Networks’ PAN-OS is under active attack and needs to be patched ASAP.",
-      "published": "Tue, 23 Aug 2022 13:19:58 +0000",
-      "value_score": 50,
-      "value_signals": [
-        "CISA/KEV ×2"
-      ]
-    },
-    {
-      "source": "Threatpost",
-      "title": "Fake Reservation Links Prey on Weary Travelers",
-      "link": "https://threatpost.com/reservation-links-prey-on-travelers/180462/",
-      "summary": "Fake travel reservations are exacting more pain from the travel weary, already dealing with the misery of canceled flights and overbooked hotels.",
-      "published": "Mon, 22 Aug 2022 13:59:06 +0000",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "CISA Alerts",
@@ -683,20 +613,6 @@
         "Source boost: CISA Alerts",
         "CVE mentioned",
         "High severity",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937) CVSS Vendor Equipment v3 ",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "value_score": 89,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned ×6",
-        "Multiple CVEs",
         "Exploit wording"
       ]
     }

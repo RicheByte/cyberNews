@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-20 09:52 UTC  
+> **Last Updated:** 2026-12-20 15:30 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -60,6 +60,7 @@
 
 ### Security Week
 
+- [Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)
 - [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
 - [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
 - [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
@@ -67,7 +68,6 @@
 - [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
 - [Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/)
 - [Critical Ping Identity Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
-- [Second Anthropic-Found Drupal Flaw Comes Under Attack](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/)
 
 ### Threatpost
 

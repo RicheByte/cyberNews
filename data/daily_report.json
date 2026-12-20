@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 09:52",
+  "last_updated": "2026-12-20 15:30",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -27,43 +27,43 @@
   "trending": [
     {
       "keyword": "ai attack tools",
-      "mentions": 13
+      "mentions": 14
     },
     {
       "keyword": "g7 working group",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "will help personalise",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2992
+      "mentions": 2993
     },
     {
       "keyword": "pose significant risks",
-      "mentions": 51
+      "mentions": 52
     },
     {
       "keyword": "done without facing",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "threat actor targeted",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "push malicious code",
-      "mentions": 11
+      "mentions": 12
     },
     {
       "keyword": "five security advisories",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "github bug reports",
-      "mentions": 4
+      "mentions": 5
     }
   ],
   "articles": [
@@ -414,6 +414,19 @@
     },
     {
       "source": "Security Week",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "published": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "value_score": 64,
+      "value_signals": [
+        "Patch/update",
+        "CISA/KEV ×4",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
@@ -483,18 +496,6 @@
       "value_score": 32,
       "value_signals": [
         "High severity ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 11:04:15 +0000",
-      "value_score": 34,
-      "value_signals": [
-        "CVE mentioned",
         "Exploit wording"
       ]
     },

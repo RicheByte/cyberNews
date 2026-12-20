@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-20 15:30",
+  "last_updated": "2026-12-20 19:44",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "ai attack tools",
-    "g7 working group",
     "will help personalise",
     "twitter whistleblower complaint",
     "pose significant risks",
     "done without facing",
-    "threat actor targeted",
     "push malicious code",
+    "gas infrastructure facilities",
+    "security leaders accelerating",
     "five security advisories",
     "github bug reports",
     "gain elevated access",
@@ -27,43 +27,43 @@
   "trending": [
     {
       "keyword": "ai attack tools",
-      "mentions": 14
-    },
-    {
-      "keyword": "g7 working group",
-      "mentions": 10
+      "mentions": 15
     },
     {
       "keyword": "will help personalise",
-      "mentions": 7
+      "mentions": 8
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2993
+      "mentions": 2994
     },
     {
       "keyword": "pose significant risks",
-      "mentions": 52
+      "mentions": 53
     },
     {
       "keyword": "done without facing",
-      "mentions": 10
-    },
-    {
-      "keyword": "threat actor targeted",
-      "mentions": 10
+      "mentions": 11
     },
     {
       "keyword": "push malicious code",
-      "mentions": 12
+      "mentions": 13
+    },
+    {
+      "keyword": "gas infrastructure facilities",
+      "mentions": 1
+    },
+    {
+      "keyword": "security leaders accelerating",
+      "mentions": 1
     },
     {
       "keyword": "five security advisories",
-      "mentions": 10
+      "mentions": 11
     },
     {
       "keyword": "github bug reports",
-      "mentions": 5
+      "mentions": 6
     }
   ],
   "articles": [
@@ -156,6 +156,17 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "published": "Sun, 20 Dec 2026 10:26:44 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
@@ -222,19 +233,6 @@
       "published": "Fri, 18 Dec 2026 10:00:10 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "published": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "value_score": 49,
-      "value_signals": [
-        "Zero-day",
-        "Patch/update",
-        "Exploit wording"
-      ]
     },
     {
       "source": "Krebs on Security",
@@ -343,6 +341,15 @@
     },
     {
       "source": "Dark Reading",
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+      "published": "Fri, 18 Dec 2026 20:11:56 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
@@ -402,15 +409,6 @@
       "value_signals": [
         "Breach/leak"
       ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-      "published": "Thu, 17 Dec 2026 06:00:00 GMT",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Security Week",

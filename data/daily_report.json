@@ -1,72 +1,81 @@
 {
-  "last_updated": "2026-12-21 03:41",
+  "last_updated": "2026-12-21 11:27",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
+    "openai agents went",
     "ai attack tools",
-    "will help personalise",
+    "nvidia investigations congress",
     "twitter whistleblower complaint",
-    "pose significant risks",
-    "done without facing",
-    "push malicious code",
+    "malicious cyber actors",
+    "making margin calls",
+    "credit card data",
+    "chief technology officer",
     "gas infrastructure facilities",
     "security leaders accelerating",
-    "five security advisories",
-    "github bug reports",
-    "gain elevated access",
-    "updated hardening script",
-    "real prompt injection",
-    "mivoice unrestricted upload",
-    "malicious loader dll",
-    "making margin calls",
-    "lg lg 15",
-    "largest hidden delay",
+    "national security risks",
     "konami breach impacts",
-    "inject arbitrary commands"
+    "five security advisories",
+    "oracle weblogic vulnerability",
+    "russian backed attacks",
+    "post russian jailed",
+    "will help personalise",
+    "tradertraitor actors operated",
+    "steal virtual assets",
+    "pose significant risks"
   ],
   "trending": [
     {
-      "keyword": "ai attack tools",
-      "mentions": 17
+      "keyword": "openai agents went",
+      "mentions": 1
     },
     {
-      "keyword": "will help personalise",
-      "mentions": 10
+      "keyword": "ai attack tools",
+      "mentions": 18
+    },
+    {
+      "keyword": "nvidia investigations congress",
+      "mentions": 1
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 2996
+      "mentions": 2997
     },
     {
-      "keyword": "pose significant risks",
-      "mentions": 55
+      "keyword": "malicious cyber actors",
+      "mentions": 581
     },
     {
-      "keyword": "done without facing",
-      "mentions": 13
+      "keyword": "making margin calls",
+      "mentions": 12
     },
     {
-      "keyword": "push malicious code",
-      "mentions": 15
+      "keyword": "credit card data",
+      "mentions": 1
+    },
+    {
+      "keyword": "chief technology officer",
+      "mentions": 10
     },
     {
       "keyword": "gas infrastructure facilities",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "security leaders accelerating",
-      "mentions": 3
-    },
-    {
-      "keyword": "five security advisories",
-      "mentions": 13
-    },
-    {
-      "keyword": "github bug reports",
-      "mentions": 8
+      "mentions": 4
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+      "published": "Mon, 21 Dec 2026 12:57:23 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
     {
       "source": "The Hacker News",
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -146,13 +155,17 @@
       "value_signals": []
     },
     {
-      "source": "The Hacker News",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-      "published": "Fri, 18 Dec 2026 16:55:19 +0530",
-      "value_score": 10,
-      "value_signals": []
+      "source": "BleepingComputer",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "published": "Sun, 20 Dec 2026 22:53:54 -0500",
+      "value_score": 47,
+      "value_signals": [
+        "Auth bypass",
+        "High severity ×2",
+        "Exploit wording"
+      ]
     },
     {
       "source": "BleepingComputer",
@@ -224,15 +237,6 @@
       "value_signals": [
         "Breach/leak ×2"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Krebs on Security",
@@ -330,6 +334,26 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+      "published": "Mon, 21 Dec 2026 11:14:11 GMT",
+      "value_score": 16,
+      "value_signals": [
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+      "published": "Mon, 21 Dec 2026 11:05:15 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
       "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
@@ -389,25 +413,55 @@
       "value_signals": []
     },
     {
-      "source": "Dark Reading",
-      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-      "published": "Thu, 17 Dec 2026 22:35:32 GMT",
-      "value_score": 22,
+      "source": "Security Week",
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
+      "published": "Mon, 21 Dec 2026 11:17:50 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+      "published": "Mon, 21 Dec 2026 10:40:10 +0000",
+      "value_score": 42,
       "value_signals": [
-        "Breach/leak"
+        "Patch/update",
+        "Breach/leak ×2"
       ]
     },
     {
-      "source": "Dark Reading",
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-      "published": "Thu, 17 Dec 2026 21:30:07 GMT",
-      "value_score": 22,
+      "source": "Security Week",
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
+      "published": "Mon, 21 Dec 2026 09:50:31 +0000",
+      "value_score": 34,
       "value_signals": [
-        "Breach/leak"
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
+      "published": "Mon, 21 Dec 2026 08:37:18 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
+      "published": "Mon, 21 Dec 2026 08:26:35 +0000",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
       ]
     },
     {
@@ -443,59 +497,6 @@
       "published": "Sat, 19 Dec 2026 12:24:27 +0000",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 14:36:17 +0000",
-      "value_score": 42,
-      "value_signals": [
-        "Breach/leak ×2",
-        "High severity"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 14:31:09 +0000",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 12:53:57 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 12:20:42 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "published": "Fri, 18 Dec 2026 11:41:57 +0000",
-      "value_score": 32,
-      "value_signals": [
-        "High severity ×2",
-        "Exploit wording"
-      ]
     },
     {
       "source": "Threatpost",

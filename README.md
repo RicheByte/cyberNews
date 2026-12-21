@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-21 03:41 UTC |
+| 🕐 Last Updated | 2026-12-21 11:27 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`ai attack tools` • `will help personalise` • `twitter whistleblower complaint` • `pose significant risks` • `done without facing` • `push malicious code` • `gas infrastructure facilities` • `security leaders accelerating` • `five security advisories` • `github bug reports`
+`openai agents went` • `ai attack tools` • `nvidia investigations congress` • `twitter whistleblower complaint` • `malicious cyber actors` • `making margin calls` • `credit card data` • `chief technology officer` • `gas infrastructure facilities` • `security leaders accelerating`
 
 ## 📄 Reports
 

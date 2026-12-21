@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 580,
+      "count": 581,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -185,7 +185,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ]
     },
     "user named csnemess": {
@@ -382,7 +383,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2996,
+      "count": 2997,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4392,7 +4393,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 55,
+      "count": 56,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -19485,12 +19486,13 @@
       ]
     },
     "national security risks": {
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-06-02",
         "2026-06-03",
         "2026-07-29",
-        "2026-07-30"
+        "2026-07-30",
+        "2026-12-21"
       ]
     },
     "android operating system": {
@@ -38275,14 +38277,15 @@
       ]
     },
     "chief technology officer": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-11-23",
         "2026-11-24",
         "2026-12-02",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-21"
       ]
     },
     "november 12 2026": {
@@ -40113,7 +40116,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 17,
+      "count": 18,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40397,7 +40400,7 @@
       ]
     },
     "making margin calls": {
-      "count": 11,
+      "count": 12,
       "dates": [
         "2026-12-18",
         "2026-12-19",
@@ -40450,7 +40453,7 @@
       ]
     },
     "five security advisories": {
-      "count": 13,
+      "count": 14,
       "dates": [
         "2026-12-18",
         "2026-12-19",
@@ -40530,7 +40533,7 @@
       ]
     },
     "will help personalise": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40584,7 +40587,7 @@
       ]
     },
     "konami breach impacts": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40600,32 +40603,69 @@
       ]
     },
     "gas infrastructure facilities": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-20",
         "2026-12-21"
       ]
     },
     "security leaders accelerating": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-20",
+        "2026-12-21"
+      ]
+    },
+    "openai agents went": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "nvidia investigations congress": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "credit card data": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "oracle weblogic vulnerability": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "russian backed attacks": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "post russian jailed": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "tradertraitor actors operated": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "steal virtual assets": {
+      "count": 1,
+      "dates": [
         "2026-12-21"
       ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-13 02:30",
-      "articles": 56,
-      "top_keywords": [
-        "management applications installed",
-        "private container images",
-        "hackers deploy malware",
-        "stealc malware operations",
-        "big data system"
-      ]
-    },
     {
       "timestamp": "2026-11-13 11:47",
       "articles": 56,
@@ -41713,6 +41753,17 @@
         "twitter whistleblower complaint",
         "pose significant risks",
         "done without facing"
+      ]
+    },
+    {
+      "timestamp": "2026-12-21 11:27",
+      "articles": 56,
+      "top_keywords": [
+        "openai agents went",
+        "ai attack tools",
+        "nvidia investigations congress",
+        "twitter whistleblower complaint",
+        "malicious cyber actors"
       ]
     }
   ]

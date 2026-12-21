@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-21 11:27 UTC |
+| 🕐 Last Updated | 2026-12-21 20:42 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`openai agents went` • `ai attack tools` • `nvidia investigations congress` • `twitter whistleblower complaint` • `malicious cyber actors` • `making margin calls` • `credit card data` • `chief technology officer` • `gas infrastructure facilities` • `security leaders accelerating`
+`malicious cyber actors` • `openai agents went` • `ai pushes meta` • `nvidia investigations congress` • `oracle weblogic vulnerability` • `twitter whistleblower complaint` • `shinyhunters suspect accused` • `realized broader security` • `making margin calls` • `hollie hennessy ot`
 
 ## 📄 Reports
 

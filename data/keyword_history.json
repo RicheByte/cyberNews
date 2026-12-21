@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 581,
+      "count": 582,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -383,7 +383,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2997,
+      "count": 2998,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -883,7 +883,7 @@
       ]
     },
     "threat actor known": {
-      "count": 75,
+      "count": 76,
       "dates": [
         "2025-12-17",
         "2025-12-30",
@@ -907,7 +907,8 @@
         "2026-09-28",
         "2026-10-16",
         "2026-11-10",
-        "2026-11-11"
+        "2026-11-11",
+        "2026-12-21"
       ]
     },
     "firefox web browser": {
@@ -23249,9 +23250,10 @@
       ]
     },
     "ai coding agents": {
-      "count": 2,
+      "count": 3,
       "dates": [
-        "2026-07-09"
+        "2026-07-09",
+        "2026-12-21"
       ]
     },
     "august 2024 cyberattack": {
@@ -38277,7 +38279,7 @@
       ]
     },
     "chief technology officer": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-11-23",
         "2026-11-24",
@@ -40116,7 +40118,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 18,
+      "count": 19,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40400,7 +40402,7 @@
       ]
     },
     "making margin calls": {
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-12-18",
         "2026-12-19",
@@ -40617,13 +40619,13 @@
       ]
     },
     "openai agents went": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-21"
       ]
     },
     "nvidia investigations congress": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-21"
       ]
@@ -40635,13 +40637,13 @@
       ]
     },
     "oracle weblogic vulnerability": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-21"
       ]
     },
     "russian backed attacks": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-21"
       ]
@@ -40663,20 +40665,63 @@
       "dates": [
         "2026-12-21"
       ]
+    },
+    "ai pushes meta": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "shinyhunters suspect accused": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "realized broader security": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "hollie hennessy ot": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "exposed digital scans": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "artex offensive framework": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "ai weak visibility": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "1 million accounts": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
+    },
+    "threat intelligence specialist": {
+      "count": 1,
+      "dates": [
+        "2026-12-21"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-13 11:47",
-      "articles": 56,
-      "top_keywords": [
-        "private container images",
-        "management applications installed",
-        "cve 2026 111497",
-        "siemens ruggedcom ape1808",
-        "twitter whistleblower complaint"
-      ]
-    },
     {
       "timestamp": "2026-11-13 19:04",
       "articles": 56,
@@ -41764,6 +41809,17 @@
         "nvidia investigations congress",
         "twitter whistleblower complaint",
         "malicious cyber actors"
+      ]
+    },
+    {
+      "timestamp": "2026-12-21 20:42",
+      "articles": 56,
+      "top_keywords": [
+        "malicious cyber actors",
+        "openai agents went",
+        "ai pushes meta",
+        "nvidia investigations congress",
+        "oracle weblogic vulnerability"
       ]
     }
   ]

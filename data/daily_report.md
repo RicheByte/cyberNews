@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-22 02:58 UTC  
+> **Last Updated:** 2026-12-22 10:57 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**malicious cyber actors** • **ai pushes meta** • **openai agents went** • **nvidia investigations congress** • **oracle weblogic vulnerability** • **twitter whistleblower complaint** • **planned cryptographic upgrades** • **making margin calls** • **hollie hennessy ot** • **exposed digital scans** • **artex offensive framework** • **realized broader security** • **prolific data theft** • **task openai paused** • **chief technology officer** • **ai weak visibility** • **1 million accounts** • **detect exposed passwords** • **cyber extortion group** • **ai attack tools**
+**breachforums cybercrime forum** • **ai pushes meta** • **openai agents went** • **malicious cyber actors** • **root without logging** • **twitter whistleblower complaint** • **planned cryptographic upgrades** • **hollie hennessy ot** • **default alongside luci** • **artex offensive framework** • **infection passwords stolen** • **task openai paused** • **threat intelligence specialist** • **prolific data theft** • **exposed digital scans** • **arbitrary code execution** • **outlook web access** • **ai weak visibility** • **ai labs pricing** • **ai assisted cyberattack**
 
 ---
 
@@ -16,25 +16,25 @@
 
 ### The Hacker News
 
+- [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
+- [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
+- [Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)
+- [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+- [ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
 - [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)
 - [ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html)
 - [Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html)
-- [Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html)
-- [⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)
-- [Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
-- [Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
-- [Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
 
 ### BleepingComputer
 
+- [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
+- [US charges ShinyHunters members of operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
 - [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
 - [OpenAI pauses experimental AI model after agents plan wedding, go off-task](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/)
 - [AI-powered ARTEX attacks target US chipmakers, federal agencies](https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/)
 - [LastPass warns of new phishing attacks targeting master passwords](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)
 - [Coinbase discloses vendor data breach exposing KYC verification info](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
 - [Why Infostealer-Stolen Passwords Outlive the Infection](https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/)
-- [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
-- [European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
 
 ### Krebs on Security
 
@@ -60,14 +60,14 @@
 
 ### Security Week
 
+- [Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)
+- [Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/)
+- [Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack](https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/)
 - [AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration](https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/)
 - [2026: The Year Cybersecurity Changed Speed](https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/)
 - [Quest Diagnostics Data Breach Impacts 2.45 Million People](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)
 - [Max-Severity Vulnerabilities Patched in Apache Traffic Server](https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/)
 - [OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities](https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/)
-- [British Tax Agency Data Breach Impacts 8.5 Million](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/)
-- [Guitar Center Data Breach Hits Nearly 4.4 Million People](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/)
-- [Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations](https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/)
 
 ### Threatpost
 

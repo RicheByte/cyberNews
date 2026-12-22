@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-22 02:58 UTC |
+| 🕐 Last Updated | 2026-12-22 10:57 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`malicious cyber actors` • `ai pushes meta` • `openai agents went` • `nvidia investigations congress` • `oracle weblogic vulnerability` • `twitter whistleblower complaint` • `planned cryptographic upgrades` • `making margin calls` • `hollie hennessy ot` • `exposed digital scans`
+`breachforums cybercrime forum` • `ai pushes meta` • `openai agents went` • `malicious cyber actors` • `root without logging` • `twitter whistleblower complaint` • `planned cryptographic upgrades` • `hollie hennessy ot` • `default alongside luci` • `artex offensive framework`
 
 ## 📄 Reports
 

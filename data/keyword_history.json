@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 583,
+      "count": 584,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -384,7 +384,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 2999,
+      "count": 3000,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -3740,7 +3740,7 @@
       ]
     },
     "arbitrary code execution": {
-      "count": 382,
+      "count": 383,
       "dates": [
         "2026-01-09",
         "2026-01-10",
@@ -3812,7 +3812,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-22"
       ]
     },
     "authenticated remote attacker": {
@@ -33945,7 +33946,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 65,
+      "count": 66,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -34165,10 +34166,11 @@
       ]
     },
     "root without logging": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-10-13",
-        "2026-10-14"
+        "2026-10-14",
+        "2026-12-22"
       ]
     },
     "117 deals announced": {
@@ -38460,10 +38462,11 @@
       ]
     },
     "ai assisted cyberattack": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-22"
       ]
     },
     "vmware vcenter hit": {
@@ -40625,7 +40628,7 @@
       ]
     },
     "openai agents went": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-21",
         "2026-12-22"
@@ -40676,7 +40679,7 @@
       ]
     },
     "ai pushes meta": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-21",
         "2026-12-22"
@@ -40696,28 +40699,28 @@
       ]
     },
     "hollie hennessy ot": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-21",
         "2026-12-22"
       ]
     },
     "exposed digital scans": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-21",
         "2026-12-22"
       ]
     },
     "artex offensive framework": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-21",
         "2026-12-22"
       ]
     },
     "ai weak visibility": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-21",
         "2026-12-22"
@@ -40731,19 +40734,20 @@
       ]
     },
     "threat intelligence specialist": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     "planned cryptographic upgrades": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-22"
       ]
     },
     "task openai paused": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-22"
       ]
@@ -40759,20 +40763,39 @@
       "dates": [
         "2026-12-22"
       ]
+    },
+    "breachforums cybercrime forum": {
+      "count": 1,
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    "default alongside luci": {
+      "count": 1,
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    "infection passwords stolen": {
+      "count": 1,
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    "outlook web access": {
+      "count": 1,
+      "dates": [
+        "2026-12-22"
+      ]
+    },
+    "ai labs pricing": {
+      "count": 1,
+      "dates": [
+        "2026-12-22"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-14 00:36",
-      "articles": 56,
-      "top_keywords": [
-        "management applications installed",
-        "cve 2026 111497",
-        "released emergency hotfixes",
-        "added advanced analysis",
-        "global outage microsoft"
-      ]
-    },
     {
       "timestamp": "2026-11-14 08:28",
       "articles": 56,
@@ -41860,6 +41883,17 @@
         "openai agents went",
         "nvidia investigations congress",
         "oracle weblogic vulnerability"
+      ]
+    },
+    {
+      "timestamp": "2026-12-22 10:57",
+      "articles": 56,
+      "top_keywords": [
+        "breachforums cybercrime forum",
+        "ai pushes meta",
+        "openai agents went",
+        "malicious cyber actors",
+        "root without logging"
       ]
     }
   ]

@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-22 10:57 UTC |
+| 🕐 Last Updated | 2026-12-22 18:39 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`breachforums cybercrime forum` • `ai pushes meta` • `openai agents went` • `malicious cyber actors` • `root without logging` • `twitter whistleblower complaint` • `planned cryptographic upgrades` • `hollie hennessy ot` • `default alongside luci` • `artex offensive framework`
+`sonnet 5 5` • `breachforums cybercrime forum` • `hackers accessed data` • `prolific data theft` • `root without logging` • `twitter whistleblower complaint` • `stolen customer employee` • `netherlands court today` • `malicious cyber actors` • `hollie hennessy ot`
 
 ## 📄 Reports
 

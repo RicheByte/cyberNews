@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-23 08:12 UTC |
+| 🕐 Last Updated | 2026-12-23 16:58 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`sonnet 5 5` • `prolific data theft` • `root without logging` • `twitter whistleblower complaint` • `stolen customer employee` • `netherlands court today` • `hollie hennessy ot` • `hashed account passwords` • `hackers accessed data` • `default alongside luci`
+`vendor breach puts` • `190 million heist` • `twitter whistleblower complaint` • `teams message arrives` • `return forged addresses` • `netherlands court today` • `laundering crypto stolen` • `accessed several tenancies` • `prolific data theft` • `hackers accessed data`
 
 ## 📄 Reports
 

@@ -1,69 +1,69 @@
 {
-  "last_updated": "2026-12-22 18:39",
+  "last_updated": "2026-12-23 00:06",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "sonnet 5 5",
-    "breachforums cybercrime forum",
-    "hackers accessed data",
     "prolific data theft",
     "root without logging",
     "twitter whistleblower complaint",
     "stolen customer employee",
     "netherlands court today",
-    "malicious cyber actors",
     "hollie hennessy ot",
     "hashed account passwords",
+    "hackers accessed data",
     "default alongside luci",
     "database records within",
-    "26 million users",
+    "accessed several tenancies",
+    "us cybersecurity community",
+    "america's cybersecurity wake",
     "ai attack tools",
-    "established breachforums v2",
+    "malicious cyber actors",
+    "breachforums cybercrime marketplace",
     "web vulnerability validation",
-    "ai weak visibility",
-    "ai powered cyberattack",
-    "ai labs pricing"
+    "cloud platform offline",
+    "ai weak visibility"
   ],
   "trending": [
     {
       "keyword": "sonnet 5 5",
-      "mentions": 1
+      "mentions": 2
     },
     {
-      "keyword": "breachforums cybercrime forum",
+      "keyword": "prolific data theft",
+      "mentions": 68
+    },
+    {
+      "keyword": "root without logging",
+      "mentions": 6
+    },
+    {
+      "keyword": "twitter whistleblower complaint",
+      "mentions": 3002
+    },
+    {
+      "keyword": "stolen customer employee",
+      "mentions": 2
+    },
+    {
+      "keyword": "netherlands court today",
+      "mentions": 2
+    },
+    {
+      "keyword": "hollie hennessy ot",
+      "mentions": 5
+    },
+    {
+      "keyword": "hashed account passwords",
       "mentions": 2
     },
     {
       "keyword": "hackers accessed data",
-      "mentions": 1
+      "mentions": 2
     },
     {
-      "keyword": "prolific data theft",
-      "mentions": 67
-    },
-    {
-      "keyword": "root without logging",
-      "mentions": 5
-    },
-    {
-      "keyword": "twitter whistleblower complaint",
-      "mentions": 3001
-    },
-    {
-      "keyword": "stolen customer employee",
-      "mentions": 1
-    },
-    {
-      "keyword": "netherlands court today",
-      "mentions": 1
-    },
-    {
-      "keyword": "malicious cyber actors",
-      "mentions": 585
-    },
-    {
-      "keyword": "hollie hennessy ot",
-      "mentions": 4
+      "keyword": "default alongside luci",
+      "mentions": 3
     }
   ],
   "articles": [
@@ -154,6 +154,37 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "published": "Tue, 22 Dec 2026 17:32:06 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "published": "Tue, 22 Dec 2026 16:25:12 -0500",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "published": "Tue, 22 Dec 2026 13:50:58 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
       "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
@@ -200,35 +231,6 @@
         "Patch/update",
         "Exploit wording"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "published": "Tue, 22 Dec 2026 04:01:11 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "published": "Mon, 21 Dec 2026 18:00:16 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-      "published": "Mon, 21 Dec 2026 16:02:55 -0500",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Krebs on Security",
@@ -322,9 +324,29 @@
     },
     {
       "source": "Dark Reading",
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "published": "Tue, 22 Dec 2026 22:27:55 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "published": "Tue, 22 Dec 2026 19:22:06 GMT",
+      "value_score": 50,
+      "value_signals": [
+        "RCE ×2"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "published": "Mon, 21 Dec 2026 23:18:38 GMT",
       "value_score": 10,
       "value_signals": []
@@ -377,26 +399,6 @@
       "value_signals": [
         "Patch/update"
       ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-      "published": "Mon, 21 Dec 2026 11:14:11 GMT",
-      "value_score": 16,
-      "value_signals": [
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-      "published": "Mon, 21 Dec 2026 11:05:15 GMT",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Security Week",
@@ -559,6 +561,21 @@
     },
     {
       "source": "CISA Alerts",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk ",
+      "published": "Tue, 22 Dec 26 12:00:00 +0000",
+      "value_score": 100,
+      "value_signals": [
+        "Source boost: CISA Alerts",
+        "CVE mentioned ×2",
+        "CISA/KEV ×5",
+        "Multiple CVEs",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "CISA Alerts",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerab",
@@ -653,20 +670,6 @@
         "CVE mentioned ×3",
         "CISA/KEV ×5",
         "Multiple CVEs",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infras",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "value_score": 67,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned",
-        "High severity",
         "Exploit wording"
       ]
     }

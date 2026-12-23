@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 00:06",
+  "last_updated": "2026-12-23 08:12",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -15,55 +15,55 @@
     "default alongside luci",
     "database records within",
     "accessed several tenancies",
+    "ai attack tools",
+    "breachforums cybercrime marketplace",
     "us cybersecurity community",
     "america's cybersecurity wake",
-    "ai attack tools",
-    "malicious cyber actors",
-    "breachforums cybercrime marketplace",
     "web vulnerability validation",
     "cloud platform offline",
-    "ai weak visibility"
+    "ai weak visibility",
+    "ai powered cyberattack"
   ],
   "trending": [
     {
       "keyword": "sonnet 5 5",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "prolific data theft",
-      "mentions": 68
+      "mentions": 69
     },
     {
       "keyword": "root without logging",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3002
+      "mentions": 3003
     },
     {
       "keyword": "stolen customer employee",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "netherlands court today",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "hollie hennessy ot",
-      "mentions": 5
+      "mentions": 6
     },
     {
       "keyword": "hashed account passwords",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "hackers accessed data",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "default alongside luci",
-      "mentions": 3
+      "mentions": 4
     }
   ],
   "articles": [
@@ -93,7 +93,7 @@
       "source": "The Hacker News",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
       "published": "Tue, 22 Dec 2026 20:23:38 +0530",
       "value_score": 10,
       "value_signals": []
@@ -402,6 +402,19 @@
     },
     {
       "source": "Security Week",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+      "published": "Wed, 23 Dec 2026 06:47:22 +0000",
+      "value_score": 82,
+      "value_signals": [
+        "Zero-day ×2",
+        "High severity ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
       "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
@@ -464,15 +477,6 @@
       "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
       "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
       "published": "Tue, 22 Dec 2026 11:52:33 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-      "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-      "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
-      "published": "Tue, 22 Dec 2026 10:50:26 +0000",
       "value_score": 10,
       "value_signals": []
     },

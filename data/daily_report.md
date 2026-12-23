@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-23 00:06 UTC  
+> **Last Updated:** 2026-12-23 08:12 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**sonnet 5 5** • **prolific data theft** • **root without logging** • **twitter whistleblower complaint** • **stolen customer employee** • **netherlands court today** • **hollie hennessy ot** • **hashed account passwords** • **hackers accessed data** • **default alongside luci** • **database records within** • **accessed several tenancies** • **us cybersecurity community** • **america's cybersecurity wake** • **ai attack tools** • **malicious cyber actors** • **breachforums cybercrime marketplace** • **web vulnerability validation** • **cloud platform offline** • **ai weak visibility**
+**sonnet 5 5** • **prolific data theft** • **root without logging** • **twitter whistleblower complaint** • **stolen customer employee** • **netherlands court today** • **hollie hennessy ot** • **hashed account passwords** • **hackers accessed data** • **default alongside luci** • **database records within** • **accessed several tenancies** • **ai attack tools** • **breachforums cybercrime marketplace** • **us cybersecurity community** • **america's cybersecurity wake** • **web vulnerability validation** • **cloud platform offline** • **ai weak visibility** • **ai powered cyberattack**
 
 ---
 
@@ -60,6 +60,7 @@
 
 ### Security Week
 
+- [Critical Trellix Vulnerabilities Linked to Zero-Day Attacks](https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/)
 - [Hackers Accessed Data of 26.5 Million Yazio Users](https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/)
 - [Game Over: Continue?](https://www.securityweek.com/game-over-continue/)
 - [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)
@@ -67,7 +68,6 @@
 - [1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)
 - [Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners](https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/)
 - [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/)
-- [Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)
 
 ### Threatpost
 

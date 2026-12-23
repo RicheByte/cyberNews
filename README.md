@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-23 16:58 UTC |
+| 🕐 Last Updated | 2026-12-23 22:29 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`vendor breach puts` • `190 million heist` • `twitter whistleblower complaint` • `teams message arrives` • `return forged addresses` • `netherlands court today` • `laundering crypto stolen` • `accessed several tenancies` • `prolific data theft` • `hackers accessed data`
+`hackers accessed data` • `vendor breach puts` • `twitter whistleblower complaint` • `return forged addresses` • `prolific data theft` • `netherlands court today` • `breachforums cybercrime marketplace` • `gain unauthorized access` • `virtual event know` • `tun network driver`
 
 ## 📄 Reports
 

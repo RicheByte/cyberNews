@@ -1,72 +1,118 @@
 {
-  "last_updated": "2026-12-24 04:38",
+  "last_updated": "2026-12-24 13:05",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "hackers accessed data",
+    "palo alto networks",
+    "create admin accounts",
     "vendor breach puts",
     "twitter whistleblower complaint",
-    "return forged addresses",
-    "prolific data theft",
     "netherlands court today",
+    "internet facing ng",
+    "prolific data theft",
     "breachforums cybercrime marketplace",
-    "gain unauthorized access",
+    "ai attack tools",
+    "vulnerabilities allow attackers",
+    "post cisa calls",
+    "botnet like infrastructure",
     "virtual event know",
-    "tun network driver",
     "total oss scanner",
-    "restore data locked",
-    "replace legitimate downloads",
+    "red teaming capabilities",
+    "quantum catdv server",
     "pose significant risks",
-    "palo alto networks",
+    "online services offline",
     "mivoice unrestricted upload",
-    "inductive automation ignition",
-    "hijack five gaming",
-    "fortinet f5 cisco",
-    "finding rampant success"
+    "microsoft shares mitigations"
   ],
   "trending": [
     {
-      "keyword": "hackers accessed data",
-      "mentions": 6
+      "keyword": "palo alto networks",
+      "mentions": 29
+    },
+    {
+      "keyword": "create admin accounts",
+      "mentions": 2
     },
     {
       "keyword": "vendor breach puts",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3006
-    },
-    {
-      "keyword": "return forged addresses",
-      "mentions": 3
-    },
-    {
-      "keyword": "prolific data theft",
-      "mentions": 72
+      "mentions": 3007
     },
     {
       "keyword": "netherlands court today",
-      "mentions": 6
+      "mentions": 7
+    },
+    {
+      "keyword": "internet facing ng",
+      "mentions": 1
+    },
+    {
+      "keyword": "prolific data theft",
+      "mentions": 73
     },
     {
       "keyword": "breachforums cybercrime marketplace",
-      "mentions": 5
+      "mentions": 6
     },
     {
-      "keyword": "gain unauthorized access",
-      "mentions": 67
+      "keyword": "ai attack tools",
+      "mentions": 25
     },
     {
-      "keyword": "virtual event know",
-      "mentions": 3
-    },
-    {
-      "keyword": "tun network driver",
-      "mentions": 3
+      "keyword": "vulnerabilities allow attackers",
+      "mentions": 1
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "value_score": 65,
+      "value_signals": [
+        "CVE mentioned",
+        "Auth bypass",
+        "High severity ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "published": "Thu, 24 Dec 2026 12:02:03 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "published": "Thu, 24 Dec 2026 11:18:28 +0530",
+      "value_score": 82,
+      "value_signals": [
+        "CVE mentioned",
+        "CISA/KEV ×3",
+        "High severity",
+        "Exploit wording"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -111,43 +157,35 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "published": "Wed, 23 Dec 2026 20:59:06 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "published": "Wed, 23 Dec 2026 18:26:04 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "published": "Wed, 23 Dec 2026 17:46:48 +0530",
-      "value_score": 18,
+      "source": "BleepingComputer",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "published": "Thu, 24 Dec 2026 08:02:50 -0500",
+      "value_score": 41,
       "value_signals": [
-        "Patch/update"
+        "Zero-day",
+        "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
-      "published": "Wed, 23 Dec 2026 17:39:21 +0530",
-      "value_score": 34,
+      "source": "BleepingComputer",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "published": "Thu, 24 Dec 2026 05:50:25 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+      "value_score": 26,
       "value_signals": [
-        "Breach/leak ×2"
+        "High severity ×2"
       ]
     },
     {
@@ -198,43 +236,6 @@
       "published": "Wed, 23 Dec 2026 10:00:10 -0500",
       "value_score": 16,
       "value_signals": [
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "published": "Wed, 23 Dec 2026 08:54:39 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "published": "Wed, 23 Dec 2026 05:40:05 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "published": "Wed, 23 Dec 2026 04:34:17 -0500",
-      "value_score": 100,
-      "value_signals": [
-        "Zero-day ×2",
-        "Active exploitation",
-        "Patch/update",
-        "High severity",
         "Exploit wording"
       ]
     },
@@ -406,6 +407,61 @@
     },
     {
       "source": "Security Week",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+      "published": "Thu, 24 Dec 2026 12:34:14 +0000",
+      "value_score": 50,
+      "value_signals": [
+        "CISA/KEV ×2"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "published": "Thu, 24 Dec 2026 12:25:47 +0000",
+      "value_score": 16,
+      "value_signals": [
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "published": "Thu, 24 Dec 2026 12:19:04 +0000",
+      "value_score": 65,
+      "value_signals": [
+        "Zero-day",
+        "Breach/leak ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+      "published": "Thu, 24 Dec 2026 08:59:53 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+      "published": "Thu, 24 Dec 2026 06:29:15 +0000",
+      "value_score": 26,
+      "value_signals": [
+        "Patch/update ×2"
+      ]
+    },
+    {
+      "source": "Security Week",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
       "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
@@ -434,59 +490,6 @@
       "value_signals": [
         "Zero-day ×2",
         "CISA/KEV ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-      "published": "Wed, 23 Dec 2026 09:15:10 +0000",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-      "published": "Wed, 23 Dec 2026 06:47:22 +0000",
-      "value_score": 82,
-      "value_signals": [
-        "Zero-day ×2",
-        "High severity ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-      "published": "Tue, 22 Dec 2026 16:33:51 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "Game Over: Continue?",
-      "link": "https://www.securityweek.com/game-over-continue/",
-      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-      "published": "Tue, 22 Dec 2026 14:30:00 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Security Week",
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-      "published": "Tue, 22 Dec 2026 13:47:29 +0000",
-      "value_score": 16,
-      "value_signals": [
         "Exploit wording"
       ]
     },

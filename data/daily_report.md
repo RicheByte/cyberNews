@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-24 19:44 UTC  
+> **Last Updated:** 2026-12-24 23:52 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**palo alto networks** • **twitter whistleblower complaint** • **netherlands court today** • **much broader operation** • **hacker news ahead** • **create admin accounts** • **attack platforms help** • **vendor breach puts** • **prolific data theft** • **internet facing ng** • **breachforums cybercrime marketplace** • **post cisa calls** • **vulnerabilities allow attackers** • **botnet like infrastructure** • **vulnerability scanner since** • **virtual event know** • **total oss scanner** • **strengthen security operations** • **red teaming capabilities** • **received confidential briefings**
+**palo alto networks** • **twitter whistleblower complaint** • **netherlands court today** • **much broader operation** • **health ai aim** • **hacker news ahead** • **create admin accounts** • **vendor breach puts** • **internet facing ng** • **breachforums cybercrime marketplace** • **post cisa calls** • **vulnerabilities allow attackers** • **prolific data theft** • **botnet like infrastructure** • **attack platforms help** • **vulnerability scanner since** • **virtual event know** • **total oss scanner** • **strengthen security operations** • **red teaming capabilities**
 
 ---
 
@@ -27,6 +27,7 @@
 
 ### BleepingComputer
 
+- [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
 - [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 - [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 - [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
@@ -34,7 +35,6 @@
 - [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
 - [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
 - [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
-- [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
 
 ### Krebs on Security
 

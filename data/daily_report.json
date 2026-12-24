@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 19:44",
+  "last_updated": "2026-12-24 23:52",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -7,63 +7,63 @@
     "twitter whistleblower complaint",
     "netherlands court today",
     "much broader operation",
+    "health ai aim",
     "hacker news ahead",
     "create admin accounts",
-    "attack platforms help",
     "vendor breach puts",
-    "prolific data theft",
     "internet facing ng",
     "breachforums cybercrime marketplace",
     "post cisa calls",
     "vulnerabilities allow attackers",
+    "prolific data theft",
     "botnet like infrastructure",
+    "attack platforms help",
     "vulnerability scanner since",
     "virtual event know",
     "total oss scanner",
     "strengthen security operations",
-    "red teaming capabilities",
-    "received confidential briefings"
+    "red teaming capabilities"
   ],
   "trending": [
     {
       "keyword": "palo alto networks",
-      "mentions": 30
+      "mentions": 31
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3008
+      "mentions": 3009
     },
     {
       "keyword": "netherlands court today",
-      "mentions": 8
+      "mentions": 9
     },
     {
       "keyword": "much broader operation",
+      "mentions": 2
+    },
+    {
+      "keyword": "health ai aim",
       "mentions": 1
     },
     {
       "keyword": "hacker news ahead",
-      "mentions": 7
+      "mentions": 8
     },
     {
       "keyword": "create admin accounts",
-      "mentions": 3
-    },
-    {
-      "keyword": "attack platforms help",
-      "mentions": 1
+      "mentions": 4
     },
     {
       "keyword": "vendor breach puts",
-      "mentions": 5
-    },
-    {
-      "keyword": "prolific data theft",
-      "mentions": 74
+      "mentions": 6
     },
     {
       "keyword": "internet facing ng",
-      "mentions": 2
+      "mentions": 3
+    },
+    {
+      "keyword": "breachforums cybercrime marketplace",
+      "mentions": 8
     }
   ],
   "articles": [
@@ -158,6 +158,17 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
       "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
@@ -229,15 +240,6 @@
       "value_signals": [
         "Breach/leak ×2"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Krebs on Security",

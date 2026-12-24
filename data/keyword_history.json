@@ -385,7 +385,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3007,
+      "count": 3008,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -8658,7 +8658,7 @@
       ]
     },
     "palo alto networks": {
-      "count": 29,
+      "count": 30,
       "dates": [
         "2026-02-18",
         "2026-02-19",
@@ -19179,7 +19179,7 @@
       ]
     },
     "create admin accounts": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-06-01",
         "2026-12-24"
@@ -25244,10 +25244,11 @@
       ]
     },
     "hacker news ahead": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-07-23",
-        "2026-07-24"
+        "2026-07-24",
+        "2026-12-24"
       ]
     },
     "mid april 2026": {
@@ -33959,7 +33960,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 73,
+      "count": 74,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40199,7 +40200,7 @@
       ]
     },
     "botnet like infrastructure": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-16",
         "2026-12-24"
@@ -40845,7 +40846,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -40904,7 +40905,7 @@
       ]
     },
     "breachforums cybercrime marketplace": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-23",
         "2026-12-24"
@@ -40917,7 +40918,7 @@
       ]
     },
     "vendor breach puts": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-23",
         "2026-12-24"
@@ -40949,7 +40950,7 @@
       ]
     },
     "virtual event know": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-23",
         "2026-12-24"
@@ -40988,7 +40989,7 @@
       ]
     },
     "total oss scanner": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-23",
         "2026-12-24"
@@ -41016,25 +41017,25 @@
       ]
     },
     "internet facing ng": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-24"
       ]
     },
     "vulnerabilities allow attackers": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-24"
       ]
     },
     "post cisa calls": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-24"
       ]
     },
     "red teaming capabilities": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-24"
       ]
@@ -41050,20 +41051,39 @@
       "dates": [
         "2026-12-24"
       ]
+    },
+    "much broader operation": {
+      "count": 1,
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    "attack platforms help": {
+      "count": 1,
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    "vulnerability scanner since": {
+      "count": 1,
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    "strengthen security operations": {
+      "count": 1,
+      "dates": [
+        "2026-12-24"
+      ]
+    },
+    "received confidential briefings": {
+      "count": 1,
+      "dates": [
+        "2026-12-24"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-16 04:24",
-      "articles": 56,
-      "top_keywords": [
-        "management applications installed",
-        "cve 2026 111497",
-        "siemens ruggedcom ape1808",
-        "big data system",
-        "twitter whistleblower complaint"
-      ]
-    },
     {
       "timestamp": "2026-11-16 14:32",
       "articles": 56,
@@ -42151,6 +42171,17 @@
         "vendor breach puts",
         "twitter whistleblower complaint",
         "netherlands court today"
+      ]
+    },
+    {
+      "timestamp": "2026-12-24 19:44",
+      "articles": 56,
+      "top_keywords": [
+        "palo alto networks",
+        "twitter whistleblower complaint",
+        "netherlands court today",
+        "much broader operation",
+        "hacker news ahead"
       ]
     }
   ]

@@ -1,72 +1,104 @@
 {
-  "last_updated": "2026-12-24 13:05",
+  "last_updated": "2026-12-24 19:44",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "palo alto networks",
-    "create admin accounts",
-    "vendor breach puts",
     "twitter whistleblower complaint",
     "netherlands court today",
-    "internet facing ng",
+    "much broader operation",
+    "hacker news ahead",
+    "create admin accounts",
+    "attack platforms help",
+    "vendor breach puts",
     "prolific data theft",
+    "internet facing ng",
     "breachforums cybercrime marketplace",
-    "ai attack tools",
-    "vulnerabilities allow attackers",
     "post cisa calls",
+    "vulnerabilities allow attackers",
     "botnet like infrastructure",
+    "vulnerability scanner since",
     "virtual event know",
     "total oss scanner",
+    "strengthen security operations",
     "red teaming capabilities",
-    "quantum catdv server",
-    "pose significant risks",
-    "online services offline",
-    "mivoice unrestricted upload",
-    "microsoft shares mitigations"
+    "received confidential briefings"
   ],
   "trending": [
     {
       "keyword": "palo alto networks",
-      "mentions": 29
-    },
-    {
-      "keyword": "create admin accounts",
-      "mentions": 2
-    },
-    {
-      "keyword": "vendor breach puts",
-      "mentions": 4
+      "mentions": 30
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3007
+      "mentions": 3008
     },
     {
       "keyword": "netherlands court today",
+      "mentions": 8
+    },
+    {
+      "keyword": "much broader operation",
+      "mentions": 1
+    },
+    {
+      "keyword": "hacker news ahead",
       "mentions": 7
     },
     {
-      "keyword": "internet facing ng",
+      "keyword": "create admin accounts",
+      "mentions": 3
+    },
+    {
+      "keyword": "attack platforms help",
       "mentions": 1
+    },
+    {
+      "keyword": "vendor breach puts",
+      "mentions": 5
     },
     {
       "keyword": "prolific data theft",
-      "mentions": 73
+      "mentions": 74
     },
     {
-      "keyword": "breachforums cybercrime marketplace",
-      "mentions": 6
-    },
-    {
-      "keyword": "ai attack tools",
-      "mentions": 25
-    },
-    {
-      "keyword": "vulnerabilities allow attackers",
-      "mentions": 1
+      "keyword": "internet facing ng",
+      "mentions": 2
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530",
+      "value_score": 41,
+      "value_signals": [
+        "Zero-day",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
+      "value_score": 20,
+      "value_signals": [
+        "Botnet"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -125,35 +157,14 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
-      "published": "Wed, 23 Dec 2026 22:20:51 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-      "published": "Wed, 23 Dec 2026 21:39:00 +0530",
-      "value_score": 44,
+      "source": "BleepingComputer",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
+      "value_score": 22,
       "value_signals": [
-        "CVE mentioned",
-        "High severity ×2"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "published": "Wed, 23 Dec 2026 21:13:25 +0530",
-      "value_score": 26,
-      "value_signals": [
-        "High severity ×2"
+        "Breach/leak"
       ]
     },
     {
@@ -227,17 +238,6 @@
       "published": "Wed, 23 Dec 2026 12:40:49 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "published": "Wed, 23 Dec 2026 10:00:10 -0500",
-      "value_score": 16,
-      "value_signals": [
-        "Exploit wording"
-      ]
     },
     {
       "source": "Krebs on Security",
@@ -331,10 +331,50 @@
     },
     {
       "source": "Dark Reading",
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "published": "Thu, 24 Dec 2026 14:30:00 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "published": "Thu, 24 Dec 2026 14:00:33 GMT",
+      "value_score": 22,
+      "value_signals": [
+        "Breach/leak"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "published": "Wed, 23 Dec 2026 22:51:14 GMT",
+      "value_score": 18,
+      "value_signals": [
+        "High severity"
+      ]
+    },
+    {
+      "source": "Dark Reading",
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
       "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
       "published": "Wed, 23 Dec 2026 20:00:16 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "published": "Wed, 23 Dec 2026 18:49:38 GMT",
       "value_score": 10,
       "value_signals": []
     },
@@ -364,46 +404,6 @@
       "published": "Tue, 22 Dec 2026 22:27:55 GMT",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-      "published": "Tue, 22 Dec 2026 21:30:16 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-      "published": "Tue, 22 Dec 2026 19:22:06 GMT",
-      "value_score": 50,
-      "value_signals": [
-        "RCE ×2"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-      "published": "Mon, 21 Dec 2026 23:18:38 GMT",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-      "published": "Mon, 21 Dec 2026 21:48:37 GMT",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
     },
     {
       "source": "Security Week",

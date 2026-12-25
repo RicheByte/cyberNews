@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 19:31",
+  "last_updated": "2026-12-25 23:39",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -17,56 +17,67 @@
     "web server via",
     "threat actor exploited",
     "prolific data theft",
-    "debian's anacron packages",
-    "debian cybersecurity researchers",
     "linux system elevate",
     "strengthen security operations",
     "acquire terra security",
-    "virtual event know"
+    "virtual event know",
+    "red teaming capabilities",
+    "pose significant risks"
   ],
   "trending": [
     {
       "keyword": "palo alto networks",
-      "mentions": 34
+      "mentions": 35
     },
     {
       "keyword": "netherlands court today",
-      "mentions": 12
+      "mentions": 13
     },
     {
       "keyword": "vendor breach puts",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "vulnerabilities allow attackers",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3012
+      "mentions": 3013
     },
     {
       "keyword": "internet facing ng",
-      "mentions": 6
+      "mentions": 7
     },
     {
       "keyword": "four minutes yesterday",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "eclipse adoptium pointed",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "health ai aim",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "malicious cyber actors",
-      "mentions": 587
+      "mentions": 588
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "published": "Sat, 26 Dec 2026 03:40:54 +0530",
+      "value_score": 18,
+      "value_signals": [
+        "Phishing"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -139,17 +150,6 @@
       "published": "Fri, 25 Dec 2026 11:39:38 +0530",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "published": "Fri, 25 Dec 2026 11:16:28 +0530",
-      "value_score": 34,
-      "value_signals": [
-        "Backdoor ×2"
-      ]
     },
     {
       "source": "BleepingComputer",

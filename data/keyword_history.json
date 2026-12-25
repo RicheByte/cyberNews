@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 587,
+      "count": 588,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -386,7 +386,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3012,
+      "count": 3013,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4404,7 +4404,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 60,
+      "count": 61,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -4429,7 +4429,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ]
     },
     "dire critical rating": {
@@ -8660,7 +8661,7 @@
       ]
     },
     "palo alto networks": {
-      "count": 34,
+      "count": 35,
       "dates": [
         "2026-02-18",
         "2026-02-19",
@@ -33966,7 +33967,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 78,
+      "count": 79,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40854,7 +40855,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -40914,7 +40915,7 @@
       ]
     },
     "breachforums cybercrime marketplace": {
-      "count": 11,
+      "count": 12,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40928,7 +40929,7 @@
       ]
     },
     "vendor breach puts": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40961,7 +40962,7 @@
       ]
     },
     "virtual event know": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41030,14 +41031,14 @@
       ]
     },
     "internet facing ng": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-24",
         "2026-12-25"
       ]
     },
     "vulnerabilities allow attackers": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41051,7 +41052,7 @@
       ]
     },
     "red teaming capabilities": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41091,7 +41092,7 @@
       ]
     },
     "strengthen security operations": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41104,20 +41105,20 @@
       ]
     },
     "health ai aim": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-24",
         "2026-12-25"
       ]
     },
     "four minutes yesterday": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-25"
       ]
     },
     "eclipse adoptium pointed": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-25"
       ]
@@ -41129,7 +41130,7 @@
       ]
     },
     "acquire terra security": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-25"
       ]
@@ -41141,13 +41142,13 @@
       ]
     },
     "web server via": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-25"
       ]
     },
     "threat actor exploited": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-25"
       ]
@@ -41159,24 +41160,13 @@
       ]
     },
     "linux system elevate": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-25"
       ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-18 00:23",
-      "articles": 56,
-      "top_keywords": [
-        "net client library",
-        "pretxt emerges stealth",
-        "docker hub images",
-        "defensive cybersecurity led",
-        "execute arbitrary code"
-      ]
-    },
     {
       "timestamp": "2026-11-18 09:38",
       "articles": 56,
@@ -42257,6 +42247,17 @@
     },
     {
       "timestamp": "2026-12-25 19:31",
+      "articles": 56,
+      "top_keywords": [
+        "palo alto networks",
+        "netherlands court today",
+        "vendor breach puts",
+        "vulnerabilities allow attackers",
+        "twitter whistleblower complaint"
+      ]
+    },
+    {
+      "timestamp": "2026-12-25 23:39",
       "articles": 56,
       "top_keywords": [
         "palo alto networks",

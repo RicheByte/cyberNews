@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-25 19:31 UTC  
+> **Last Updated:** 2026-12-25 23:39 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**palo alto networks** • **netherlands court today** • **vendor breach puts** • **vulnerabilities allow attackers** • **twitter whistleblower complaint** • **internet facing ng** • **four minutes yesterday** • **eclipse adoptium pointed** • **health ai aim** • **malicious cyber actors** • **breachforums cybercrime marketplace** • **web server via** • **threat actor exploited** • **prolific data theft** • **debian's anacron packages** • **debian cybersecurity researchers** • **linux system elevate** • **strengthen security operations** • **acquire terra security** • **virtual event know**
+**palo alto networks** • **netherlands court today** • **vendor breach puts** • **vulnerabilities allow attackers** • **twitter whistleblower complaint** • **internet facing ng** • **four minutes yesterday** • **eclipse adoptium pointed** • **health ai aim** • **malicious cyber actors** • **breachforums cybercrime marketplace** • **web server via** • **threat actor exploited** • **prolific data theft** • **linux system elevate** • **strengthen security operations** • **acquire terra security** • **virtual event know** • **red teaming capabilities** • **pose significant risks**
 
 ---
 
@@ -16,6 +16,7 @@
 
 ### The Hacker News
 
+- [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 - [Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
 - [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 - [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
@@ -23,7 +24,6 @@
 - [Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
 - [iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
 - [Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
-- [Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
 
 ### BleepingComputer
 

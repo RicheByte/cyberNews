@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 586,
+      "count": 587,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -188,7 +188,8 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-25"
       ]
     },
     "user named csnemess": {
@@ -385,7 +386,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3011,
+      "count": 3012,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -8659,7 +8660,7 @@
       ]
     },
     "palo alto networks": {
-      "count": 33,
+      "count": 34,
       "dates": [
         "2026-02-18",
         "2026-02-19",
@@ -33965,7 +33966,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 77,
+      "count": 78,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40853,7 +40854,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 11,
+      "count": 12,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -40913,7 +40914,7 @@
       ]
     },
     "breachforums cybercrime marketplace": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40927,7 +40928,7 @@
       ]
     },
     "vendor breach puts": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40960,7 +40961,7 @@
       ]
     },
     "virtual event know": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41029,14 +41030,14 @@
       ]
     },
     "internet facing ng": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-24",
         "2026-12-25"
       ]
     },
     "vulnerabilities allow attackers": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41090,7 +41091,7 @@
       ]
     },
     "strengthen security operations": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41103,32 +41104,32 @@
       ]
     },
     "health ai aim": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-24",
         "2026-12-25"
       ]
     },
     "four minutes yesterday": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-25"
       ]
     },
     "eclipse adoptium pointed": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-25"
       ]
     },
     "debian cybersecurity researchers": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-25"
       ]
     },
     "acquire terra security": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-25"
       ]
@@ -41138,20 +41139,33 @@
       "dates": [
         "2026-12-25"
       ]
+    },
+    "web server via": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "threat actor exploited": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "debian's anacron packages": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "linux system elevate": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-17 17:17",
-      "articles": 56,
-      "top_keywords": [
-        "net client library",
-        "pretxt emerges stealth",
-        "siemens ruggedcom ape1808",
-        "networking multi tool",
-        "artificial intelligence ai"
-      ]
-    },
     {
       "timestamp": "2026-11-18 00:23",
       "articles": 56,
@@ -42239,6 +42253,17 @@
         "twitter whistleblower complaint",
         "netherlands court today",
         "much broader operation"
+      ]
+    },
+    {
+      "timestamp": "2026-12-25 19:31",
+      "articles": 56,
+      "top_keywords": [
+        "palo alto networks",
+        "netherlands court today",
+        "vendor breach puts",
+        "vulnerabilities allow attackers",
+        "twitter whistleblower complaint"
       ]
     }
   ]

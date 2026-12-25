@@ -385,7 +385,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3010,
+      "count": 3011,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -8659,7 +8659,7 @@
       ]
     },
     "palo alto networks": {
-      "count": 32,
+      "count": 33,
       "dates": [
         "2026-02-18",
         "2026-02-19",
@@ -18925,9 +18925,10 @@
       ]
     },
     "internet facing instances": {
-      "count": 2,
+      "count": 3,
       "dates": [
-        "2026-05-28"
+        "2026-05-28",
+        "2026-12-25"
       ]
     },
     "fresh box full": {
@@ -25247,7 +25248,7 @@
       ]
     },
     "hacker news ahead": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-07-23",
         "2026-07-24",
@@ -33964,7 +33965,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 76,
+      "count": 77,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40852,7 +40853,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -40912,7 +40913,7 @@
       ]
     },
     "breachforums cybercrime marketplace": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40926,7 +40927,7 @@
       ]
     },
     "vendor breach puts": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40959,7 +40960,7 @@
       ]
     },
     "virtual event know": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41028,14 +41029,14 @@
       ]
     },
     "internet facing ng": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-24",
         "2026-12-25"
       ]
     },
     "vulnerabilities allow attackers": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41068,14 +41069,14 @@
       ]
     },
     "much broader operation": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-24",
         "2026-12-25"
       ]
     },
     "attack platforms help": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41089,7 +41090,7 @@
       ]
     },
     "strengthen security operations": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-24",
         "2026-12-25"
@@ -41102,25 +41103,44 @@
       ]
     },
     "health ai aim": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-24",
+        "2026-12-25"
+      ]
+    },
+    "four minutes yesterday": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "eclipse adoptium pointed": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "debian cybersecurity researchers": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "acquire terra security": {
+      "count": 1,
+      "dates": [
+        "2026-12-25"
+      ]
+    },
+    "syncpress campaign kicks": {
+      "count": 1,
+      "dates": [
         "2026-12-25"
       ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-17 06:36",
-      "articles": 56,
-      "top_keywords": [
-        "telegram widgets hit",
-        "trump administration moves",
-        "7z dll file",
-        "management applications installed",
-        "cve 2026 111497"
-      ]
-    },
     {
       "timestamp": "2026-11-17 17:17",
       "articles": 56,
@@ -42208,6 +42228,17 @@
         "netherlands court today",
         "much broader operation",
         "health ai aim"
+      ]
+    },
+    {
+      "timestamp": "2026-12-25 12:57",
+      "articles": 56,
+      "top_keywords": [
+        "palo alto networks",
+        "vulnerabilities allow attackers",
+        "twitter whistleblower complaint",
+        "netherlands court today",
+        "much broader operation"
       ]
     }
   ]

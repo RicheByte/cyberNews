@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-25 04:18 UTC |
+| 🕐 Last Updated | 2026-12-25 12:57 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`palo alto networks` • `twitter whistleblower complaint` • `netherlands court today` • `much broader operation` • `health ai aim` • `hacker news ahead` • `create admin accounts` • `vendor breach puts` • `internet facing ng` • `breachforums cybercrime marketplace`
+`palo alto networks` • `vulnerabilities allow attackers` • `twitter whistleblower complaint` • `netherlands court today` • `much broader operation` • `hacker news ahead` • `four minutes yesterday` • `eclipse adoptium pointed` • `vendor breach puts` • `health ai aim`
 
 ## 📄 Reports
 

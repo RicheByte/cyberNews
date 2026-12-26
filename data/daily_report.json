@@ -1,72 +1,92 @@
 {
-  "last_updated": "2026-12-26 04:16",
+  "last_updated": "2026-12-26 12:17",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "palo alto networks",
     "netherlands court today",
+    "linux system elevate",
     "vendor breach puts",
     "vulnerabilities allow attackers",
     "twitter whistleblower complaint",
     "internet facing ng",
-    "four minutes yesterday",
-    "eclipse adoptium pointed",
     "health ai aim",
-    "malicious cyber actors",
     "breachforums cybercrime marketplace",
-    "web server via",
-    "threat actor exploited",
     "prolific data theft",
-    "linux system elevate",
     "strengthen security operations",
     "acquire terra security",
     "virtual event know",
+    "threat actor exploited",
     "red teaming capabilities",
-    "pose significant risks"
+    "pose significant risks",
+    "online services offline",
+    "obtain sensitive information",
+    "mivoice unrestricted upload",
+    "microsoft shares mitigations"
   ],
   "trending": [
     {
       "keyword": "palo alto networks",
-      "mentions": 36
+      "mentions": 37
     },
     {
       "keyword": "netherlands court today",
-      "mentions": 14
+      "mentions": 15
+    },
+    {
+      "keyword": "linux system elevate",
+      "mentions": 4
     },
     {
       "keyword": "vendor breach puts",
-      "mentions": 11
+      "mentions": 12
     },
     {
       "keyword": "vulnerabilities allow attackers",
-      "mentions": 8
+      "mentions": 9
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3014
+      "mentions": 3015
     },
     {
       "keyword": "internet facing ng",
-      "mentions": 8
-    },
-    {
-      "keyword": "four minutes yesterday",
-      "mentions": 4
-    },
-    {
-      "keyword": "eclipse adoptium pointed",
-      "mentions": 4
+      "mentions": 9
     },
     {
       "keyword": "health ai aim",
-      "mentions": 6
+      "mentions": 7
     },
     {
-      "keyword": "malicious cyber actors",
-      "mentions": 589
+      "keyword": "breachforums cybercrime marketplace",
+      "mentions": 14
+    },
+    {
+      "keyword": "prolific data theft",
+      "mentions": 81
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+      "published": "Sat, 26 Dec 2026 12:16:11 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
     {
       "source": "The Hacker News",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -127,27 +147,6 @@
       "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
       "published": "Fri, 25 Dec 2026 14:45:38 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "published": "Fri, 25 Dec 2026 12:23:34 +0530",
-      "value_score": 44,
-      "value_signals": [
-        "CVE mentioned",
-        "Patch/update ×2"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-      "published": "Fri, 25 Dec 2026 11:39:38 +0530",
       "value_score": 10,
       "value_signals": []
     },

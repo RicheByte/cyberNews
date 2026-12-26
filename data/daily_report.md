@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-26 12:17 UTC  
+> **Last Updated:** 2026-12-26 18:35 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**palo alto networks** • **netherlands court today** • **linux system elevate** • **vendor breach puts** • **vulnerabilities allow attackers** • **twitter whistleblower complaint** • **internet facing ng** • **health ai aim** • **breachforums cybercrime marketplace** • **prolific data theft** • **strengthen security operations** • **acquire terra security** • **virtual event know** • **threat actor exploited** • **red teaming capabilities** • **pose significant risks** • **online services offline** • **obtain sensitive information** • **mivoice unrestricted upload** • **microsoft shares mitigations**
+**palo alto networks** • **netherlands court today** • **vendor breach puts** • **linux system elevate** • **twitter whistleblower complaint** • **internet facing ng** • **health ai aim** • **vulnerabilities allow attackers** • **prolific data theft** • **breachforums cybercrime marketplace** • **strengthen security operations** • **acquire terra security** • **virtual event know** • **threat actors exploited** • **threat actor exploited** • **red teaming capabilities** • **pose significant risks** • **obtain sensitive information** • **mivoice unrestricted upload** • **microsoft shares mitigations**
 
 ---
 
@@ -27,14 +27,14 @@
 
 ### BleepingComputer
 
+- [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+- [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+- [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
 - [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
 - [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
 - [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 - [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 - [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
-- [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
-- [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
-- [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
 
 ### Krebs on Security
 

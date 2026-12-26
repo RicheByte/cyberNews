@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-12-26 12:17",
+  "last_updated": "2026-12-26 18:35",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "palo alto networks",
     "netherlands court today",
-    "linux system elevate",
     "vendor breach puts",
-    "vulnerabilities allow attackers",
+    "linux system elevate",
     "twitter whistleblower complaint",
     "internet facing ng",
     "health ai aim",
-    "breachforums cybercrime marketplace",
+    "vulnerabilities allow attackers",
     "prolific data theft",
+    "breachforums cybercrime marketplace",
     "strengthen security operations",
     "acquire terra security",
     "virtual event know",
+    "threat actors exploited",
     "threat actor exploited",
     "red teaming capabilities",
     "pose significant risks",
-    "online services offline",
     "obtain sensitive information",
     "mivoice unrestricted upload",
     "microsoft shares mitigations"
@@ -27,43 +27,43 @@
   "trending": [
     {
       "keyword": "palo alto networks",
-      "mentions": 37
+      "mentions": 38
     },
     {
       "keyword": "netherlands court today",
-      "mentions": 15
-    },
-    {
-      "keyword": "linux system elevate",
-      "mentions": 4
+      "mentions": 16
     },
     {
       "keyword": "vendor breach puts",
-      "mentions": 12
+      "mentions": 13
     },
     {
-      "keyword": "vulnerabilities allow attackers",
-      "mentions": 9
+      "keyword": "linux system elevate",
+      "mentions": 5
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3015
+      "mentions": 3016
     },
     {
       "keyword": "internet facing ng",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "health ai aim",
-      "mentions": 7
+      "mentions": 8
     },
     {
-      "keyword": "breachforums cybercrime marketplace",
-      "mentions": 14
+      "keyword": "vulnerabilities allow attackers",
+      "mentions": 10
     },
     {
       "keyword": "prolific data theft",
-      "mentions": 81
+      "mentions": 82
+    },
+    {
+      "keyword": "breachforums cybercrime marketplace",
+      "mentions": 15
     }
   ],
   "articles": [
@@ -152,6 +152,37 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
+      "value_score": 16,
+      "value_signals": [
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
+      "value_score": 18,
+      "value_signals": [
+        "Patch/update"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
@@ -201,37 +232,6 @@
       "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
       "published": "Thu, 24 Dec 2026 05:50:25 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
-      "value_score": 26,
-      "value_signals": [
-        "High severity ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "published": "Wed, 23 Dec 2026 15:56:29 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "published": "Wed, 23 Dec 2026 15:19:22 -0500",
       "value_score": 10,
       "value_signals": []
     },

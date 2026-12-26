@@ -387,7 +387,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3015,
+      "count": 3016,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4406,7 +4406,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 63,
+      "count": 64,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -8664,7 +8664,7 @@
       ]
     },
     "palo alto networks": {
-      "count": 37,
+      "count": 38,
       "dates": [
         "2026-02-18",
         "2026-02-19",
@@ -22272,11 +22272,12 @@
       ]
     },
     "threat actors exploited": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-06-29",
         "2026-06-30",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-26"
       ]
     },
     "shinyhunters peoplesoft breach": {
@@ -33972,7 +33973,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 81,
+      "count": 82,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -37898,7 +37899,7 @@
       ]
     },
     "obtain sensitive information": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-11-18",
         "2026-12-26"
@@ -40592,7 +40593,7 @@
       ]
     },
     "mivoice unrestricted upload": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40863,7 +40864,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -40924,7 +40925,7 @@
       ]
     },
     "breachforums cybercrime marketplace": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40939,7 +40940,7 @@
       ]
     },
     "vendor breach puts": {
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40973,7 +40974,7 @@
       ]
     },
     "virtual event know": {
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41043,7 +41044,7 @@
       ]
     },
     "internet facing ng": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41051,7 +41052,7 @@
       ]
     },
     "vulnerabilities allow attackers": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41066,7 +41067,7 @@
       ]
     },
     "red teaming capabilities": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41080,7 +41081,7 @@
       ]
     },
     "microsoft shares mitigations": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-24",
         "2026-12-26"
@@ -41108,7 +41109,7 @@
       ]
     },
     "strengthen security operations": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41122,7 +41123,7 @@
       ]
     },
     "health ai aim": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41150,7 +41151,7 @@
       ]
     },
     "acquire terra security": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-25",
         "2026-12-26"
@@ -41170,7 +41171,7 @@
       ]
     },
     "threat actor exploited": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-25",
         "2026-12-26"
@@ -41183,7 +41184,7 @@
       ]
     },
     "linux system elevate": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-25",
         "2026-12-26"
@@ -41191,17 +41192,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-19 01:37",
-      "articles": 56,
-      "top_keywords": [
-        "stronger identity verification",
-        "net client library",
-        "russian apt poses",
-        "cause memory corruption",
-        "1 26 2"
-      ]
-    },
     {
       "timestamp": "2026-11-19 09:45",
       "articles": 56,
@@ -42289,6 +42279,17 @@
         "linux system elevate",
         "vendor breach puts",
         "vulnerabilities allow attackers"
+      ]
+    },
+    {
+      "timestamp": "2026-12-26 18:35",
+      "articles": 56,
+      "top_keywords": [
+        "palo alto networks",
+        "netherlands court today",
+        "vendor breach puts",
+        "linux system elevate",
+        "twitter whistleblower complaint"
       ]
     }
   ]

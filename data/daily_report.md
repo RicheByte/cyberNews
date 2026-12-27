@@ -1,14 +1,14 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-26 23:19 UTC  
+> **Last Updated:** 2026-12-27 03:56 UTC  
 > **Sources Monitored:** 8  
-> **Articles Analyzed:** 56
+> **Articles Analyzed:** 48
 
 ---
 
 ## 🔥 Rising Topics & Keywords
 
-**palo alto networks** • **netherlands court today** • **vendor breach puts** • **linux system elevate** • **twitter whistleblower complaint** • **internet facing ng** • **health ai aim** • **vulnerabilities allow attackers** • **prolific data theft** • **breachforums cybercrime marketplace** • **strengthen security operations** • **acquire terra security** • **virtual event know** • **threat actors exploited** • **threat actor exploited** • **red teaming capabilities** • **pose significant risks** • **obtain sensitive information** • **mivoice unrestricted upload** • **microsoft shares mitigations**
+**palo alto networks** • **linux system elevate** • **vendor breach puts** • **twitter whistleblower complaint** • **obtain sensitive information** • **health ai aim** • **vulnerabilities allow attackers** • **virtual event know** • **threat actors exploited** • **threat actor exploited** • **tenda technology co** • **strengthen security operations** • **shinyhunters extortion schemes** • **red teaming capabilities** • **pose significant risks** • **official docker image** • **mivoice unrestricted upload** • **microsoft shares mitigations** • **malicious cyber actors** • **kfc app users**
 
 ---
 
@@ -35,17 +35,6 @@
 - [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 - [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 - [Microsoft shares mitigations for unpatched Windows SMB flaw](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)
-
-### Krebs on Security
-
-- [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
-- [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-- [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
-- [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
-- [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
-- [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
-- [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
-- [Who Runs the Ransomware Group Qilin?](https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/)
 
 ### Dark Reading
 

@@ -1,69 +1,69 @@
 {
-  "last_updated": "2026-12-26 23:19",
+  "last_updated": "2026-12-27 03:56",
   "sources_count": 8,
-  "articles_count": 56,
+  "articles_count": 48,
   "keywords": [
     "palo alto networks",
-    "netherlands court today",
-    "vendor breach puts",
     "linux system elevate",
+    "vendor breach puts",
     "twitter whistleblower complaint",
-    "internet facing ng",
+    "obtain sensitive information",
     "health ai aim",
     "vulnerabilities allow attackers",
-    "prolific data theft",
-    "breachforums cybercrime marketplace",
-    "strengthen security operations",
-    "acquire terra security",
     "virtual event know",
     "threat actors exploited",
     "threat actor exploited",
+    "tenda technology co",
+    "strengthen security operations",
+    "shinyhunters extortion schemes",
     "red teaming capabilities",
     "pose significant risks",
-    "obtain sensitive information",
+    "official docker image",
     "mivoice unrestricted upload",
-    "microsoft shares mitigations"
+    "microsoft shares mitigations",
+    "malicious cyber actors",
+    "kfc app users"
   ],
   "trending": [
     {
       "keyword": "palo alto networks",
-      "mentions": 39
-    },
-    {
-      "keyword": "netherlands court today",
-      "mentions": 17
-    },
-    {
-      "keyword": "vendor breach puts",
-      "mentions": 14
+      "mentions": 40
     },
     {
       "keyword": "linux system elevate",
-      "mentions": 6
+      "mentions": 7
+    },
+    {
+      "keyword": "vendor breach puts",
+      "mentions": 15
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3017
+      "mentions": 3018
     },
     {
-      "keyword": "internet facing ng",
-      "mentions": 11
+      "keyword": "obtain sensitive information",
+      "mentions": 5
     },
     {
       "keyword": "health ai aim",
-      "mentions": 9
+      "mentions": 10
     },
     {
       "keyword": "vulnerabilities allow attackers",
-      "mentions": 11
+      "mentions": 12
     },
     {
-      "keyword": "prolific data theft",
-      "mentions": 83
+      "keyword": "virtual event know",
+      "mentions": 15
     },
     {
-      "keyword": "breachforums cybercrime marketplace",
-      "mentions": 16
+      "keyword": "threat actors exploited",
+      "mentions": 10
+    },
+    {
+      "keyword": "threat actor exploited",
+      "mentions": 7
     }
   ],
   "articles": [
@@ -234,96 +234,6 @@
       "published": "Thu, 24 Dec 2026 05:50:25 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
-      "published": "Mon, 21 Dec 2026 23:05:56 +0000",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-      "published": "Wed, 16 Dec 2026 03:00:29 +0000",
-      "value_score": 41,
-      "value_signals": [
-        "Zero-day",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-      "published": "Fri, 11 Dec 2026 13:07:34 +0000",
-      "value_score": 30,
-      "value_signals": [
-        "Botnet ×2"
-      ]
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-      "published": "Wed, 09 Dec 2026 00:42:14 +0000",
-      "value_score": 57,
-      "value_signals": [
-        "Zero-day",
-        "Patch/update",
-        "High severity",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions ar",
-      "published": "Wed, 02 Dec 2026 15:17:48 +0000",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-      "published": "Sat, 21 Nov 2026 00:36:39 +0000",
-      "value_score": 28,
-      "value_signals": [
-        "Ransomware"
-      ]
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources ",
-      "published": "Wed, 18 Nov 2026 02:52:04 +0000",
-      "value_score": 16,
-      "value_signals": [
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-      "published": "Wed, 11 Nov 2026 18:06:01 +0000",
-      "value_score": 46,
-      "value_signals": [
-        "Ransomware ×2"
-      ]
     },
     {
       "source": "Dark Reading",

@@ -388,7 +388,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3018,
+      "count": 3019,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -8667,7 +8667,7 @@
       ]
     },
     "palo alto networks": {
-      "count": 40,
+      "count": 41,
       "dates": [
         "2026-02-18",
         "2026-02-19",
@@ -22276,7 +22276,7 @@
       ]
     },
     "threat actors exploited": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-06-29",
         "2026-06-30",
@@ -33979,7 +33979,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 83,
+      "count": 84,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -34011,7 +34011,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     "suspected shinyhunters operative": {
@@ -37905,7 +37906,7 @@
       ]
     },
     "obtain sensitive information": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-11-18",
         "2026-12-26",
@@ -40458,13 +40459,14 @@
       ]
     },
     "making margin calls": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-27"
       ]
     },
     "threat actor targeted": {
@@ -40872,13 +40874,14 @@
       ]
     },
     "netherlands court today": {
-      "count": 17,
+      "count": 18,
       "dates": [
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     "hashed account passwords": {
@@ -40933,12 +40936,13 @@
       ]
     },
     "breachforums cybercrime marketplace": {
-      "count": 16,
+      "count": 17,
       "dates": [
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     "cloud platform offline": {
@@ -40948,7 +40952,7 @@
       ]
     },
     "vendor breach puts": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40983,7 +40987,7 @@
       ]
     },
     "virtual event know": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41054,11 +41058,12 @@
       ]
     },
     "internet facing ng": {
-      "count": 11,
+      "count": 12,
       "dates": [
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     "vulnerabilities allow attackers": {
@@ -41078,7 +41083,7 @@
       ]
     },
     "red teaming capabilities": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41093,7 +41098,7 @@
       ]
     },
     "microsoft shares mitigations": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-24",
         "2026-12-26",
@@ -41122,7 +41127,7 @@
       ]
     },
     "strengthen security operations": {
-      "count": 11,
+      "count": 12,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41137,7 +41142,7 @@
       ]
     },
     "health ai aim": {
-      "count": 10,
+      "count": 11,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41166,10 +41171,11 @@
       ]
     },
     "acquire terra security": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     "syncpress campaign kicks": {
@@ -41186,7 +41192,7 @@
       ]
     },
     "threat actor exploited": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-25",
         "2026-12-26",
@@ -41200,7 +41206,7 @@
       ]
     },
     "linux system elevate": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-25",
         "2026-12-26",
@@ -41220,6 +41226,12 @@
       ]
     },
     "kfc app users": {
+      "count": 2,
+      "dates": [
+        "2026-12-27"
+      ]
+    },
+    "indonesian university's network": {
       "count": 1,
       "dates": [
         "2026-12-27"
@@ -41227,17 +41239,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-20 01:35",
-      "articles": 56,
-      "top_keywords": [
-        "net client library",
-        "remote code execution",
-        "simatic s7 webs",
-        "hackers steal data",
-        "chinese linked hackers"
-      ]
-    },
     {
       "timestamp": "2026-11-20 09:32",
       "articles": 56,
@@ -42325,6 +42326,17 @@
         "vendor breach puts",
         "twitter whistleblower complaint",
         "obtain sensitive information"
+      ]
+    },
+    {
+      "timestamp": "2026-12-27 10:56",
+      "articles": 48,
+      "top_keywords": [
+        "palo alto networks",
+        "netherlands court today",
+        "vendor breach puts",
+        "linux system elevate",
+        "twitter whistleblower complaint"
       ]
     }
   ]

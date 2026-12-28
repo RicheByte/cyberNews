@@ -75,7 +75,7 @@
       ]
     },
     "malicious cyber actors": {
-      "count": 590,
+      "count": 591,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -191,7 +191,8 @@
         "2026-12-23",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ]
     },
     "user named csnemess": {
@@ -388,7 +389,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3023,
+      "count": 3024,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4409,7 +4410,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 69,
+      "count": 70,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -19124,7 +19125,7 @@
       ]
     },
     "unknown threat actor": {
-      "count": 49,
+      "count": 50,
       "dates": [
         "2026-05-29",
         "2026-05-30",
@@ -19142,7 +19143,8 @@
         "2026-11-14",
         "2026-11-25",
         "2026-11-26",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-28"
       ]
     },
     "protect user data": {
@@ -33983,7 +33985,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 88,
+      "count": 89,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40467,14 +40469,15 @@
       ]
     },
     "making margin calls": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ]
     },
     "threat actor targeted": {
@@ -40610,7 +40613,7 @@
       ]
     },
     "mivoice unrestricted upload": {
-      "count": 20,
+      "count": 21,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40999,7 +41002,7 @@
       ]
     },
     "virtual event know": {
-      "count": 20,
+      "count": 21,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41128,7 +41131,7 @@
       ]
     },
     "attack platforms help": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41273,7 +41276,7 @@
       ]
     },
     "three canadian provinces": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-28"
       ]
@@ -41285,13 +41288,13 @@
       ]
     },
     "6 4 1": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-28"
       ]
     },
     "1 2 31": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-28"
       ]
@@ -41303,6 +41306,48 @@
       ]
     },
     "temporary cloud workspaces": {
+      "count": 2,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "story without rewriting": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "smtp basic authentication": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "late january 2027": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "1 1 13": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "single package detonates": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "middle east africa": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "lets administrators modify": {
       "count": 1,
       "dates": [
         "2026-12-28"
@@ -41310,17 +41355,6 @@
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-21 17:02",
-      "articles": 56,
-      "top_keywords": [
-        "tracking company passwords",
-        "broadcom vmware vcenter",
-        "november 17 2026",
-        "cve 2026 23871",
-        "cve 2026 132825"
-      ]
-    },
     {
       "timestamp": "2026-11-21 22:41",
       "articles": 56,
@@ -42408,6 +42442,17 @@
         "three canadian provinces",
         "linux system elevate",
         "health ai aim"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28 20:32",
+      "articles": 56,
+      "top_keywords": [
+        "twitter whistleblower complaint",
+        "story without rewriting",
+        "smtp basic authentication",
+        "malicious cyber actors",
+        "late january 2027"
       ]
     }
   ]

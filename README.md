@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-28 09:13 UTC |
+| 🕐 Last Updated | 2026-12-28 20:32 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`advisory published yesterday` • `twitter whistleblower complaint` • `three canadian provinces` • `linux system elevate` • `health ai aim` • `debian's anacron packages` • `australia's public broadcaster` • `prolific data theft` • `breachforums cybercrime marketplace` • `6 4 1`
+`twitter whistleblower complaint` • `story without rewriting` • `smtp basic authentication` • `malicious cyber actors` • `late january 2027` • `prolific data theft` • `1 1 13` • `three canadian provinces` • `6 4 1` • `1 2 31`
 
 ## 📄 Reports
 

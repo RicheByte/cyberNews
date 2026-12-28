@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-28 01:54 UTC |
+| 🕐 Last Updated | 2026-12-28 09:13 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`palo alto networks` • `vendor breach puts` • `netherlands court today` • `linux system elevate` • `twitter whistleblower complaint` • `prolific data theft` • `health ai aim` • `data breach affecting` • `breachforums cybercrime marketplace` • `obtain sensitive information`
+`advisory published yesterday` • `twitter whistleblower complaint` • `three canadian provinces` • `linux system elevate` • `health ai aim` • `debian's anacron packages` • `australia's public broadcaster` • `prolific data theft` • `breachforums cybercrime marketplace` • `6 4 1`
 
 ## 📄 Reports
 

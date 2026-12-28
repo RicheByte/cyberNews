@@ -388,7 +388,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3022,
+      "count": 3023,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -22279,7 +22279,7 @@
       ]
     },
     "threat actors exploited": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-06-29",
         "2026-06-30",
@@ -33983,7 +33983,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 87,
+      "count": 88,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -37911,7 +37911,7 @@
       ]
     },
     "obtain sensitive information": {
-      "count": 9,
+      "count": 10,
       "dates": [
         "2026-11-18",
         "2026-12-26",
@@ -40946,7 +40946,7 @@
       ]
     },
     "breachforums cybercrime marketplace": {
-      "count": 20,
+      "count": 21,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -40999,7 +40999,7 @@
       ]
     },
     "virtual event know": {
-      "count": 19,
+      "count": 20,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41080,7 +41080,7 @@
       ]
     },
     "vulnerabilities allow attackers": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41128,10 +41128,11 @@
       ]
     },
     "attack platforms help": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-28"
       ]
     },
     "vulnerability scanner since": {
@@ -41158,7 +41159,7 @@
       ]
     },
     "health ai aim": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-12-24",
         "2026-12-25",
@@ -41210,7 +41211,7 @@
       ]
     },
     "threat actor exploited": {
-      "count": 11,
+      "count": 12,
       "dates": [
         "2026-12-25",
         "2026-12-26",
@@ -41219,13 +41220,14 @@
       ]
     },
     "debian's anacron packages": {
-      "count": 1,
+      "count": 2,
       "dates": [
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-28"
       ]
     },
     "linux system elevate": {
-      "count": 11,
+      "count": 12,
       "dates": [
         "2026-12-25",
         "2026-12-26",
@@ -41258,25 +41260,56 @@
       ]
     },
     "data breach affecting": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-27",
+        "2026-12-28"
+      ]
+    },
+    "advisory published yesterday": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "three canadian provinces": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "australia's public broadcaster": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "6 4 1": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "1 2 31": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "unidentified intruder accessed": {
+      "count": 1,
+      "dates": [
+        "2026-12-28"
+      ]
+    },
+    "temporary cloud workspaces": {
+      "count": 1,
+      "dates": [
         "2026-12-28"
       ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-21 09:05",
-      "articles": 56,
-      "top_keywords": [
-        "tracking company passwords",
-        "soc security leaders",
-        "national security risk",
-        "november 17 2026",
-        "execute arbitrary code"
-      ]
-    },
     {
       "timestamp": "2026-11-21 17:02",
       "articles": 56,
@@ -42364,6 +42397,17 @@
         "netherlands court today",
         "linux system elevate",
         "twitter whistleblower complaint"
+      ]
+    },
+    {
+      "timestamp": "2026-12-28 09:13",
+      "articles": 56,
+      "top_keywords": [
+        "advisory published yesterday",
+        "twitter whistleblower complaint",
+        "three canadian provinces",
+        "linux system elevate",
+        "health ai aim"
       ]
     }
   ]

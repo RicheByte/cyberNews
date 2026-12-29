@@ -390,7 +390,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3025,
+      "count": 3026,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1073,7 +1073,7 @@
       ]
     },
     "remote code execution": {
-      "count": 537,
+      "count": 538,
       "dates": [
         "2025-12-18",
         "2025-12-19",
@@ -1179,7 +1179,8 @@
         "2026-11-02",
         "2026-11-18",
         "2026-11-19",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-29"
       ]
     },
     "attacker remotely control": {
@@ -1946,14 +1947,15 @@
       ]
     },
     "inductive automation ignition": {
-      "count": 14,
+      "count": 15,
       "dates": [
         "2025-12-23",
         "2025-12-24",
         "2026-12-13",
         "2026-12-14",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-29"
       ]
     },
     "exploits surrounding ics": {
@@ -2280,7 +2282,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 749,
+      "count": 750,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -2460,7 +2462,8 @@
         "2026-12-14",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-29"
       ]
     },
     "model agnostic abstractions": {
@@ -4412,7 +4415,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 71,
+      "count": 72,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -39973,10 +39976,11 @@
       ]
     },
     "yet unpatched bug": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-29"
       ]
     },
     "popular python library": {
@@ -40344,13 +40348,14 @@
       ]
     },
     "database records within": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29"
       ]
     },
     "serves malicious javascript": {
@@ -40619,7 +40624,7 @@
       ]
     },
     "mivoice unrestricted upload": {
-      "count": 22,
+      "count": 23,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40893,7 +40898,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 21,
+      "count": 22,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -40901,7 +40906,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ]
     },
     "hashed account passwords": {
@@ -41074,10 +41080,11 @@
       ]
     },
     "finding rampant success": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-29"
       ]
     },
     "internet facing ng": {
@@ -41322,7 +41329,7 @@
       ]
     },
     "story without rewriting": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-28",
         "2026-12-29"
@@ -41387,20 +41394,63 @@
       "dates": [
         "2026-12-29"
       ]
+    },
+    "microsoft defender fails": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "endpoint web protection": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "ipv6 firewall rules": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "sunday still carries": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "post quantum transition": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "nonprofit vpn built": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "manage employee devices": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "decisions ar cto": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "datasource account's permissions": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-22 04:42",
-      "articles": 56,
-      "top_keywords": [
-        "cve 2026 23871",
-        "tracking company passwords",
-        "broadcom vmware vcenter",
-        "november 17 2026",
-        "national security risk"
-      ]
-    },
     {
       "timestamp": "2026-11-22 13:55",
       "articles": 56,
@@ -42488,6 +42538,17 @@
         "story without rewriting",
         "smtp basic authentication",
         "malicious cyber actors"
+      ]
+    },
+    {
+      "timestamp": "2026-12-29 14:25",
+      "articles": 56,
+      "top_keywords": [
+        "remote code execution",
+        "microsoft defender fails",
+        "netherlands court today",
+        "endpoint web protection",
+        "twitter whistleblower complaint"
       ]
     }
   ]

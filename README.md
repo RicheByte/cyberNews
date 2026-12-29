@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-29 04:06 UTC |
+| 🕐 Last Updated | 2026-12-29 14:25 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`project warned yesterday` • `twitter whistleblower complaint` • `story without rewriting` • `smtp basic authentication` • `malicious cyber actors` • `late january 2027` • `internal rogers system` • `1 1 13` • `three canadian provinces` • `1 2 31`
+`remote code execution` • `microsoft defender fails` • `netherlands court today` • `endpoint web protection` • `twitter whistleblower complaint` • `ipv6 firewall rules` • `yet unpatched bug` • `sunday still carries` • `story without rewriting` • `sprawling phishing campaign`
 
 ## 📄 Reports
 

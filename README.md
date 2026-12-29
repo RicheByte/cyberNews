@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-28 20:32 UTC |
+| 🕐 Last Updated | 2026-12-29 04:06 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`twitter whistleblower complaint` • `story without rewriting` • `smtp basic authentication` • `malicious cyber actors` • `late january 2027` • `prolific data theft` • `1 1 13` • `three canadian provinces` • `6 4 1` • `1 2 31`
+`project warned yesterday` • `twitter whistleblower complaint` • `story without rewriting` • `smtp basic authentication` • `malicious cyber actors` • `late january 2027` • `internal rogers system` • `1 1 13` • `three canadian provinces` • `1 2 31`
 
 ## 📄 Reports
 

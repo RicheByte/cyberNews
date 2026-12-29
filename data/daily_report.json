@@ -1,72 +1,104 @@
 {
-  "last_updated": "2026-12-29 14:25",
+  "last_updated": "2026-12-29 21:59",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "remote code execution",
     "microsoft defender fails",
-    "netherlands court today",
-    "endpoint web protection",
+    "remote code execution",
     "twitter whistleblower complaint",
-    "ipv6 firewall rules",
-    "yet unpatched bug",
-    "sunday still carries",
     "story without rewriting",
+    "pose significant risks",
+    "cloud testing environment",
+    "3 npm packages",
+    "bytedance ai agent",
+    "statement posted today",
+    "netherlands court today",
+    "prolific data theft",
+    "ipv6 firewall rules",
+    "rocket software flaws",
+    "take full control",
     "sprawling phishing campaign",
     "post quantum transition",
-    "pose significant risks",
-    "nonprofit vpn built",
     "mivoice unrestricted upload",
-    "manage employee devices",
     "inductive automation ignition",
-    "finding rampant success",
-    "decisions ar cto",
-    "datasource account's permissions",
-    "database records within"
+    "free pro max",
+    "finding rampant success"
   ],
   "trending": [
     {
-      "keyword": "remote code execution",
-      "mentions": 538
+      "keyword": "microsoft defender fails",
+      "mentions": 2
     },
     {
-      "keyword": "microsoft defender fails",
+      "keyword": "remote code execution",
+      "mentions": 539
+    },
+    {
+      "keyword": "twitter whistleblower complaint",
+      "mentions": 3027
+    },
+    {
+      "keyword": "story without rewriting",
+      "mentions": 4
+    },
+    {
+      "keyword": "pose significant risks",
+      "mentions": 73
+    },
+    {
+      "keyword": "cloud testing environment",
+      "mentions": 1
+    },
+    {
+      "keyword": "3 npm packages",
+      "mentions": 1
+    },
+    {
+      "keyword": "bytedance ai agent",
+      "mentions": 1
+    },
+    {
+      "keyword": "statement posted today",
       "mentions": 1
     },
     {
       "keyword": "netherlands court today",
-      "mentions": 22
-    },
-    {
-      "keyword": "endpoint web protection",
-      "mentions": 1
-    },
-    {
-      "keyword": "twitter whistleblower complaint",
-      "mentions": 3026
-    },
-    {
-      "keyword": "ipv6 firewall rules",
-      "mentions": 1
-    },
-    {
-      "keyword": "yet unpatched bug",
-      "mentions": 4
-    },
-    {
-      "keyword": "sunday still carries",
-      "mentions": 1
-    },
-    {
-      "keyword": "story without rewriting",
-      "mentions": 3
-    },
-    {
-      "keyword": "sprawling phishing campaign",
-      "mentions": 750
+      "mentions": 23
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
+      "value_score": 28,
+      "value_signals": [
+        "Breach/leak",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "published": "Tue, 29 Dec 2026 21:41:45 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "published": "Tue, 29 Dec 2026 21:37:53 +0530",
+      "value_score": 18,
+      "value_signals": [
+        "Patch/update"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -103,7 +135,7 @@
     },
     {
       "source": "The Hacker News",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
       "published": "Tue, 29 Dec 2026 17:33:05 +0530",
@@ -128,41 +160,59 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "published": "Tue, 29 Dec 2026 09:48:04 +0530",
-      "value_score": 57,
+      "source": "BleepingComputer",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "published": "Tue, 29 Dec 2026 15:36:45 -0500",
+      "value_score": 41,
       "value_signals": [
         "Zero-day",
-        "Patch/update",
-        "High severity",
         "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
-      "published": "Tue, 29 Dec 2026 09:37:44 +0530",
-      "value_score": 42,
+      "source": "BleepingComputer",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "published": "Tue, 29 Dec 2026 14:17:32 -0500",
+      "value_score": 70,
       "value_signals": [
-        "Patch/update",
-        "Breach/leak ×2"
+        "CVE mentioned",
+        "RCE",
+        "High severity ×2",
+        "Exploit wording"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
-      "published": "Tue, 29 Dec 2026 09:18:40 +0530",
+      "source": "BleepingComputer",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "published": "Tue, 29 Dec 2026 11:32:43 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "published": "Tue, 29 Dec 2026 10:00:16 -0500",
       "value_score": 22,
       "value_signals": [
         "Breach/leak"
       ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "published": "Tue, 29 Dec 2026 09:43:10 -0500",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "BleepingComputer",
@@ -195,63 +245,6 @@
         "Auth bypass ×2",
         "CISA/KEV ×2",
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "published": "Tue, 29 Dec 2026 03:14:58 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "published": "Mon, 28 Dec 2026 17:51:08 -0500",
-      "value_score": 22,
-      "value_signals": [
-        "Breach/leak"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "published": "Mon, 28 Dec 2026 16:37:41 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "published": "Mon, 28 Dec 2026 14:59:35 -0500",
-      "value_score": 49,
-      "value_signals": [
-        "Zero-day",
-        "High severity",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "published": "Mon, 28 Dec 2026 10:45:22 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
       ]
     },
     {
@@ -346,6 +339,15 @@
     },
     {
       "source": "Dark Reading",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "published": "Tue, 29 Dec 2026 14:30:00 GMT",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
       "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
       "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
@@ -412,11 +414,11 @@
       "value_signals": []
     },
     {
-      "source": "Dark Reading",
-      "title": "Healthcare Gets New AI-Focused Playbooks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
-      "published": "Wed, 23 Dec 2026 18:49:38 GMT",
+      "source": "Security Week",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+      "published": "Tue, 29 Dec 2026 17:58:28 +0000",
       "value_score": 10,
       "value_signals": []
     },
@@ -497,15 +499,6 @@
       "value_signals": [
         "Breach/leak ×2"
       ]
-    },
-    {
-      "source": "Security Week",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-      "published": "Mon, 28 Dec 2026 09:57:23 +0000",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Threatpost",
@@ -589,6 +582,21 @@
       "published": "Mon, 22 Aug 2022 13:59:06 +0000",
       "value_score": 10,
       "value_signals": []
+    },
+    {
+      "source": "CISA Alerts",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These t",
+      "published": "Tue, 29 Dec 26 12:00:00 +0000",
+      "value_score": 100,
+      "value_signals": [
+        "Source boost: CISA Alerts",
+        "CVE mentioned ×4",
+        "CISA/KEV ×5",
+        "Multiple CVEs",
+        "Exploit wording"
+      ]
     },
     {
       "source": "CISA Alerts",
@@ -690,20 +698,6 @@
         "Source boost: CISA Alerts",
         "CVE mentioned ×15",
         "Multiple CVEs",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "Crebri Technologies ERP",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulner",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "value_score": 75,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned",
-        "High severity ×2",
         "Exploit wording"
       ]
     }

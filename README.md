@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-29 14:25 UTC |
+| 🕐 Last Updated | 2026-12-29 21:59 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`remote code execution` • `microsoft defender fails` • `netherlands court today` • `endpoint web protection` • `twitter whistleblower complaint` • `ipv6 firewall rules` • `yet unpatched bug` • `sunday still carries` • `story without rewriting` • `sprawling phishing campaign`
+`microsoft defender fails` • `remote code execution` • `twitter whistleblower complaint` • `story without rewriting` • `pose significant risks` • `cloud testing environment` • `3 npm packages` • `bytedance ai agent` • `statement posted today` • `netherlands court today`
 
 ## 📄 Reports
 

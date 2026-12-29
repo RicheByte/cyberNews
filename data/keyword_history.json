@@ -390,7 +390,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3026,
+      "count": 3027,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -1073,7 +1073,7 @@
       ]
     },
     "remote code execution": {
-      "count": 538,
+      "count": 539,
       "dates": [
         "2025-12-18",
         "2025-12-19",
@@ -1947,7 +1947,7 @@
       ]
     },
     "inductive automation ignition": {
-      "count": 15,
+      "count": 16,
       "dates": [
         "2025-12-23",
         "2025-12-24",
@@ -2282,7 +2282,7 @@
       ]
     },
     "sprawling phishing campaign": {
-      "count": 750,
+      "count": 751,
       "dates": [
         "2025-12-29",
         "2025-12-30",
@@ -4415,7 +4415,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 72,
+      "count": 73,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -7086,12 +7086,13 @@
       ]
     },
     "take full control": {
-      "count": 13,
+      "count": 14,
       "dates": [
         "2026-02-03",
         "2026-02-04",
         "2026-02-05",
-        "2026-10-30"
+        "2026-10-30",
+        "2026-12-29"
       ]
     },
     "multistage infection chain": {
@@ -33992,7 +33993,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 90,
+      "count": 91,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40624,7 +40625,7 @@
       ]
     },
     "mivoice unrestricted upload": {
-      "count": 23,
+      "count": 24,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40898,7 +40899,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 22,
+      "count": 23,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -41080,7 +41081,7 @@
       ]
     },
     "finding rampant success": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41329,7 +41330,7 @@
       ]
     },
     "story without rewriting": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-28",
         "2026-12-29"
@@ -41396,7 +41397,7 @@
       ]
     },
     "microsoft defender fails": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-29"
       ]
@@ -41408,7 +41409,7 @@
       ]
     },
     "ipv6 firewall rules": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-29"
       ]
@@ -41420,7 +41421,7 @@
       ]
     },
     "post quantum transition": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-29"
       ]
@@ -41448,20 +41449,45 @@
       "dates": [
         "2026-12-29"
       ]
+    },
+    "cloud testing environment": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "3 npm packages": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "bytedance ai agent": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "statement posted today": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "rocket software flaws": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    "free pro max": {
+      "count": 1,
+      "dates": [
+        "2026-12-29"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-22 13:55",
-      "articles": 56,
-      "top_keywords": [
-        "tracking company passwords",
-        "broadcom vmware vcenter",
-        "november 17 2026",
-        "cve 2026 23871",
-        "talking cloud security"
-      ]
-    },
     {
       "timestamp": "2026-11-22 20:33",
       "articles": 56,
@@ -42549,6 +42575,17 @@
         "netherlands court today",
         "endpoint web protection",
         "twitter whistleblower complaint"
+      ]
+    },
+    {
+      "timestamp": "2026-12-29 21:59",
+      "articles": 56,
+      "top_keywords": [
+        "microsoft defender fails",
+        "remote code execution",
+        "twitter whistleblower complaint",
+        "story without rewriting",
+        "pose significant risks"
       ]
     }
   ]

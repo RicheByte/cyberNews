@@ -390,7 +390,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3029,
+      "count": 3030,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4419,7 +4419,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 75,
+      "count": 76,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -4750,7 +4750,7 @@
       ]
     },
     "released security updates": {
-      "count": 155,
+      "count": 156,
       "dates": [
         "2026-01-15",
         "2026-01-21",
@@ -4800,7 +4800,8 @@
         "2026-10-14",
         "2026-10-15",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-30"
       ]
     },
     "auditability collide daily": {
@@ -33999,7 +34000,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 93,
+      "count": 94,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40195,7 +40196,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 25,
+      "count": 26,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40205,7 +40206,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-30"
       ]
     },
     "south korea resulting": {
@@ -40632,7 +40634,7 @@
       ]
     },
     "mivoice unrestricted upload": {
-      "count": 26,
+      "count": 27,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40907,7 +40909,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 25,
+      "count": 26,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -41339,7 +41341,7 @@
       ]
     },
     "story without rewriting": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-28",
         "2026-12-29",
@@ -41433,7 +41435,7 @@
       ]
     },
     "post quantum transition": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-29",
         "2026-12-30"
@@ -41485,7 +41487,7 @@
       ]
     },
     "statement posted today": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-29",
         "2026-12-30"
@@ -41505,19 +41507,19 @@
       ]
     },
     "ai governance fails": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-30"
       ]
     },
     "17th anniversary today": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-30"
       ]
     },
     "gemini 4 hydrogen": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-30"
       ]
@@ -41529,7 +41531,7 @@
       ]
     },
     "control c2 servers": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-30"
       ]
@@ -41541,7 +41543,7 @@
       ]
     },
     "three separate incidents": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-30"
       ]
@@ -41551,20 +41553,39 @@
       "dates": [
         "2026-12-30"
       ]
+    },
+    "state tax returns": {
+      "count": 1,
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    "declare cyber emergency": {
+      "count": 1,
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    "christmas cyberattack google": {
+      "count": 1,
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    "support campaigns exfiltrated": {
+      "count": 1,
+      "dates": [
+        "2026-12-30"
+      ]
+    },
+    "security blind spots": {
+      "count": 1,
+      "dates": [
+        "2026-12-30"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-23 13:56",
-      "articles": 56,
-      "top_keywords": [
-        "cve 2026 134624",
-        "managed service providers",
-        "2 3 1",
-        "prevent ai assistants",
-        "twitter whistleblower complaint"
-      ]
-    },
     {
       "timestamp": "2026-11-24 01:28",
       "articles": 56,
@@ -42652,6 +42673,17 @@
         "story without rewriting",
         "pose significant risks",
         "cloud testing environment"
+      ]
+    },
+    {
+      "timestamp": "2026-12-30 18:57",
+      "articles": 56,
+      "top_keywords": [
+        "released security updates",
+        "twitter whistleblower complaint",
+        "three separate incidents",
+        "state tax returns",
+        "pose significant risks"
       ]
     }
   ]

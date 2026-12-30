@@ -1,72 +1,105 @@
 {
-  "last_updated": "2026-12-30 02:31",
+  "last_updated": "2026-12-30 11:29",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "microsoft defender fails",
-    "remote code execution",
+    "gemini 4 hydrogen",
     "twitter whistleblower complaint",
     "story without rewriting",
     "pose significant risks",
     "cloud testing environment",
     "bytedance ai agent",
     "ai governance fails",
-    "3 npm packages",
-    "prolific data theft",
     "statement posted today",
     "netherlands court today",
+    "identity management software",
+    "control c2 servers",
     "17th anniversary today",
+    "prolific data theft",
     "ipv6 firewall rules",
-    "rocket software flaws",
+    "users anthropic confirmed",
+    "three separate incidents",
     "take full control",
-    "sprawling phishing campaign",
     "post quantum transition",
     "mivoice unrestricted upload",
-    "inductive automation ignition"
+    "internet exposed servers"
   ],
   "trending": [
     {
-      "keyword": "microsoft defender fails",
-      "mentions": 3
-    },
-    {
-      "keyword": "remote code execution",
-      "mentions": 540
-    },
-    {
-      "keyword": "twitter whistleblower complaint",
-      "mentions": 3028
-    },
-    {
-      "keyword": "story without rewriting",
-      "mentions": 5
-    },
-    {
-      "keyword": "pose significant risks",
-      "mentions": 74
-    },
-    {
-      "keyword": "cloud testing environment",
-      "mentions": 2
-    },
-    {
-      "keyword": "bytedance ai agent",
-      "mentions": 2
-    },
-    {
-      "keyword": "ai governance fails",
+      "keyword": "gemini 4 hydrogen",
       "mentions": 1
     },
     {
-      "keyword": "3 npm packages",
+      "keyword": "twitter whistleblower complaint",
+      "mentions": 3029
+    },
+    {
+      "keyword": "story without rewriting",
+      "mentions": 6
+    },
+    {
+      "keyword": "pose significant risks",
+      "mentions": 75
+    },
+    {
+      "keyword": "cloud testing environment",
+      "mentions": 3
+    },
+    {
+      "keyword": "bytedance ai agent",
+      "mentions": 3
+    },
+    {
+      "keyword": "ai governance fails",
       "mentions": 2
     },
     {
-      "keyword": "prolific data theft",
-      "mentions": 92
+      "keyword": "statement posted today",
+      "mentions": 3
+    },
+    {
+      "keyword": "netherlands court today",
+      "mentions": 25
+    },
+    {
+      "keyword": "identity management software",
+      "mentions": 1
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "published": "Wed, 30 Dec 2026 13:27:59 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "published": "Wed, 30 Dec 2026 10:48:45 +0530",
+      "value_score": 100,
+      "value_signals": [
+        "CVE mentioned",
+        "Active exploitation",
+        "Breach/leak",
+        "CISA/KEV ×4",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "published": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "value_score": 10,
+      "value_signals": []
+    },
     {
       "source": "The Hacker News",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -125,39 +158,22 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-      "published": "Tue, 29 Dec 2026 17:45:11 +0530",
+      "source": "BleepingComputer",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "published": "Wed, 30 Dec 2026 04:16:32 -0500",
       "value_score": 10,
       "value_signals": []
     },
     {
-      "source": "The Hacker News",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
-      "published": "Tue, 29 Dec 2026 17:33:05 +0530",
-      "value_score": 56,
-      "value_signals": [
-        "CISA/KEV ×4",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
-      "published": "Tue, 29 Dec 2026 13:20:25 +0530",
-      "value_score": 67,
-      "value_signals": [
-        "CVE mentioned",
-        "Active exploitation",
-        "High severity",
-        "Exploit wording"
-      ]
+      "source": "BleepingComputer",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "published": "Wed, 30 Dec 2026 03:14:11 -0500",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "BleepingComputer",
@@ -223,28 +239,6 @@
       "value_score": 34,
       "value_signals": [
         "Breach/leak ×2"
-      ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "published": "Tue, 29 Dec 2026 05:56:50 -0500",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "published": "Tue, 29 Dec 2026 04:16:32 -0500",
-      "value_score": 86,
-      "value_signals": [
-        "Auth bypass ×2",
-        "CISA/KEV ×2",
-        "Exploit wording"
       ]
     },
     {
@@ -413,6 +407,48 @@
     },
     {
       "source": "Security Week",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "published": "Wed, 30 Dec 2026 09:06:43 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "published": "Wed, 30 Dec 2026 09:03:21 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Security Week",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "published": "Wed, 30 Dec 2026 08:22:42 +0000",
+      "value_score": 48,
+      "value_signals": [
+        "Patch/update ×2",
+        "High severity ×2",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "Security Week",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "published": "Wed, 30 Dec 2026 07:23:20 +0000",
+      "value_score": 34,
+      "value_signals": [
+        "Breach/leak ×2"
+      ]
+    },
+    {
+      "source": "Security Week",
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
       "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
@@ -449,53 +485,6 @@
       "value_score": 16,
       "value_signals": [
         "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "published": "Tue, 29 Dec 2026 10:25:43 +0000",
-      "value_score": 66,
-      "value_signals": [
-        "Zero-day ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-      "published": "Tue, 29 Dec 2026 08:42:00 +0000",
-      "value_score": 44,
-      "value_signals": [
-        "RCE",
-        "Patch/update",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-      "published": "Tue, 29 Dec 2026 08:22:46 +0000",
-      "value_score": 28,
-      "value_signals": [
-        "Ransomware"
-      ]
-    },
-    {
-      "source": "Security Week",
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-      "published": "Mon, 28 Dec 2026 12:15:22 +0000",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
       ]
     },
     {

@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-30 02:31 UTC |
+| 🕐 Last Updated | 2026-12-30 11:29 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`microsoft defender fails` • `remote code execution` • `twitter whistleblower complaint` • `story without rewriting` • `pose significant risks` • `cloud testing environment` • `bytedance ai agent` • `ai governance fails` • `3 npm packages` • `prolific data theft`
+`gemini 4 hydrogen` • `twitter whistleblower complaint` • `story without rewriting` • `pose significant risks` • `cloud testing environment` • `bytedance ai agent` • `ai governance fails` • `statement posted today` • `netherlands court today` • `identity management software`
 
 ## 📄 Reports
 

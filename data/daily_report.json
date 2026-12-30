@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 21:59",
+  "last_updated": "2026-12-30 02:31",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -9,61 +9,61 @@
     "story without rewriting",
     "pose significant risks",
     "cloud testing environment",
-    "3 npm packages",
     "bytedance ai agent",
+    "ai governance fails",
+    "3 npm packages",
+    "prolific data theft",
     "statement posted today",
     "netherlands court today",
-    "prolific data theft",
+    "17th anniversary today",
     "ipv6 firewall rules",
     "rocket software flaws",
     "take full control",
     "sprawling phishing campaign",
     "post quantum transition",
     "mivoice unrestricted upload",
-    "inductive automation ignition",
-    "free pro max",
-    "finding rampant success"
+    "inductive automation ignition"
   ],
   "trending": [
     {
       "keyword": "microsoft defender fails",
-      "mentions": 2
+      "mentions": 3
     },
     {
       "keyword": "remote code execution",
-      "mentions": 539
+      "mentions": 540
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3027
+      "mentions": 3028
     },
     {
       "keyword": "story without rewriting",
-      "mentions": 4
+      "mentions": 5
     },
     {
       "keyword": "pose significant risks",
-      "mentions": 73
+      "mentions": 74
     },
     {
       "keyword": "cloud testing environment",
+      "mentions": 2
+    },
+    {
+      "keyword": "bytedance ai agent",
+      "mentions": 2
+    },
+    {
+      "keyword": "ai governance fails",
       "mentions": 1
     },
     {
       "keyword": "3 npm packages",
-      "mentions": 1
+      "mentions": 2
     },
     {
-      "keyword": "bytedance ai agent",
-      "mentions": 1
-    },
-    {
-      "keyword": "statement posted today",
-      "mentions": 1
-    },
-    {
-      "keyword": "netherlands court today",
-      "mentions": 23
+      "keyword": "prolific data theft",
+      "mentions": 92
     }
   ],
   "articles": [
@@ -249,6 +249,15 @@
     },
     {
       "source": "Krebs on Security",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+      "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "Krebs on Security",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
@@ -327,15 +336,13 @@
       ]
     },
     {
-      "source": "Krebs on Security",
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-      "published": "Wed, 11 Nov 2026 18:06:01 +0000",
-      "value_score": 46,
-      "value_signals": [
-        "Ransomware ×2"
-      ]
+      "source": "Dark Reading",
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "published": "Wed, 30 Dec 2026 02:00:00 GMT",
+      "value_score": 10,
+      "value_signals": []
     },
     {
       "source": "Dark Reading",
@@ -403,15 +410,6 @@
       "value_signals": [
         "High severity"
       ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-      "published": "Wed, 23 Dec 2026 20:00:16 GMT",
-      "value_score": 10,
-      "value_signals": []
     },
     {
       "source": "Security Week",

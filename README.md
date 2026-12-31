@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-31 08:53 UTC |
+| 🕐 Last Updated | 2026-12-31 17:39 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`key exchange algorithms` • `twitter whistleblower complaint` • `three separate incidents` • `state tax returns` • `russian speaking operator` • `pose significant risks` • `max severity flaw` • `december 31 2027` • `ai governance fails` • `ai attack tools`
+`key exchange algorithms` • `twitter whistleblower complaint` • `took immediate action` • `three separate incidents` • `support campaigns exfiltrated` • `source code customer` • `russian speaking operator` • `recreate networks zerotier` • `pose significant risks` • `nsa confirms weaknesses`
 
 ## 📄 Reports
 

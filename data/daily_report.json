@@ -1,9 +1,8 @@
 {
-  "last_updated": "2026-12-30 18:57",
+  "last_updated": "2026-12-31 00:49",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "released security updates",
     "twitter whistleblower complaint",
     "three separate incidents",
     "state tax returns",
@@ -11,58 +10,59 @@
     "gemini 4 hydrogen",
     "ai governance fails",
     "ai attack tools",
-    "declare cyber emergency",
     "statement posted today",
     "netherlands court today",
     "17th anniversary today",
-    "control c2 servers",
     "christmas cyberattack google",
     "prolific data theft",
     "support campaigns exfiltrated",
     "story without rewriting",
-    "security blind spots",
     "post quantum transition",
-    "mivoice unrestricted upload"
+    "nsa confirms weaknesses",
+    "mivoice unrestricted upload",
+    "max severity flaw",
+    "mathematical discoveries made",
+    "major linux distributions"
   ],
   "trending": [
     {
-      "keyword": "released security updates",
-      "mentions": 156
-    },
-    {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3030
+      "mentions": 3031
     },
     {
       "keyword": "three separate incidents",
-      "mentions": 2
-    },
-    {
-      "keyword": "state tax returns",
-      "mentions": 1
-    },
-    {
-      "keyword": "pose significant risks",
-      "mentions": 76
-    },
-    {
-      "keyword": "gemini 4 hydrogen",
-      "mentions": 2
-    },
-    {
-      "keyword": "ai governance fails",
       "mentions": 3
     },
     {
-      "keyword": "ai attack tools",
-      "mentions": 26
+      "keyword": "state tax returns",
+      "mentions": 2
     },
     {
-      "keyword": "declare cyber emergency",
-      "mentions": 1
+      "keyword": "pose significant risks",
+      "mentions": 77
+    },
+    {
+      "keyword": "gemini 4 hydrogen",
+      "mentions": 3
+    },
+    {
+      "keyword": "ai governance fails",
+      "mentions": 4
+    },
+    {
+      "keyword": "ai attack tools",
+      "mentions": 27
     },
     {
       "keyword": "statement posted today",
+      "mentions": 5
+    },
+    {
+      "keyword": "netherlands court today",
+      "mentions": 27
+    },
+    {
+      "keyword": "17th anniversary today",
       "mentions": 4
     }
   ],
@@ -162,6 +162,15 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "published": "Wed, 30 Dec 2026 17:47:28 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Princess Cruises phishing emails use real customer booking data",
       "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
@@ -228,18 +237,6 @@
       "published": "Wed, 30 Dec 2026 03:14:11 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "published": "Tue, 29 Dec 2026 15:36:45 -0500",
-      "value_score": 41,
-      "value_signals": [
-        "Zero-day",
-        "Exploit wording"
-      ]
     },
     {
       "source": "Krebs on Security",
@@ -571,6 +568,22 @@
     },
     {
       "source": "CISA Alerts",
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware v",
+      "published": "Wed, 30 Dec 26 12:00:00 +0000",
+      "value_score": 100,
+      "value_signals": [
+        "Source boost: CISA Alerts",
+        "CVE mentioned ×5",
+        "Auth bypass ×2",
+        "CISA/KEV ×5",
+        "Multiple CVEs",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "CISA Alerts",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These t",
@@ -670,20 +683,6 @@
       "value_signals": [
         "Source boost: CISA Alerts",
         "CVE mentioned",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "DPS Telecom NetGuardian832-G5",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "value_score": 89,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned ×15",
-        "Multiple CVEs",
         "Exploit wording"
       ]
     }

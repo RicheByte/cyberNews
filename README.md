@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-31 17:39 UTC |
+| 🕐 Last Updated | 2026-12-31 23:02 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`key exchange algorithms` • `twitter whistleblower complaint` • `took immediate action` • `three separate incidents` • `support campaigns exfiltrated` • `source code customer` • `russian speaking operator` • `recreate networks zerotier` • `pose significant risks` • `nsa confirms weaknesses`
+`key exchange algorithms` • `3 cryptographic systems` • `twitter whistleblower complaint` • `took immediate action` • `three separate incidents` • `support campaigns exfiltrated` • `source code customer` • `russian speaking operator` • `recreate networks zerotier` • `nsa confirms weaknesses`
 
 ## 📄 Reports
 

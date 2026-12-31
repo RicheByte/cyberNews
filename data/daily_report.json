@@ -1,9 +1,10 @@
 {
-  "last_updated": "2026-12-31 17:39",
+  "last_updated": "2026-12-31 23:02",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
     "key exchange algorithms",
+    "3 cryptographic systems",
     "twitter whistleblower complaint",
     "took immediate action",
     "three separate incidents",
@@ -11,59 +12,58 @@
     "source code customer",
     "russian speaking operator",
     "recreate networks zerotier",
-    "pose significant risks",
     "nsa confirms weaknesses",
     "ai governance fails",
     "ai attack tools",
-    "3 cryptographic systems",
     "prolific data theft",
+    "poses significant risks",
+    "pose significant risks",
     "netherlands court today",
     "17th anniversary today",
     "december 31 2027",
     "potential security issue",
-    "unsuccessful cyberattacks around",
-    "supported android 12"
+    "zoho s systems"
   ],
   "trending": [
     {
       "keyword": "key exchange algorithms",
-      "mentions": 2
+      "mentions": 3
+    },
+    {
+      "keyword": "3 cryptographic systems",
+      "mentions": 3
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3033
+      "mentions": 3034
     },
     {
       "keyword": "took immediate action",
-      "mentions": 1
-    },
-    {
-      "keyword": "three separate incidents",
-      "mentions": 5
-    },
-    {
-      "keyword": "support campaigns exfiltrated",
-      "mentions": 4
-    },
-    {
-      "keyword": "source code customer",
-      "mentions": 1
-    },
-    {
-      "keyword": "russian speaking operator",
       "mentions": 2
     },
     {
-      "keyword": "recreate networks zerotier",
-      "mentions": 1
+      "keyword": "three separate incidents",
+      "mentions": 6
     },
     {
-      "keyword": "pose significant risks",
-      "mentions": 79
+      "keyword": "support campaigns exfiltrated",
+      "mentions": 5
+    },
+    {
+      "keyword": "source code customer",
+      "mentions": 2
+    },
+    {
+      "keyword": "russian speaking operator",
+      "mentions": 3
+    },
+    {
+      "keyword": "recreate networks zerotier",
+      "mentions": 2
     },
     {
       "keyword": "nsa confirms weaknesses",
-      "mentions": 3
+      "mentions": 4
     }
   ],
   "articles": [
@@ -155,6 +155,15 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "published": "Thu, 31 Dec 2026 15:56:54 -0500",
+      "value_score": 10,
+      "value_signals": []
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
@@ -223,17 +232,6 @@
       "published": "Wed, 30 Dec 2026 10:26:18 -0500",
       "value_score": 10,
       "value_signals": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "published": "Wed, 30 Dec 2026 08:58:29 -0500",
-      "value_score": 34,
-      "value_signals": [
-        "Breach/leak ×2"
-      ]
     },
     {
       "source": "Krebs on Security",
@@ -565,6 +563,21 @@
     },
     {
       "source": "CISA Alerts",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerabilit",
+      "published": "Thu, 31 Dec 26 12:00:00 +0000",
+      "value_score": 100,
+      "value_signals": [
+        "Source boost: CISA Alerts",
+        "CVE mentioned",
+        "Auth bypass",
+        "CISA/KEV ×4",
+        "Exploit wording"
+      ]
+    },
+    {
+      "source": "CISA Alerts",
       "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
       "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware v",
@@ -667,19 +680,6 @@
         "Source boost: CISA Alerts",
         "CVE mentioned",
         "High severity ×2",
-        "Exploit wording"
-      ]
-    },
-    {
-      "source": "CISA Alerts",
-      "title": "Lantronix Inc. EDS5000",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background C",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "value_score": 59,
-      "value_signals": [
-        "Source boost: CISA Alerts",
-        "CVE mentioned",
         "Exploit wording"
       ]
     }

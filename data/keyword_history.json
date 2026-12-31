@@ -390,7 +390,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3033,
+      "count": 3034,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4395,7 +4395,7 @@
       ]
     },
     "poses significant risks": {
-      "count": 76,
+      "count": 77,
       "dates": [
         "2026-01-14",
         "2026-03-13",
@@ -4416,11 +4416,12 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-31"
       ]
     },
     "pose significant risks": {
-      "count": 79,
+      "count": 80,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -34003,7 +34004,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 97,
+      "count": 98,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40200,7 +40201,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 29,
+      "count": 30,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40915,7 +40916,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 29,
+      "count": 30,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -41517,14 +41518,14 @@
       ]
     },
     "ai governance fails": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-30",
         "2026-12-31"
       ]
     },
     "17th anniversary today": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-30",
         "2026-12-31"
@@ -41556,7 +41557,7 @@
       ]
     },
     "three separate incidents": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-30",
         "2026-12-31"
@@ -41589,7 +41590,7 @@
       ]
     },
     "support campaigns exfiltrated": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-30",
         "2026-12-31"
@@ -41602,7 +41603,7 @@
       ]
     },
     "nsa confirms weaknesses": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-31"
       ]
@@ -41620,49 +41621,49 @@
       ]
     },
     "key exchange algorithms": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-31"
       ]
     },
     "russian speaking operator": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-31"
       ]
     },
     "december 31 2027": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-31"
       ]
     },
     "3 cryptographic systems": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-31"
       ]
     },
     "took immediate action": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-31"
       ]
     },
     "source code customer": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-31"
       ]
     },
     "recreate networks zerotier": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-31"
       ]
     },
     "potential security issue": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-31"
       ]
@@ -41678,20 +41679,15 @@
       "dates": [
         "2026-12-31"
       ]
+    },
+    "zoho s systems": {
+      "count": 1,
+      "dates": [
+        "2026-12-31"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-25 04:44",
-      "articles": 56,
-      "top_keywords": [
-        "spot cloud platform",
-        "cyberattack investigation names",
-        "faster threat analysis",
-        "retrieve customer records",
-        "extortion group krebsonsecurity"
-      ]
-    },
     {
       "timestamp": "2026-11-25 16:40",
       "articles": 56,
@@ -42779,6 +42775,17 @@
         "took immediate action",
         "three separate incidents",
         "support campaigns exfiltrated"
+      ]
+    },
+    {
+      "timestamp": "2026-12-31 23:02",
+      "articles": 56,
+      "top_keywords": [
+        "key exchange algorithms",
+        "3 cryptographic systems",
+        "twitter whistleblower complaint",
+        "took immediate action",
+        "three separate incidents"
       ]
     }
   ]

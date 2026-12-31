@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-31 00:49 UTC  
+> **Last Updated:** 2026-12-31 08:53 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**twitter whistleblower complaint** • **three separate incidents** • **state tax returns** • **pose significant risks** • **gemini 4 hydrogen** • **ai governance fails** • **ai attack tools** • **statement posted today** • **netherlands court today** • **17th anniversary today** • **christmas cyberattack google** • **prolific data theft** • **support campaigns exfiltrated** • **story without rewriting** • **post quantum transition** • **nsa confirms weaknesses** • **mivoice unrestricted upload** • **max severity flaw** • **mathematical discoveries made** • **major linux distributions**
+**key exchange algorithms** • **twitter whistleblower complaint** • **three separate incidents** • **state tax returns** • **russian speaking operator** • **pose significant risks** • **max severity flaw** • **december 31 2027** • **ai governance fails** • **ai attack tools** • **netherlands court today** • **3 cryptographic systems** • **17th anniversary today** • **prolific data theft** • **support campaigns exfiltrated** • **story without rewriting** • **post quantum transition** • **nsa confirms weaknesses** • **mivoice unrestricted upload** • **mathematical discoveries made**
 
 ---
 
@@ -16,17 +16,18 @@
 
 ### The Hacker News
 
+- [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
+- [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
+- [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
 - [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
 - [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
 - [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
 - [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
 - [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
-- [Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)
-- [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)
-- [Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)
 
 ### BleepingComputer
 
+- [Vim flaw lets a crafted text file run commands when opened](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
 - [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
 - [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)
 - [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
@@ -34,7 +35,6 @@
 - [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)
 - [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/)
 - [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/)
-- [New BunkerBuster Linux kernel flaw lets attackers bypass firewalls](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)
 
 ### Krebs on Security
 
@@ -60,6 +60,7 @@
 
 ### Security Week
 
+- [US Government Names Crypto Algorithms at Risk From AI Discoveries](https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/)
 - [CISA Urges Immediate Patching of Seven Exploited Vulnerabilities](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/)
 - [Oscar Health Data Breaches Impact 8.1 Million People](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)
 - [Wyoming Becomes Fourth State to Declare Cyber Emergency in December](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/)
@@ -67,7 +68,6 @@
 - [ezTaxReturn Data Breach Impacts 2.6 Million People](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)
 - [Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)
 - [CISO Conversations: James Blake, CISO of CISOs](https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/)
-- [Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)
 
 ### Threatpost
 

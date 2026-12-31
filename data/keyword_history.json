@@ -390,7 +390,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3031,
+      "count": 3032,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4420,7 +4420,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 77,
+      "count": 78,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -18158,7 +18158,7 @@
       ]
     },
     "max severity flaw": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-05-20",
         "2026-12-31"
@@ -34003,7 +34003,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 95,
+      "count": 96,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40200,7 +40200,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 27,
+      "count": 28,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40639,7 +40639,7 @@
       ]
     },
     "mivoice unrestricted upload": {
-      "count": 28,
+      "count": 29,
       "dates": [
         "2026-12-19",
         "2026-12-20",
@@ -40915,7 +40915,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 27,
+      "count": 28,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -41348,7 +41348,7 @@
       ]
     },
     "story without rewriting": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-28",
         "2026-12-29",
@@ -41443,7 +41443,7 @@
       ]
     },
     "post quantum transition": {
-      "count": 6,
+      "count": 7,
       "dates": [
         "2026-12-29",
         "2026-12-30",
@@ -41517,14 +41517,14 @@
       ]
     },
     "ai governance fails": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-30",
         "2026-12-31"
       ]
     },
     "17th anniversary today": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-12-30",
         "2026-12-31"
@@ -41556,7 +41556,7 @@
       ]
     },
     "three separate incidents": {
-      "count": 3,
+      "count": 4,
       "dates": [
         "2026-12-30",
         "2026-12-31"
@@ -41569,7 +41569,7 @@
       ]
     },
     "state tax returns": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-30",
         "2026-12-31"
@@ -41589,7 +41589,7 @@
       ]
     },
     "support campaigns exfiltrated": {
-      "count": 2,
+      "count": 3,
       "dates": [
         "2026-12-30",
         "2026-12-31"
@@ -41602,13 +41602,13 @@
       ]
     },
     "nsa confirms weaknesses": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-31"
       ]
     },
     "mathematical discoveries made": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2026-12-31"
       ]
@@ -41618,20 +41618,33 @@
       "dates": [
         "2026-12-31"
       ]
+    },
+    "key exchange algorithms": {
+      "count": 1,
+      "dates": [
+        "2026-12-31"
+      ]
+    },
+    "russian speaking operator": {
+      "count": 1,
+      "dates": [
+        "2026-12-31"
+      ]
+    },
+    "december 31 2027": {
+      "count": 1,
+      "dates": [
+        "2026-12-31"
+      ]
+    },
+    "3 cryptographic systems": {
+      "count": 1,
+      "dates": [
+        "2026-12-31"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-24 11:55",
-      "articles": 56,
-      "top_keywords": [
-        "2 3 1",
-        "azure flaw exploited",
-        "twitter whistleblower complaint",
-        "session overwrite operation",
-        "service memory corruption"
-      ]
-    },
     {
       "timestamp": "2026-11-24 21:51",
       "articles": 56,
@@ -42719,6 +42732,17 @@
         "state tax returns",
         "pose significant risks",
         "gemini 4 hydrogen"
+      ]
+    },
+    {
+      "timestamp": "2026-12-31 08:53",
+      "articles": 56,
+      "top_keywords": [
+        "key exchange algorithms",
+        "twitter whistleblower complaint",
+        "three separate incidents",
+        "state tax returns",
+        "russian speaking operator"
       ]
     }
   ]

@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2026-12-31 00:49 UTC |
+| 🕐 Last Updated | 2026-12-31 08:53 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`twitter whistleblower complaint` • `three separate incidents` • `state tax returns` • `pose significant risks` • `gemini 4 hydrogen` • `ai governance fails` • `ai attack tools` • `statement posted today` • `netherlands court today` • `17th anniversary today`
+`key exchange algorithms` • `twitter whistleblower complaint` • `three separate incidents` • `state tax returns` • `russian speaking operator` • `pose significant risks` • `max severity flaw` • `december 31 2027` • `ai governance fails` • `ai attack tools`
 
 ## 📄 Reports
 

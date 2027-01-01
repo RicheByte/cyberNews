@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| 🕐 Last Updated | 2027-01-01 05:00 UTC |
+| 🕐 Last Updated | 2027-01-01 14:22 UTC |
 | 📰 Articles Analyzed | 56 |
 | 🔑 Keywords Extracted | 20 |
 | 📈 Total Updates | 100 |
 
 ## 🔥 Trending Topics
 
-`3 cryptographic systems` • `key exchange algorithms` • `twitter whistleblower complaint` • `took immediate action` • `three separate incidents` • `support campaigns exfiltrated` • `source code customer` • `nsa confirms weaknesses` • `finding rampant success` • `ai governance fails`
+`foxit admin console` • `ai governance fails` • `ai attack tools` • `twitter whistleblower complaint` • `three separate incidents` • `query customer records` • `nsa confirms weaknesses` • `max severity flaw` • `mathematical discoveries made` • `internal network databases`
 
 ## 📄 Reports
 

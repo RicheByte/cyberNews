@@ -390,7 +390,7 @@
       ]
     },
     "twitter whistleblower complaint": {
-      "count": 3035,
+      "count": 3036,
       "dates": [
         "2025-12-17",
         "2025-12-18",
@@ -4396,7 +4396,7 @@
       ]
     },
     "poses significant risks": {
-      "count": 78,
+      "count": 79,
       "dates": [
         "2026-01-14",
         "2026-03-13",
@@ -4423,7 +4423,7 @@
       ]
     },
     "pose significant risks": {
-      "count": 81,
+      "count": 82,
       "dates": [
         "2026-01-14",
         "2026-02-09",
@@ -18162,10 +18162,11 @@
       ]
     },
     "max severity flaw": {
-      "count": 4,
+      "count": 5,
       "dates": [
         "2026-05-20",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ]
     },
     "fundamental security hygiene": {
@@ -34007,7 +34008,7 @@
       ]
     },
     "prolific data theft": {
-      "count": 99,
+      "count": 100,
       "dates": [
         "2026-10-09",
         "2026-10-10",
@@ -40205,7 +40206,7 @@
       ]
     },
     "ai attack tools": {
-      "count": 31,
+      "count": 32,
       "dates": [
         "2026-12-16",
         "2026-12-17",
@@ -40921,7 +40922,7 @@
       ]
     },
     "netherlands court today": {
-      "count": 31,
+      "count": 32,
       "dates": [
         "2026-12-22",
         "2026-12-23",
@@ -41106,7 +41107,7 @@
       ]
     },
     "finding rampant success": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-23",
         "2026-12-24",
@@ -41525,7 +41526,7 @@
       ]
     },
     "ai governance fails": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-30",
         "2026-12-31",
@@ -41533,7 +41534,7 @@
       ]
     },
     "17th anniversary today": {
-      "count": 8,
+      "count": 9,
       "dates": [
         "2026-12-30",
         "2026-12-31",
@@ -41566,7 +41567,7 @@
       ]
     },
     "three separate incidents": {
-      "count": 7,
+      "count": 8,
       "dates": [
         "2026-12-30",
         "2026-12-31",
@@ -41614,16 +41615,17 @@
       ]
     },
     "nsa confirms weaknesses": {
-      "count": 5,
+      "count": 6,
       "dates": [
         "2026-12-31",
         "2027-01-01"
       ]
     },
     "mathematical discoveries made": {
-      "count": 2,
+      "count": 3,
       "dates": [
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ]
     },
     "major linux distributions": {
@@ -41705,7 +41707,7 @@
       ]
     },
     "digital transformation accelerates": {
-      "count": 1,
+      "count": 2,
       "dates": [
         "2027-01-01"
       ]
@@ -41715,20 +41717,45 @@
       "dates": [
         "2027-01-01"
       ]
+    },
+    "foxit admin console": {
+      "count": 1,
+      "dates": [
+        "2027-01-01"
+      ]
+    },
+    "query customer records": {
+      "count": 1,
+      "dates": [
+        "2027-01-01"
+      ]
+    },
+    "internal network databases": {
+      "count": 1,
+      "dates": [
+        "2027-01-01"
+      ]
+    },
+    "copy customer information": {
+      "count": 1,
+      "dates": [
+        "2027-01-01"
+      ]
+    },
+    "claude desktop app": {
+      "count": 1,
+      "dates": [
+        "2027-01-01"
+      ]
+    },
+    "enterprise security strategies": {
+      "count": 1,
+      "dates": [
+        "2027-01-01"
+      ]
     }
   },
   "updates": [
-    {
-      "timestamp": "2026-11-26 01:28",
-      "articles": 56,
-      "top_keywords": [
-        "drupal flaw found",
-        "revoke will break",
-        "cve 2026 120705",
-        "critical unpatched flaw",
-        "unknown threat actor"
-      ]
-    },
     {
       "timestamp": "2026-11-26 10:20",
       "articles": 56,
@@ -42815,6 +42842,17 @@
         "key exchange algorithms",
         "twitter whistleblower complaint",
         "took immediate action",
+        "three separate incidents"
+      ]
+    },
+    {
+      "timestamp": "2027-01-01 14:22",
+      "articles": 56,
+      "top_keywords": [
+        "foxit admin console",
+        "ai governance fails",
+        "ai attack tools",
+        "twitter whistleblower complaint",
         "three separate incidents"
       ]
     }

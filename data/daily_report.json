@@ -1,72 +1,84 @@
 {
-  "last_updated": "2026-12-31 23:02",
+  "last_updated": "2027-01-01 05:00",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
-    "key exchange algorithms",
     "3 cryptographic systems",
+    "key exchange algorithms",
     "twitter whistleblower complaint",
     "took immediate action",
     "three separate incidents",
     "support campaigns exfiltrated",
     "source code customer",
-    "russian speaking operator",
-    "recreate networks zerotier",
     "nsa confirms weaknesses",
+    "finding rampant success",
     "ai governance fails",
-    "ai attack tools",
     "prolific data theft",
     "poses significant risks",
     "pose significant risks",
     "netherlands court today",
+    "ai attack tools",
     "17th anniversary today",
-    "december 31 2027",
+    "digital transformation accelerates",
     "potential security issue",
-    "zoho s systems"
+    "zoho s systems",
+    "week's crime reports"
   ],
   "trending": [
     {
-      "keyword": "key exchange algorithms",
-      "mentions": 3
+      "keyword": "3 cryptographic systems",
+      "mentions": 4
     },
     {
-      "keyword": "3 cryptographic systems",
-      "mentions": 3
+      "keyword": "key exchange algorithms",
+      "mentions": 4
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3034
+      "mentions": 3035
     },
     {
       "keyword": "took immediate action",
-      "mentions": 2
-    },
-    {
-      "keyword": "three separate incidents",
-      "mentions": 6
-    },
-    {
-      "keyword": "support campaigns exfiltrated",
-      "mentions": 5
-    },
-    {
-      "keyword": "source code customer",
-      "mentions": 2
-    },
-    {
-      "keyword": "russian speaking operator",
       "mentions": 3
     },
     {
-      "keyword": "recreate networks zerotier",
-      "mentions": 2
+      "keyword": "three separate incidents",
+      "mentions": 7
+    },
+    {
+      "keyword": "support campaigns exfiltrated",
+      "mentions": 6
+    },
+    {
+      "keyword": "source code customer",
+      "mentions": 3
     },
     {
       "keyword": "nsa confirms weaknesses",
-      "mentions": 4
+      "mentions": 5
+    },
+    {
+      "keyword": "finding rampant success",
+      "mentions": 5
+    },
+    {
+      "keyword": "ai governance fails",
+      "mentions": 8
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "published": "Fri, 01 Jan 2027 07:33:26 +0530",
+      "value_score": 40,
+      "value_signals": [
+        "Ransomware",
+        "Breach/leak"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -141,15 +153,6 @@
       "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
       "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
       "published": "Thu, 31 Dec 2026 06:48:44 +0530",
-      "value_score": 10,
-      "value_signals": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
       "value_score": 10,
       "value_signals": []
     },

@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2026-12-31 23:02 UTC  
+> **Last Updated:** 2027-01-01 05:00 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**key exchange algorithms** • **3 cryptographic systems** • **twitter whistleblower complaint** • **took immediate action** • **three separate incidents** • **support campaigns exfiltrated** • **source code customer** • **russian speaking operator** • **recreate networks zerotier** • **nsa confirms weaknesses** • **ai governance fails** • **ai attack tools** • **prolific data theft** • **poses significant risks** • **pose significant risks** • **netherlands court today** • **17th anniversary today** • **december 31 2027** • **potential security issue** • **zoho s systems**
+**3 cryptographic systems** • **key exchange algorithms** • **twitter whistleblower complaint** • **took immediate action** • **three separate incidents** • **support campaigns exfiltrated** • **source code customer** • **nsa confirms weaknesses** • **finding rampant success** • **ai governance fails** • **prolific data theft** • **poses significant risks** • **pose significant risks** • **netherlands court today** • **ai attack tools** • **17th anniversary today** • **digital transformation accelerates** • **potential security issue** • **zoho s systems** • **week's crime reports**
 
 ---
 
@@ -16,6 +16,7 @@
 
 ### The Hacker News
 
+- [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
 - [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 - [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
 - [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
@@ -23,7 +24,6 @@
 - [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
 - [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)
 - [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)
-- [AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html)
 
 ### BleepingComputer
 

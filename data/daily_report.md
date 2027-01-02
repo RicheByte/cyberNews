@@ -1,6 +1,6 @@
 # 🛡️ Daily Cyber Security Intelligence
 
-> **Last Updated:** 2027-01-02 02:23 UTC  
+> **Last Updated:** 2027-01-02 11:01 UTC  
 > **Sources Monitored:** 8  
 > **Articles Analyzed:** 56
 
@@ -8,7 +8,7 @@
 
 ## 🔥 Rising Topics & Keywords
 
-**foxit admin console** • **ai governance fails** • **ai attack tools** • **twitter whistleblower complaint** • **three separate incidents** • **query customer records** • **nsa confirms weaknesses** • **max severity flaw** • **mathematical discoveries made** • **internal network databases** • **finding rampant success** • **copy customer information** • **claude desktop app** • **prolific data theft** • **poses significant risks** • **pose significant risks** • **netherlands court today** • **digital transformation accelerates** • **17th anniversary today** • **enterprise security strategies**
+**foxit admin console** • **ai governance fails** • **ai attack tools** • **twitter whistleblower complaint** • **three separate incidents** • **query customer records** • **nsa confirms weaknesses** • **max severity flaw** • **mathematical discoveries made** • **finding rampant success** • **copy customer information** • **claude desktop app** • **prolific data theft** • **poses significant risks** • **pose significant risks** • **netherlands court today** • **digital transformation accelerates** • **17th anniversary today** • **zoho s systems** • **enterprise security strategies**
 
 ---
 
@@ -16,6 +16,7 @@
 
 ### The Hacker News
 
+- [New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html)
 - [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html)
 - [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html)
 - [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html)
@@ -23,7 +24,6 @@
 - [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html)
 - [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html)
 - [ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html)
-- [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 
 ### BleepingComputer
 

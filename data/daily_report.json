@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 02:23",
+  "last_updated": "2027-01-02 11:01",
   "sources_count": 8,
   "articles_count": 56,
   "keywords": [
@@ -12,7 +12,6 @@
     "nsa confirms weaknesses",
     "max severity flaw",
     "mathematical discoveries made",
-    "internal network databases",
     "finding rampant success",
     "copy customer information",
     "claude desktop app",
@@ -22,51 +21,64 @@
     "netherlands court today",
     "digital transformation accelerates",
     "17th anniversary today",
+    "zoho s systems",
     "enterprise security strategies"
   ],
   "trending": [
     {
       "keyword": "foxit admin console",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "ai governance fails",
-      "mentions": 11
+      "mentions": 12
     },
     {
       "keyword": "ai attack tools",
-      "mentions": 34
+      "mentions": 35
     },
     {
       "keyword": "twitter whistleblower complaint",
-      "mentions": 3038
+      "mentions": 3039
     },
     {
       "keyword": "three separate incidents",
-      "mentions": 10
+      "mentions": 11
     },
     {
       "keyword": "query customer records",
-      "mentions": 3
+      "mentions": 4
     },
     {
       "keyword": "nsa confirms weaknesses",
-      "mentions": 8
+      "mentions": 9
     },
     {
       "keyword": "max severity flaw",
-      "mentions": 7
+      "mentions": 8
     },
     {
       "keyword": "mathematical discoveries made",
-      "mentions": 5
+      "mentions": 6
     },
     {
-      "keyword": "internal network databases",
-      "mentions": 3
+      "keyword": "finding rampant success",
+      "mentions": 9
     }
   ],
   "articles": [
+    {
+      "source": "The Hacker News",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "value_score": 34,
+      "value_signals": [
+        "CVE mentioned",
+        "Exploit wording"
+      ]
+    },
     {
       "source": "The Hacker News",
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -144,18 +156,6 @@
       "value_signals": [
         "Ransomware",
         "Breach/leak"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
-      "published": "Thu, 31 Dec 2026 20:47:26 +0530",
-      "value_score": 84,
-      "value_signals": [
-        "Zero-day ×2",
-        "Breach/leak ×2"
       ]
     },
     {
